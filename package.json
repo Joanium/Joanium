@@ -28,7 +28,7 @@
     "jscpd": "5.4.3",
     "lint-staged": "17.6.3",
     "markdownlint-cli": "0.50.0",
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   },
   "overrides": {
     "glob": ">=10.5.0",
