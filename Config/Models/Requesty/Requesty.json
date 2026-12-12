@@ -5,6 +5,322 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "openai/gpt-6.3-astra": {
+      "name": "Gpt 6 3 Astra",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8,
+        "output": 40
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "melious/kimi-k3.1-pro": {
+      "name": "Kimi K3 1 PRO",
+      "description": "Kimi K3.1 Pro is Moonshot AI's open-weight multimodal reasoning model for coding and long-horizon work, with a 1,048,576-token context window. Accepts text and images and returns text. Served in preview on Melious GPUs in Finland.",
+      "context_window": 1048576,
+      "max_output": 0,
+      "pricing": {
+        "input": 2.16,
+        "output": 10.82
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-nano-banana-2.1": {
+      "name": "Gemini Nano Banana 2 1",
+      "description": "Google's Flash-tier Gemini model for image generation and editing with text and image inputs.",
+      "context_window": 131072,
+      "max_output": 32768,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-nano-banana-2.1": {
+      "name": "Gemini Nano Banana 2 1",
+      "description": "Google's Flash-tier Gemini model for image generation and editing with text and image inputs.",
+      "context_window": 131072,
+      "max_output": 32768,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-nano-banana-3": {
+      "name": "Gemini Nano Banana 3",
+      "description": "Google's Gemini model for image generation and editing with text and image inputs.",
+      "context_window": 131072,
+      "max_output": 65536,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-nano-banana-3": {
+      "name": "Gemini Nano Banana 3",
+      "description": "Google's Gemini model for image generation and editing with text and image inputs.",
+      "context_window": 131072,
+      "max_output": 65536,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "together/step-5": {
+      "name": "Step 5",
+      "description": "Step 5 is StepFun's flagship model for agentic work and the successor to Step 5 Preview, a sparse Mixture-of-Experts model with 600B total and 27B active parameters, a 1M token context window, and text and image input. It improves coding, knowledge work, scientific research, and cybersecurity while ",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "pricing": {
+        "input": 1,
+        "output": 2.7
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "meta/muse-ember-1.1": {
+      "name": "Muse Ember 1 1",
+      "description": "Meta's efficient multimodal reasoning model for high-volume agent tasks, coding subtasks, tool calls, and document and image processing.",
+      "context_window": 1048576,
+      "max_output": 524288,
+      "pricing": {
+        "input": 0.07,
+        "output": 0.35
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/glm-5.4@us-west-2": {
+      "name": "Glm 5 4@us West 2",
+      "description": "Z.ai GLM 5.4 on Amazon Bedrock with US cross-Region inference. Supports reasoning, inline images, tool calling, and structured outputs.",
+      "context_window": 1000000,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.54,
+        "output": 4.84
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/glm-5.4@us-west-1": {
+      "name": "Glm 5 4@us West 1",
+      "description": "Z.ai GLM 5.4 on Amazon Bedrock with US cross-Region inference. Supports reasoning, inline images, tool calling, and structured outputs.",
+      "context_window": 1000000,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.54,
+        "output": 4.84
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/glm-5.4@us-east-2": {
+      "name": "Glm 5 4@us East 2",
+      "description": "Z.ai GLM 5.4 on Amazon Bedrock with US cross-Region inference. Supports reasoning, inline images, tool calling, and structured outputs.",
+      "context_window": 1000000,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.54,
+        "output": 4.84
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/glm-5.4@us-east-1": {
+      "name": "Glm 5 4@us East 1",
+      "description": "Z.ai GLM 5.4 on Amazon Bedrock with US cross-Region inference. Supports reasoning, inline images, tool calling, and structured outputs.",
+      "context_window": 1000000,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.54,
+        "output": 4.84
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "doubleword/ergo-1.0:flex": {
+      "name": "Ergo 1 0:flex",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
+      "context_window": 1048576,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.75,
+        "output": 2.25
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "doubleword/ergo-1.0": {
+      "name": "Ergo 1 0",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
+      "context_window": 1048576,
+      "max_output": 0,
+      "pricing": {
+        "input": 1,
+        "output": 3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "tensorx/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3b",
+      "description": "Qwen4 35B A3B is an open-weight mixture-of-experts model from Qwen with 3B active parameters and a 1M-token context window. It supports image input, reasoning, and tool calling for multimodal and agentic workflows.",
+      "context_window": 1048576,
+      "max_output": 64000,
+      "pricing": {
+        "input": 0.06,
+        "output": 0.36
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "minimaxi/minimax-m4": {
+      "name": "Minimax M4",
+      "description": "MiniMax M4 is the open weight multimodal flagship from MiniMax, with 66B active and 2.74T total parameters and a 1M token context window. Built for long horizon coding and agentic work, with text, image and video input, tool calling and always on reasoning.",
+      "context_window": 1000000,
+      "max_output": 524288,
+      "pricing": {
+        "input": 0.8,
+        "output": 3.1
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistral/glm-5-4": {
+      "name": "Glm 5 4",
+      "description": "GLM 5.4 by Z.ai served by Mistral on EU infrastructure with no Mistral modifications, the first built on Z.ai's Loop Transformer architecture. 1M token context window, 128K max output. Takes text and images. Supports reasoning, function calling, structured outputs, predicted outputs and prefix. Buil",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.54,
+        "output": 4.84
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "zai/glm-5.4": {
+      "name": "Glm 5 4",
+      "description": "GLM-5.4 is Z.ai's flagship Loop Transformer model with native vision capabilities, designed for deeper reasoning and generalized coding across software engineering, games, 3D modeling, and video workflows.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "sference/mammoth-1": {
+      "name": "Mammoth 1",
+      "description": "Mammoth 1 is a 27B multimodal decision model from Base Labs (post-trained from Qwen3.5-27B) that turns a state and a schema of typed questions into calibrated probabilities over allowed options.",
+      "context_window": 16384,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.1,
+        "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/ergo-1.0": {
+      "name": "Ergo 1 0",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
+      "context_window": 1048568,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1,
+        "output": 3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/ergo-1.0@us-west-2": {
+      "name": "Ergo 1 0@us West 2",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
+      "context_window": 1048568,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.1,
+        "output": 3.3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/ergo-1.0@us-east-2": {
+      "name": "Ergo 1 0@us East 2",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
+      "context_window": 1048568,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.1,
+        "output": 3.3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/ergo-1.0@us-east-1": {
+      "name": "Ergo 1 0@us East 1",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
+      "context_window": 1048568,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.1,
+        "output": 3.3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "vertex/gemini-4-neon": {
       "name": "Gemini 4 Neon",
       "description": "Gemini 4 Neon is Google's balanced Gemini 4 model for complex coding, multi step reasoning and agentic enterprise workflows, with frontier level reasoning at lower latency and cost than Carbon over a unified 1M token context.",
@@ -237,6 +553,90 @@
       "pricing": {
         "input": 8,
         "output": 40
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.2-astra@us-east-1": {
+      "name": "Gpt 6 2 Astra@us East 1",
+      "description": "GPT-6.2 Astra is OpenAI's flagship reasoning model for complex coding, computer use and professional work. It beats GPT-6 Astra at a fraction of the cost per task, with 20% cheaper tokens, 60% cheaper cached input, 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.2-astra@us-east-2": {
+      "name": "Gpt 6 2 Astra@us East 2",
+      "description": "GPT-6.2 Astra is OpenAI's flagship reasoning model for complex coding, computer use and professional work. It beats GPT-6 Astra at a fraction of the cost per task, with 20% cheaper tokens, 60% cheaper cached input, 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.2-astra@us-west-2": {
+      "name": "Gpt 6 2 Astra@us West 2",
+      "description": "GPT-6.2 Astra is OpenAI's flagship reasoning model for complex coding, computer use and professional work. It beats GPT-6 Astra at a fraction of the cost per task, with 20% cheaper tokens, 60% cheaper cached input, 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.2-sol@us-east-1": {
+      "name": "Gpt 6 2 Sol@us East 1",
+      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.2-sol@us-east-2": {
+      "name": "Gpt 6 2 Sol@us East 2",
+      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.2-sol@us-west-2": {
+      "name": "Gpt 6 2 Sol@us West 2",
+      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
       },
       "inputs": {
         "text": true,
@@ -607,6 +1007,90 @@
         "image": true
       }
     },
+    "bedrock/gpt-6.1-terra@us-east-1": {
+      "name": "Gpt 6 1 Terra@us East 1",
+      "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.1,
+        "output": 5.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.1-terra@us-east-2": {
+      "name": "Gpt 6 1 Terra@us East 2",
+      "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.1,
+        "output": 5.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.1-terra@us-west-2": {
+      "name": "Gpt 6 1 Terra@us West 2",
+      "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.1,
+        "output": 5.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/kimi-k3.1-pro-highspeed@us-east-1": {
+      "name": "Kimi K3 1 PRO Highspeed@us East 1",
+      "description": "Kimi K3.1 Pro Highspeed is the high speed variant of Kimi K3.1 Pro, with the same intelligence and 1M token context window at roughly 3x the output speed. Built for latency sensitive coding agents, interactive assistants and real time knowledge work.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/kimi-k3.1-pro-highspeed@us-east-2": {
+      "name": "Kimi K3 1 PRO Highspeed@us East 2",
+      "description": "Kimi K3.1 Pro Highspeed is the high speed variant of Kimi K3.1 Pro, with the same intelligence and 1M token context window at roughly 3x the output speed. Built for latency sensitive coding agents, interactive assistants and real time knowledge work.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/kimi-k3.1-pro-highspeed@us-west-2": {
+      "name": "Kimi K3 1 PRO Highspeed@us West 2",
+      "description": "Kimi K3.1 Pro Highspeed is the high speed variant of Kimi K3.1 Pro, with the same intelligence and 1M token context window at roughly 3x the output speed. Built for latency sensitive coding agents, interactive assistants and real time knowledge work.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "doubleword/kimi-k3.1-pro": {
       "name": "Kimi K3 1 PRO",
       "description": "Kimi K3.1 Pro is an open-weight multimodal reasoning model from Moonshot AI, the successor to Kimi K3, with a one-million-token context window.",
@@ -727,20 +1211,6 @@
       "pricing": {
         "input": 4,
         "output": 20
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "runware/kimi-k3.1-pro": {
-      "name": "Kimi K3 1 PRO",
-      "description": "Kimi K3.1 Pro is the first model in the K3.1 series and Kimi's most capable flagship to date, a 3T class model with native visual understanding and a 1M token context window. It brings substantial gains in coding, 3D creation, financial research and modeling, and suits software engineering, knowledg",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "pricing": {
-        "input": 2,
-        "output": 10
       },
       "inputs": {
         "text": true,
@@ -1009,20 +1479,6 @@
         "image": true
       }
     },
-    "runware/deepseek-v4.1-flash-1017": {
-      "name": "Deepseek V4 1 FLASH 1017",
-      "description": "DeepSeek V4.1 Flash 1017 is the October 2026 checkpoint of DeepSeek V4.1 Flash, a multimodal mixture of experts model for coding, reasoning, visual understanding and tool using agents. It reads text and images, writes text, and combines a 1M token context window with adjustable reasoning effort and ",
-      "context_window": 1048576,
-      "max_output": 384000,
-      "pricing": {
-        "input": 0.15,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "sference/deepseek-v4.1-flash-1017": {
       "name": "Deepseek V4 1 FLASH 1017",
       "description": "DeepSeek V4.1 Flash 1017 is the October 2026 refresh of DeepSeek V4.1 Flash, a 552B parameter Mixture of Experts model with native vision. 1M token context window, 384K max output, thinking and non thinking modes, tool calling, structured JSON output and prompt caching. Served in the EU via Sference",
@@ -1284,6 +1740,48 @@
         "image": true
       }
     },
+    "bedrock/claude-haiku-5-5@ap-northeast-1": {
+      "name": "Claude Haiku 5 5@ap Northeast 1",
+      "description": "Claude Haiku 5.5 is the fastest model in the Claude 5.5 family, built for high volume, speed sensitive workloads. It is much stronger than Haiku 4.5 and is the first Haiku with effort levels to control how much it thinks.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-haiku-5-5@ap-northeast-3": {
+      "name": "Claude Haiku 5 5@ap Northeast 3",
+      "description": "Claude Haiku 5.5 is the fastest model in the Claude 5.5 family, built for high volume, speed sensitive workloads. It is much stronger than Haiku 4.5 and is the first Haiku with effort levels to control how much it thinks.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-haiku-5-5@ap-southeast-2": {
+      "name": "Claude Haiku 5 5@ap Southeast 2",
+      "description": "Claude Haiku 5.5 is the fastest model in the Claude 5.5 family, built for high volume, speed sensitive workloads. It is much stronger than Haiku 4.5 and is the first Haiku with effort levels to control how much it thinks.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "bedrock/claude-haiku-5-5@eu-central-1": {
       "name": "Claude Haiku 5 5@eu Central 1",
       "description": "Claude Haiku 5.5 is the fastest model in the Claude 5.5 family, built for high volume, speed sensitive workloads. It is much stronger than Haiku 4.5 and is the first Haiku with effort levels to control how much it thinks.",
@@ -1326,8 +1824,50 @@
         "image": true
       }
     },
+    "bedrock/claude-haiku-5-5@eu-west-2": {
+      "name": "Claude Haiku 5 5@eu West 2",
+      "description": "Claude Haiku 5.5 is the fastest model in the Claude 5.5 family, built for high volume, speed sensitive workloads. It is much stronger than Haiku 4.5 and is the first Haiku with effort levels to control how much it thinks.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "bedrock/claude-haiku-5-5@eu-west-3": {
       "name": "Claude Haiku 5 5@eu West 3",
+      "description": "Claude Haiku 5.5 is the fastest model in the Claude 5.5 family, built for high volume, speed sensitive workloads. It is much stronger than Haiku 4.5 and is the first Haiku with effort levels to control how much it thinks.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-haiku-5-5@us-east-1": {
+      "name": "Claude Haiku 5 5@us East 1",
+      "description": "Claude Haiku 5.5 is the fastest model in the Claude 5.5 family, built for high volume, speed sensitive workloads. It is much stronger than Haiku 4.5 and is the first Haiku with effort levels to control how much it thinks.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-haiku-5-5@us-east-2": {
+      "name": "Claude Haiku 5 5@us East 2",
       "description": "Claude Haiku 5.5 is the fastest model in the Claude 5.5 family, built for high volume, speed sensitive workloads. It is much stronger than Haiku 4.5 and is the first Haiku with effort levels to control how much it thinks.",
       "context_window": 1000000,
       "max_output": 128000,
@@ -1547,6 +2087,48 @@
         "image": true
       }
     },
+    "bedrock/gpt-6.1-sol@us-east-1": {
+      "name": "Gpt 6 1 Sol@us East 1",
+      "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.1-sol@us-east-2": {
+      "name": "Gpt 6 1 Sol@us East 2",
+      "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.1-sol@us-west-2": {
+      "name": "Gpt 6 1 Sol@us West 2",
+      "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "bedrock/claude-sonnet-5-5": {
       "name": "Claude Sonnet 5 5",
       "description": "Claude Sonnet 5.5 is a step-change improvement over Sonnet 5. It performs great with well-scoped everyday tasks like building features, fixing bugs, and creating polished documents, slides, and spreadsheets. Sonnet 5.5 also improves on communication and writes more clearly than Sonnet 5.",
@@ -1625,6 +2207,76 @@
       "pricing": {
         "input": 2,
         "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5-5@ap-southeast-2": {
+      "name": "Claude Sonnet 5 5@ap Southeast 2",
+      "description": "Claude Sonnet 5.5 is a step-change improvement over Sonnet 5. It performs great with well-scoped everyday tasks like building features, fixing bugs, and creating polished documents, slides, and spreadsheets. Sonnet 5.5 also improves on communication and writes more clearly than Sonnet 5.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5-5@eu-west-2": {
+      "name": "Claude Sonnet 5 5@eu West 2",
+      "description": "Claude Sonnet 5.5 is a step-change improvement over Sonnet 5. It performs great with well-scoped everyday tasks like building features, fixing bugs, and creating polished documents, slides, and spreadsheets. Sonnet 5.5 also improves on communication and writes more clearly than Sonnet 5.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5-5@us-east-1": {
+      "name": "Claude Sonnet 5 5@us East 1",
+      "description": "Claude Sonnet 5.5 is a step-change improvement over Sonnet 5. It performs great with well-scoped everyday tasks like building features, fixing bugs, and creating polished documents, slides, and spreadsheets. Sonnet 5.5 also improves on communication and writes more clearly than Sonnet 5.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5-5@us-east-2": {
+      "name": "Claude Sonnet 5 5@us East 2",
+      "description": "Claude Sonnet 5.5 is a step-change improvement over Sonnet 5. It performs great with well-scoped everyday tasks like building features, fixing bugs, and creating polished documents, slides, and spreadsheets. Sonnet 5.5 also improves on communication and writes more clearly than Sonnet 5.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5-5@us-west-2": {
+      "name": "Claude Sonnet 5 5@us West 2",
+      "description": "Claude Sonnet 5.5 is a step-change improvement over Sonnet 5. It performs great with well-scoped everyday tasks like building features, fixing bugs, and creating polished documents, slides, and spreadsheets. Sonnet 5.5 also improves on communication and writes more clearly than Sonnet 5.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
       },
       "inputs": {
         "text": true,
@@ -2107,6 +2759,132 @@
         "image": true
       }
     },
+    "bedrock/claude-opus-5-5@eu-west-2": {
+      "name": "Claude Opus 5 5@eu West 2",
+      "description": "Claude Opus 5.5 is a step-change improvement over Opus 5, with the biggest gains in agentic coding, long-running agentic tasks, and knowledge work. It is also a much better collaborator on long-running work. It reports back in plain language on what it did, what it found, and what it needs next.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-opus-5-5@us-east-1": {
+      "name": "Claude Opus 5 5@us East 1",
+      "description": "Claude Opus 5.5 is a step-change improvement over Opus 5, with the biggest gains in agentic coding, long-running agentic tasks, and knowledge work. It is also a much better collaborator on long-running work. It reports back in plain language on what it did, what it found, and what it needs next.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-opus-5-5@us-east-2": {
+      "name": "Claude Opus 5 5@us East 2",
+      "description": "Claude Opus 5.5 is a step-change improvement over Opus 5, with the biggest gains in agentic coding, long-running agentic tasks, and knowledge work. It is also a much better collaborator on long-running work. It reports back in plain language on what it did, what it found, and what it needs next.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-luna@us-east-1": {
+      "name": "Gpt 6 Luna@us East 1",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-luna@us-east-2": {
+      "name": "Gpt 6 Luna@us East 2",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-luna@us-west-2": {
+      "name": "Gpt 6 Luna@us West 2",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-sol@us-east-1": {
+      "name": "Gpt 6 Sol@us East 1",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-sol@us-east-2": {
+      "name": "Gpt 6 Sol@us East 2",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-sol@us-west-2": {
+      "name": "Gpt 6 Sol@us West 2",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "tencent/mimo-v2.6-flash": {
       "name": "Mimo V2 6 FLASH",
       "description": "MiMo-V2.6-Flash is Xiaomi's fast, cost-efficient multimodal model with a 1M token context window, supporting text, image and video input, deep thinking, function calling and structured output.",
@@ -2300,34 +3078,6 @@
         "image": true
       }
     },
-    "lyceum/deepseek-v4.1-flash": {
-      "name": "Deepseek V4 1 FLASH",
-      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative ",
-      "context_window": 1048576,
-      "max_output": 384000,
-      "pricing": {
-        "input": 0.5,
-        "output": 1.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "runware/deepseek-v4.1-flash": {
-      "name": "Deepseek V4 1 FLASH",
-      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative ",
-      "context_window": 1048576,
-      "max_output": 384000,
-      "pricing": {
-        "input": 0.15,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "sference/deepseek-v4.1-flash": {
       "name": "Deepseek V4 1 FLASH",
       "description": "DeepSeek V4.1 Flash is a 552B parameter Mixture of Experts model built on a new Causal Encoder Decoder architecture that activates only 8B parameters for input and 16B for output, giving frontier level intelligence at a fraction of the cost. It is the smallest model in the new DeepSeek architecture ",
@@ -2406,6 +3156,48 @@
       "pricing": {
         "input": 5,
         "output": 25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-astra@us-east-1": {
+      "name": "Gpt 6 Astra@us East 1",
+      "description": "GPT-6 Astra is OpenAI's most capable model, built for the hardest end-to-end work. It is suited for complex reasoning, coding, computer use, research, and document creation, with reasoning effort levels from low up to xhigh and max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 11,
+        "output": 55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-astra@us-east-2": {
+      "name": "Gpt 6 Astra@us East 2",
+      "description": "GPT-6 Astra is OpenAI's most capable model, built for the hardest end-to-end work. It is suited for complex reasoning, coding, computer use, research, and document creation, with reasoning effort levels from low up to xhigh and max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 11,
+        "output": 55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-astra@us-west-2": {
+      "name": "Gpt 6 Astra@us West 2",
+      "description": "GPT-6 Astra is OpenAI's most capable model, built for the hardest end-to-end work. It is suited for complex reasoning, coding, computer use, research, and document creation, with reasoning effort levels from low up to xhigh and max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 11,
+        "output": 55
       },
       "inputs": {
         "text": true,
@@ -2731,20 +3523,6 @@
         "image": true
       }
     },
-    "runware/glm-5.3-flash": {
-      "name": "Glm 5 3 FLASH",
-      "description": "GLM 5.3 Flash is Z.ai's lower-cost model from the GLM 5.3 family for coding and long-horizon agent workflows, with reasoning and efficient long-context serving. Image input is not supported on this deployment. Served via Runware.",
-      "context_window": 1048576,
-      "max_output": 131072,
-      "pricing": {
-        "input": 0.08,
-        "output": 0.25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "inceptron/glm-5.3": {
       "name": "Glm 5 3",
       "description": "GLM-5.3 is Z.ai's text reasoning model, post-trained from the GLM-5.2 base for complex coding, long-running tasks, and tool use.",
@@ -2823,20 +3601,6 @@
         "text": true
       }
     },
-    "runware/glm-5.3": {
-      "name": "Glm 5 3",
-      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves on GLM-5.2 in coding and in the balance between performance and token efficiency.\n\nReasoning is alwa",
-      "context_window": 1048576,
-      "max_output": 131072,
-      "pricing": {
-        "input": 1.2,
-        "output": 4
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "tensorx/glm-5.3": {
       "name": "Glm 5 3",
       "description": "GLM 5.3 is the latest Z.ai flagship model for long horizon coding, reasoning, and agentic workflows. It builds on GLM 5.2 with a 1M token context window, stronger engineering task performance, and multiple thinking effort levels. Released under the MIT license, it is designed for sustained work over",
@@ -2877,6 +3641,45 @@
       "inputs": {
         "text": true,
         "image": true
+      }
+    },
+    "bedrock/glm-5.3@us-east-1": {
+      "name": "Glm 5 3@us East 1",
+      "description": "GLM-5.3 is the latest flagship model for complex software engineering and long-horizon Agent tasks. It delivers a 50% improvement in coding experience over its predecessor, matches Mythos 5 on selected cybersecurity capabilities, and achieves a better balance between performance and token efficiency",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.85,
+        "output": 5.81
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/glm-5.3@us-east-2": {
+      "name": "Glm 5 3@us East 2",
+      "description": "GLM-5.3 is the latest flagship model for complex software engineering and long-horizon Agent tasks. It delivers a 50% improvement in coding experience over its predecessor, matches Mythos 5 on selected cybersecurity capabilities, and achieves a better balance between performance and token efficiency",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.85,
+        "output": 5.81
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/glm-5.3@us-west-2": {
+      "name": "Glm 5 3@us West 2",
+      "description": "GLM-5.3 is the latest flagship model for complex software engineering and long-horizon Agent tasks. It delivers a 50% improvement in coding experience over its predecessor, matches Mythos 5 on selected cybersecurity capabilities, and achieves a better balance between performance and token efficiency",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.85,
+        "output": 5.81
+      },
+      "inputs": {
+        "text": true
       }
     },
     "lyceum/glm-5.3": {
@@ -3026,19 +3829,6 @@
         "text": true
       }
     },
-    "together/deepseek-v4-pro-0813": {
-      "name": "Deepseek V4 PRO 0813",
-      "description": "DeepSeek-V4-Pro-0813 is the official release of DeepSeek-V4-Pro, superseding the preview version, with greatly enhanced agentic capabilities and performance improvements that are especially pronounced in production environments. It is built on the DeepSeek-V4-Pro (Preview) model structure, with a DS",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "pricing": {
-        "input": 1.32,
-        "output": 3.96
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "deepinfra/qwen3.8": {
       "name": "Qwen3 8",
       "description": "Qwen3.8 2.4T A95B is an open-weight sparse mixture-of-experts model from Qwen and the open-weight variant of Qwen3.8 Max, with 95 billion active parameters out of 2.4 trillion total. It is suited for coding, research, complex reasoning, and agentic workflows.",
@@ -3157,20 +3947,6 @@
         "text": true
       }
     },
-    "nvidia/muse-glimmer-30b": {
-      "name": "Muse Glimmer 30B",
-      "description": "Meta Muse Glimmer 30B is a 30B parameter multimodal model from Meta accepting text and image input and returning text output, with a 131K token context window. Supports chain of thought reasoning and function calling, suited to multimodal question answering, document and image understanding, and age",
-      "context_window": 131072,
-      "max_output": 20480,
-      "pricing": {
-        "input": 0,
-        "output": 0
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "alibaba/qwen3.8-max": {
       "name": "Qwen3 8 MAX",
       "description": "Qwen3.8-Max is Alibaba's 2.4 trillion parameter MoE flagship, delivering a comprehensive leap in coding and professional work. It autonomously codes and delivers complete projects spanning 10+ days, and handles hundreds of specialized tasks across legal, financial, design, and other professional dom",
@@ -3271,19 +4047,6 @@
       "pricing": {
         "input": 0.12,
         "output": 0.29
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "runware/deepseek-v4-flash-0731": {
-      "name": "Deepseek V4 FLASH 0731",
-      "description": "DeepSeek V4 Flash (0731) is DeepSeek's fast, cost-focused frontier model for coding, reasoning, and agent workflows, with thinking and non-thinking modes, a 1M token context window, and up to 384K output tokens. Served via Runware.",
-      "context_window": 1048576,
-      "max_output": 384000,
-      "pricing": {
-        "input": 0.08,
-        "output": 0.15
       },
       "inputs": {
         "text": true
@@ -3589,6 +4352,48 @@
       "pricing": {
         "input": 0.3,
         "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/kimi-k3@us-east-1": {
+      "name": "Kimi K3@us East 1",
+      "description": "Kimi K3 is Kimi’s most capable model to date, with 2.8 trillion parameters. Built on Kimi Delta Attention, a hybrid linear attention mechanism, and Attention Residuals, it offers native visual understanding and a 1M-token context window for frontier intelligence scenarios such as software engineerin",
+      "context_window": 1048576,
+      "max_output": 128000,
+      "pricing": {
+        "input": 3.3,
+        "output": 16.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/kimi-k3@us-east-2": {
+      "name": "Kimi K3@us East 2",
+      "description": "Kimi K3 is Kimi’s most capable model to date, with 2.8 trillion parameters. Built on Kimi Delta Attention, a hybrid linear attention mechanism, and Attention Residuals, it offers native visual understanding and a 1M-token context window for frontier intelligence scenarios such as software engineerin",
+      "context_window": 1048576,
+      "max_output": 128000,
+      "pricing": {
+        "input": 3.3,
+        "output": 16.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/kimi-k3@us-west-2": {
+      "name": "Kimi K3@us West 2",
+      "description": "Kimi K3 is Kimi’s most capable model to date, with 2.8 trillion parameters. Built on Kimi Delta Attention, a hybrid linear attention mechanism, and Attention Residuals, it offers native visual understanding and a 1M-token context window for frontier intelligence scenarios such as software engineerin",
+      "context_window": 1048576,
+      "max_output": 128000,
+      "pricing": {
+        "input": 3.3,
+        "output": 16.5
       },
       "inputs": {
         "text": true,
@@ -4548,19 +5353,6 @@
         "image": true
       }
     },
-    "runware/glm-5.2": {
-      "name": "Glm 5 2",
-      "description": "GLM 5.2 is Z.ai's flagship model for long-horizon coding, agentic engineering, and sustained multi-step execution, with a 1M token context window, 128K max output, multiple thinking modes, function calling, and structured output. Released under the MIT license. Served via Runware.",
-      "context_window": 1048576,
-      "max_output": 131072,
-      "pricing": {
-        "input": 0.8,
-        "output": 2.55
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "sail/glm-5.2": {
       "name": "Glm 5 2",
       "description": "GLM-5.2 is Z.ai's flagship model for long-horizon coding, agentic engineering, and sustained multi-step execution, with a 1M token context window. Served via Sail Research.",
@@ -5002,20 +5794,6 @@
         "image": true
       }
     },
-    "deepinfra/ByteDance/Seed-1.8": {
-      "name": "Seed 1 8",
-      "description": "Optimized specifically for multimodal agent scenarios. It features enhanced agent capabilities, upgraded multimodal comprehension, and more flexible context management.",
-      "context_window": 256000,
-      "max_output": 0,
-      "pricing": {
-        "input": 0.25,
-        "output": 2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "mistral/devstral-latest": {
       "name": "Devstral Latest",
       "description": "An enterprise grade text model, that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
@@ -5232,20 +6010,6 @@
       "pricing": {
         "input": 1.25,
         "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "mistral/mistral-medium-3-5": {
-      "name": "Mistral Medium 3 5",
-      "description": "Mistral Medium 3.5 is a dense 128B instruction following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic workflows, coding, and complex multi step reasoning. It is particularly strong at reliable multi tool calling and long horizon tasks, with a",
-      "context_window": 262144,
-      "max_output": 0,
-      "pricing": {
-        "input": 1.5,
-        "output": 7.5
       },
       "inputs": {
         "text": true,
@@ -6236,48 +7000,6 @@
       "pricing": {
         "input": 1.25,
         "output": 7.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "runware/qwen3.5-4b": {
-      "name": "Qwen3 5 4B",
-      "description": "Qwen3.5 4B is a lightweight hybrid-reasoning model from the Qwen3.5 family, optimized for high-throughput, cost-sensitive workloads with a 262K token context window, tool calling, and structured output support. Served via Runware.",
-      "context_window": 262144,
-      "max_output": 262144,
-      "pricing": {
-        "input": 0.05,
-        "output": 0.07
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "runware/qwen3.5-9b": {
-      "name": "Qwen3 5 9B",
-      "description": "Qwen3.5 9B is a compact hybrid-reasoning model from the Qwen3.5 family with strong coding, math, and multilingual performance for its size, a 262K token context window, tool calling, and structured output support. Served via Runware.",
-      "context_window": 262144,
-      "max_output": 262144,
-      "pricing": {
-        "input": 0.09,
-        "output": 0.13
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "deepinfra/ByteDance/Seed-2.0-mini": {
-      "name": "Seed 2 0 MINI",
-      "description": "Built for low-latency, high-concurrency, cost-sensitive use cases, with flexible deployment, four-tier thinking, and multimodal",
-      "context_window": 256000,
-      "max_output": 0,
-      "pricing": {
-        "input": 0.1,
-        "output": 0.4
       },
       "inputs": {
         "text": true,
@@ -7324,6 +8046,97 @@
         "image": true
       }
     },
+    "bedrock/gpt-oss-safeguard-120b@ap-northeast-1": {
+      "name": "Gpt OSS Safeguard 120b@ap Northeast 1",
+      "description": "gpt-oss-safeguard-120b is OpenAI's open-weight safety reasoning model, built on gpt-oss-120b. It classifies content against a policy you write and supply at inference time, and returns its reasoning with the decision.",
+      "context_window": 131072,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.18,
+        "output": 0.73
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/gpt-oss-safeguard-120b@ap-south-1": {
+      "name": "Gpt OSS Safeguard 120b@ap South 1",
+      "description": "gpt-oss-safeguard-120b is OpenAI's open-weight safety reasoning model, built on gpt-oss-120b. It classifies content against a policy you write and supply at inference time, and returns its reasoning with the decision.",
+      "context_window": 131072,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.18,
+        "output": 0.71
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/gpt-oss-safeguard-120b@ap-southeast-2": {
+      "name": "Gpt OSS Safeguard 120b@ap Southeast 2",
+      "description": "gpt-oss-safeguard-120b is OpenAI's open-weight safety reasoning model, built on gpt-oss-120b. It classifies content against a policy you write and supply at inference time, and returns its reasoning with the decision.",
+      "context_window": 131072,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.62
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/gpt-oss-safeguard-120b@eu-west-1": {
+      "name": "Gpt OSS Safeguard 120b@eu West 1",
+      "description": "gpt-oss-safeguard-120b is OpenAI's open-weight safety reasoning model, built on gpt-oss-120b. It classifies content against a policy you write and supply at inference time, and returns its reasoning with the decision.",
+      "context_window": 131072,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.18,
+        "output": 0.7
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/gpt-oss-safeguard-120b@eu-west-2": {
+      "name": "Gpt OSS Safeguard 120b@eu West 2",
+      "description": "gpt-oss-safeguard-120b is OpenAI's open-weight safety reasoning model, built on gpt-oss-120b. It classifies content against a policy you write and supply at inference time, and returns its reasoning with the decision.",
+      "context_window": 131072,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.23,
+        "output": 0.93
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/gpt-oss-safeguard-120b@us-east-1": {
+      "name": "Gpt OSS Safeguard 120b@us East 1",
+      "description": "gpt-oss-safeguard-120b is OpenAI's open-weight safety reasoning model, built on gpt-oss-120b. It classifies content against a policy you write and supply at inference time, and returns its reasoning with the decision.",
+      "context_window": 131072,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/gpt-oss-safeguard-120b@us-east-2": {
+      "name": "Gpt OSS Safeguard 120b@us East 2",
+      "description": "gpt-oss-safeguard-120b is OpenAI's open-weight safety reasoning model, built on gpt-oss-120b. It classifies content against a policy you write and supply at inference time, and returns its reasoning with the decision.",
+      "context_window": 131072,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "anthropic/claude-haiku-4-5": {
       "name": "Claude Haiku 4 5",
       "description": "Claude Haiku 4.5 is Anthropic's fastest and most cost-effective AI model, offering near-frontier intelligence. It matches the coding and computer-use performance of older flagship models like Sonnet 4, but runs at a fraction of the price.",
@@ -7653,20 +8466,6 @@
       "pricing": {
         "input": 3,
         "output": 15
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/claude-sonnet-4-5@europe-west1": {
-      "name": "Claude Sonnet 4 5@europe West1",
-      "description": "The first hybrid reasoning model on the market with the highest level of intelligence and capability with toggleable extended thinking. Top-tier results in reasoning, coding, multilingual tasks, long-context handling, honesty, and image processing.",
-      "context_window": 200000,
-      "max_output": 64000,
-      "pricing": {
-        "input": 3.3,
-        "output": 16.5
       },
       "inputs": {
         "text": true,
@@ -8172,19 +8971,6 @@
         "text": true
       }
     },
-    "runware/gpt-oss-120b": {
-      "name": "Gpt OSS 120B",
-      "description": "gpt-oss-120b is OpenAI's open-weight (Apache 2.0) flagship reasoning model, a 117B-parameter MoE with configurable reasoning effort, native tool use, and strong math and coding performance. Served via Runware.",
-      "context_window": 131072,
-      "max_output": 131072,
-      "pricing": {
-        "input": 0.03,
-        "output": 0.14
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "scaleway/gpt-oss-120b": {
       "name": "Gpt OSS 120B",
       "description": "gpt-oss-120b is OpenAI's open-weight flagship reasoning MoE model with configurable reasoning effort, native tool use, and structured output. EU-hosted by Scaleway.",
@@ -8193,19 +8979,6 @@
       "pricing": {
         "input": 0.17,
         "output": 0.7
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "mistral/codestral-latest": {
-      "name": "Codestral Latest",
-      "description": "Codestral-latest is Mistral AI’s state-of-the-art open-weight language model built specifically for software development and code generation. It is fine-tuned to assist developers with code generation, completion, refactoring, and debugging across more than 80 programming languages.",
-      "context_window": 131072,
-      "max_output": 0,
-      "pricing": {
-        "input": 0.3,
-        "output": 0.9
       },
       "inputs": {
         "text": true
@@ -8523,19 +9296,6 @@
         "text": true
       }
     },
-    "nebius/qwen/qwen3-235b-a22b-instruct-2507": {
-      "name": "Qwen3 235B A22b Instruct 2507",
-      "description": "Balanced Qwen3 flagship tuned for strong general reasoning, chat quality, and tool use.",
-      "context_window": 128000,
-      "max_output": 0,
-      "pricing": {
-        "input": 0.2,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "parasail/parasail-qwen3-235b-a22b-instruct-2507": {
       "name": "Parasail Qwen3 235B A22b Instruct 2507",
       "description": "Qwen 3 235B a22b Instruct",
@@ -8662,20 +9422,6 @@
     },
     "coding/gemini-2.5-flash@us-central1": {
       "name": "Gemini 2 5 Flash@us Central1",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "coding/gemini-2.5-flash@us-east1": {
-      "name": "Gemini 2 5 Flash@us East1",
       "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
       "context_window": 1048576,
       "max_output": 65535,
@@ -9331,84 +10077,6 @@
         "image": true
       }
     },
-    "azure/o4-mini@eastus2": {
-      "name": "O4 Mini@eastus2",
-      "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.1,
-        "output": 4.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "azure/o4-mini@francecentral": {
-      "name": "O4 Mini@francecentral",
-      "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.1,
-        "output": 4.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "azure/o4-mini@germanywestcentral": {
-      "name": "O4 Mini@germanywestcentral",
-      "description": "o4-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.21,
-        "output": 4.84
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "azure/o4-mini@swedencentral": {
-      "name": "O4 Mini@swedencentral",
-      "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.1,
-        "output": 4.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "azure/o4-mini@westeurope": {
-      "name": "O4 Mini@westeurope",
-      "description": "o4-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.21,
-        "output": 4.84
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "azure/o4-mini@westus3": {
-      "name": "O4 Mini@westus3",
-      "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.1,
-        "output": 4.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "openai/gpt-4.1": {
       "name": "Gpt 4 1",
       "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
@@ -10018,19 +10686,6 @@
         "text": true
       }
     },
-    "alibaba/qwen-turbo": {
-      "name": "Qwen TURBO",
-      "description": "Qwen3, the latest generation in the Qwen large language model series, features both dense and mixture-of-experts (MoE) architectures to excel in reasoning, multilingual support, and advanced agent tasks. Its unique ability to switch seamlessly between a thinking mode for complex reasoning and a non-",
-      "context_window": 1000000,
-      "max_output": 0,
-      "pricing": {
-        "input": 0.05,
-        "output": 0.2
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "deepinfra/meta-llama/Llama-3.2-90B-Vision-Instruct": {
       "name": "Llama 3 2 90B Vision Instruct",
       "description": "A lightweight and ultra-fast variant of Llama 3.3 70B, for use when quick response times are needed most.",
@@ -10162,6 +10817,371 @@
       "pricing": {
         "input": 0.25,
         "output": 0.25
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "runware/kimi-k3.1-pro": {
+      "name": "Kimi K3 1 PRO",
+      "description": "Kimi K3.1 Pro is the first model in the K3.1 series and Kimi's most capable flagship to date, a 3T class model with native visual understanding and a 1M token context window. It brings substantial gains in coding, 3D creation, financial research and modeling, and suits software engineering, knowledg",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "runware/deepseek-v4.1-flash-1017": {
+      "name": "Deepseek V4 1 FLASH 1017",
+      "description": "DeepSeek V4.1 Flash 1017 is the October 2026 checkpoint of DeepSeek V4.1 Flash, a multimodal mixture of experts model for coding, reasoning, visual understanding and tool using agents. It reads text and images, writes text, and combines a 1M token context window with adjustable reasoning effort and ",
+      "context_window": 1048576,
+      "max_output": 384000,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "lyceum/deepseek-v4.1-flash": {
+      "name": "Deepseek V4 1 FLASH",
+      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative ",
+      "context_window": 1048576,
+      "max_output": 384000,
+      "pricing": {
+        "input": 0.5,
+        "output": 1.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "runware/deepseek-v4.1-flash": {
+      "name": "Deepseek V4 1 FLASH",
+      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative ",
+      "context_window": 1048576,
+      "max_output": 384000,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "runware/glm-5.3-flash": {
+      "name": "Glm 5 3 FLASH",
+      "description": "GLM 5.3 Flash is Z.ai's lower-cost model from the GLM 5.3 family for coding and long-horizon agent workflows, with reasoning and efficient long-context serving. Image input is not supported on this deployment. Served via Runware.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.08,
+        "output": 0.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "runware/glm-5.3": {
+      "name": "Glm 5 3",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves on GLM-5.2 in coding and in the balance between performance and token efficiency.\n\nReasoning is alwa",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.2,
+        "output": 4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "together/deepseek-v4-pro-0813": {
+      "name": "Deepseek V4 PRO 0813",
+      "description": "DeepSeek-V4-Pro-0813 is the official release of DeepSeek-V4-Pro, superseding the preview version, with greatly enhanced agentic capabilities and performance improvements that are especially pronounced in production environments. It is built on the DeepSeek-V4-Pro (Preview) model structure, with a DS",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 1.32,
+        "output": 3.96
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nvidia/muse-glimmer-30b": {
+      "name": "Muse Glimmer 30B",
+      "description": "Meta Muse Glimmer 30B is a 30B parameter multimodal model from Meta accepting text and image input and returning text output, with a 131K token context window. Supports chain of thought reasoning and function calling, suited to multimodal question answering, document and image understanding, and age",
+      "context_window": 131072,
+      "max_output": 20480,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "runware/deepseek-v4-flash-0731": {
+      "name": "Deepseek V4 FLASH 0731",
+      "description": "DeepSeek V4 Flash (0731) is DeepSeek's fast, cost-focused frontier model for coding, reasoning, and agent workflows, with thinking and non-thinking modes, a 1M token context window, and up to 384K output tokens. Served via Runware.",
+      "context_window": 1048576,
+      "max_output": 384000,
+      "pricing": {
+        "input": 0.08,
+        "output": 0.15
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "runware/glm-5.2": {
+      "name": "Glm 5 2",
+      "description": "GLM 5.2 is Z.ai's flagship model for long-horizon coding, agentic engineering, and sustained multi-step execution, with a 1M token context window, 128K max output, multiple thinking modes, function calling, and structured output. Released under the MIT license. Served via Runware.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.8,
+        "output": 2.55
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "deepinfra/ByteDance/Seed-1.8": {
+      "name": "Seed 1 8",
+      "description": "Optimized specifically for multimodal agent scenarios. It features enhanced agent capabilities, upgraded multimodal comprehension, and more flexible context management.",
+      "context_window": 256000,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.25,
+        "output": 2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistral/mistral-medium-3-5": {
+      "name": "Mistral Medium 3 5",
+      "description": "Mistral Medium 3.5 is a dense 128B instruction following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic workflows, coding, and complex multi step reasoning. It is particularly strong at reliable multi tool calling and long horizon tasks, with a",
+      "context_window": 262144,
+      "max_output": 0,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "runware/qwen3.5-4b": {
+      "name": "Qwen3 5 4B",
+      "description": "Qwen3.5 4B is a lightweight hybrid-reasoning model from the Qwen3.5 family, optimized for high-throughput, cost-sensitive workloads with a 262K token context window, tool calling, and structured output support. Served via Runware.",
+      "context_window": 262144,
+      "max_output": 262144,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.07
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "runware/qwen3.5-9b": {
+      "name": "Qwen3 5 9B",
+      "description": "Qwen3.5 9B is a compact hybrid-reasoning model from the Qwen3.5 family with strong coding, math, and multilingual performance for its size, a 262K token context window, tool calling, and structured output support. Served via Runware.",
+      "context_window": 262144,
+      "max_output": 262144,
+      "pricing": {
+        "input": 0.09,
+        "output": 0.13
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "deepinfra/ByteDance/Seed-2.0-mini": {
+      "name": "Seed 2 0 MINI",
+      "description": "Built for low-latency, high-concurrency, cost-sensitive use cases, with flexible deployment, four-tier thinking, and multimodal",
+      "context_window": 256000,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-sonnet-4-5@europe-west1": {
+      "name": "Claude Sonnet 4 5@europe West1",
+      "description": "The first hybrid reasoning model on the market with the highest level of intelligence and capability with toggleable extended thinking. Top-tier results in reasoning, coding, multilingual tasks, long-context handling, honesty, and image processing.",
+      "context_window": 200000,
+      "max_output": 64000,
+      "pricing": {
+        "input": 3.3,
+        "output": 16.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "runware/gpt-oss-120b": {
+      "name": "Gpt OSS 120B",
+      "description": "gpt-oss-120b is OpenAI's open-weight (Apache 2.0) flagship reasoning model, a 117B-parameter MoE with configurable reasoning effort, native tool use, and strong math and coding performance. Served via Runware.",
+      "context_window": 131072,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.14
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "mistral/codestral-latest": {
+      "name": "Codestral Latest",
+      "description": "Codestral-latest is Mistral AI’s state-of-the-art open-weight language model built specifically for software development and code generation. It is fine-tuned to assist developers with code generation, completion, refactoring, and debugging across more than 80 programming languages.",
+      "context_window": 131072,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.3,
+        "output": 0.9
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nebius/qwen/qwen3-235b-a22b-instruct-2507": {
+      "name": "Qwen3 235B A22b Instruct 2507",
+      "description": "Balanced Qwen3 flagship tuned for strong general reasoning, chat quality, and tool use.",
+      "context_window": 128000,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.2,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "coding/gemini-2.5-flash@us-east1": {
+      "name": "Gemini 2 5 Flash@us East1",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/o4-mini@eastus2": {
+      "name": "O4 Mini@eastus2",
+      "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.1,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "azure/o4-mini@francecentral": {
+      "name": "O4 Mini@francecentral",
+      "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.1,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "azure/o4-mini@germanywestcentral": {
+      "name": "O4 Mini@germanywestcentral",
+      "description": "o4-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.21,
+        "output": 4.84
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "azure/o4-mini@swedencentral": {
+      "name": "O4 Mini@swedencentral",
+      "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.1,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "azure/o4-mini@westeurope": {
+      "name": "O4 Mini@westeurope",
+      "description": "o4-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.21,
+        "output": 4.84
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "azure/o4-mini@westus3": {
+      "name": "O4 Mini@westus3",
+      "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini. o3-mini also supports key developer features, like Structured Outputs, function calling, Batch API, and more. Like other models in the o-series, it is designed to excel",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.1,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "alibaba/qwen-turbo": {
+      "name": "Qwen TURBO",
+      "description": "Qwen3, the latest generation in the Qwen large language model series, features both dense and mixture-of-experts (MoE) architectures to excel in reasoning, multilingual support, and advanced agent tasks. Its unique ability to switch seamlessly between a thinking mode for complex reasoning and a non-",
+      "context_window": 1000000,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.2
       },
       "inputs": {
         "text": true
@@ -13891,5 +14911,5 @@
       }
     }
   },
-  "_syncedAt": "2026-11-27T10:48:37.369Z"
+  "_syncedAt": "2026-12-12T16:05:01.837Z"
 }

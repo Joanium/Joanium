@@ -5,6 +5,9 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "XingChenAGI/Xing4.1-Preview": {
+      "name": "Xing4 1 Preview"
+    },
     "MiniMaxAI/MiniMax-H3": {
       "name": "MiniMax H3"
     },
@@ -22,9 +25,6 @@
     },
     "Kev-4B": {
       "name": "Kev 4B"
-    },
-    "tencent/Hy4-preview": {
-      "name": "Hy4 Preview"
     },
     "deepseek-ai/DeepSeek-V4.1-Flash": {
       "name": "DeepSeek V4 1 FLASH"
@@ -49,9 +49,6 @@
     },
     "moonshotai/Kimi-K3": {
       "name": "Kimi K3"
-    },
-    "tencent/Hy3": {
-      "name": "Hy3"
     },
     "meituan-longcat/LongCat-2.0": {
       "name": "LongCat 2 0"
@@ -115,9 +112,6 @@
     "zai-org/GLM-5": {
       "name": "GLM 5"
     },
-    "stepfun-ai/Step-3.5-Flash": {
-      "name": "Step 3 5 FLASH"
-    },
     "moonshotai/Kimi-K2.5": {
       "name": "Kimi K2 5"
     },
@@ -164,9 +158,6 @@
     "Qwen/Qwen3-VL-30B-A3B-Instruct": {
       "name": "Qwen3 VL 30B A3B Instruct"
     },
-    "Qwen/Qwen3-VL-30B-A3B-Thinking": {
-      "name": "Qwen3 VL 30B A3B Thinking"
-    },
     "openai/gpt-oss-120b": {
       "name": "GPT OSS 120B",
       "description": "Open-weight GPT OSS model hosted by SiliconFlow",
@@ -194,9 +185,6 @@
     },
     "ByteDance-Seed/Seed-OSS-36B-Instruct": {
       "name": "Seed OSS 36B Instruct"
-    },
-    "tencent/Hunyuan-A13B-Instruct": {
-      "name": "Hunyuan A13B Instruct"
     },
     "Qwen/Qwen3-32B": {
       "name": "Qwen3 32B",
@@ -235,6 +223,21 @@
     "Qwen/Qwen2.5-7B-Instruct": {
       "name": "Qwen2 5 7B Instruct"
     },
+    "tencent/Hy4-preview": {
+      "name": "Hy4 Preview"
+    },
+    "tencent/Hy3": {
+      "name": "Hy3"
+    },
+    "stepfun-ai/Step-3.5-Flash": {
+      "name": "Step 3 5 FLASH"
+    },
+    "Qwen/Qwen3-VL-30B-A3B-Thinking": {
+      "name": "Qwen3 VL 30B A3B Thinking"
+    },
+    "tencent/Hunyuan-A13B-Instruct": {
+      "name": "Hunyuan A13B Instruct"
+    },
     "google/gemma-4-12B-it": {
       "name": "Gemma 4 12B It"
     },
@@ -257,5 +260,5 @@
       "name": "Hy3 Preview"
     }
   },
-  "_syncedAt": "2026-11-27T10:48:31.710Z"
+  "_syncedAt": "2026-12-12T16:04:56.807Z"
 }

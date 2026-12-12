@@ -17,6 +17,14 @@
       "name": "cohere-transcribe-03-2026",
       "context_window": 32768
     },
+    "cohere-transcribe-2.0": {
+      "name": "cohere-transcribe-2.0",
+      "context_window": 0
+    },
+    "cohere-transcribe-2.0-nano": {
+      "name": "cohere-transcribe-2.0-nano",
+      "context_window": 0
+    },
     "command-a-03-2025": {
       "name": "Command A",
       "description": "Cohere's flagship model (Mar 2025) — 256K context, best-in-class RAG and enterprise tool use",
@@ -118,5 +126,5 @@
       "context_window": 512
     }
   },
-  "_syncedAt": "2026-11-27T10:48:24.366Z"
+  "_syncedAt": "2026-12-12T16:04:47.823Z"
 }

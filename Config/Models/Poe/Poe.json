@@ -61,6 +61,9 @@
         "max_output_tokens": null
       }
     },
+    "nano-banana-3": {
+      "name": "Nano Banana 3"
+    },
     "nano-banana-2-lite": {
       "name": "Nano Banana 2 LITE",
       "context_window": {
@@ -82,13 +85,6 @@
       "name": "Gemini 3 7 FLASH",
       "context_window": {
         "context_length": 1048576,
-        "max_output_tokens": null
-      }
-    },
-    "inkling": {
-      "name": "Inkling",
-      "context_window": {
-        "context_length": 256000,
         "max_output_tokens": null
       }
     },
@@ -133,13 +129,6 @@
     "nano-banana-2.1": {
       "name": "Nano Banana 2 1"
     },
-    "gemini-omni-1.1-flash": {
-      "name": "Gemini Omni 1 1 FLASH",
-      "context_window": {
-        "context_length": 131072,
-        "max_output_tokens": null
-      }
-    },
     "grok-4.3": {
       "name": "Grok 4 3"
     },
@@ -180,12 +169,6 @@
         "context_length": 65536,
         "max_output_tokens": null
       }
-    },
-    "script-bot-creator": {
-      "name": "Script Bot Creator"
-    },
-    "canvas-creator": {
-      "name": "Canvas Creator"
     },
     "gpt-5.4-pro": {
       "name": "Gpt 5 4 PRO",
@@ -414,13 +397,6 @@
         "max_output_tokens": 128000
       }
     },
-    "gpt-5-pro": {
-      "name": "Gpt 5 PRO",
-      "context_window": {
-        "context_length": 400000,
-        "max_output_tokens": 128000
-      }
-    },
     "seedance-2.0-pro-el": {
       "name": "Seedance 2 0 PRO El"
     },
@@ -434,29 +410,8 @@
         "max_output_tokens": null
       }
     },
-    "gpt-5": {
-      "name": "Gpt 5",
-      "context_window": {
-        "context_length": 400000,
-        "max_output_tokens": 128000
-      }
-    },
     "seedance-2.0-fast-el": {
       "name": "Seedance 2 0 FAST El"
-    },
-    "gpt-5-nano": {
-      "name": "Gpt 5 Nano",
-      "context_window": {
-        "context_length": 400000,
-        "max_output_tokens": 128000
-      }
-    },
-    "gpt-5-mini": {
-      "name": "Gpt 5 MINI",
-      "context_window": {
-        "context_length": 400000,
-        "max_output_tokens": 128000
-      }
     },
     "claude-haiku-4.5": {
       "name": "Claude Haiku 4 5",
@@ -515,20 +470,6 @@
       "context_window": {
         "context_length": 128000,
         "max_output_tokens": 8192
-      }
-    },
-    "o3-pro": {
-      "name": "O3 PRO",
-      "context_window": {
-        "context_length": 200000,
-        "max_output_tokens": 100000
-      }
-    },
-    "o3": {
-      "name": "O3",
-      "context_window": {
-        "context_length": 200000,
-        "max_output_tokens": 100000
       }
     },
     "gpt-4.1": {
@@ -846,9 +787,6 @@
     },
     "kling-1.5-pro": {
       "name": "Kling 1 5 PRO"
-    },
-    "deepreasoning": {
-      "name": "Deepreasoning"
     },
     "deepseek-v3-di": {
       "name": "Deepseek V3 Di",
@@ -1200,6 +1138,71 @@
         "context_length": 32768,
         "max_output_tokens": null
       }
+    },
+    "inkling": {
+      "name": "Inkling",
+      "context_window": {
+        "context_length": 256000,
+        "max_output_tokens": null
+      }
+    },
+    "gemini-omni-1.1-flash": {
+      "name": "Gemini Omni 1 1 FLASH",
+      "context_window": {
+        "context_length": 131072,
+        "max_output_tokens": null
+      }
+    },
+    "script-bot-creator": {
+      "name": "Script Bot Creator"
+    },
+    "canvas-creator": {
+      "name": "Canvas Creator"
+    },
+    "gpt-5-pro": {
+      "name": "Gpt 5 PRO",
+      "context_window": {
+        "context_length": 400000,
+        "max_output_tokens": 128000
+      }
+    },
+    "gpt-5": {
+      "name": "Gpt 5",
+      "context_window": {
+        "context_length": 400000,
+        "max_output_tokens": 128000
+      }
+    },
+    "gpt-5-nano": {
+      "name": "Gpt 5 Nano",
+      "context_window": {
+        "context_length": 400000,
+        "max_output_tokens": 128000
+      }
+    },
+    "gpt-5-mini": {
+      "name": "Gpt 5 MINI",
+      "context_window": {
+        "context_length": 400000,
+        "max_output_tokens": 128000
+      }
+    },
+    "o3-pro": {
+      "name": "O3 PRO",
+      "context_window": {
+        "context_length": 200000,
+        "max_output_tokens": 100000
+      }
+    },
+    "o3": {
+      "name": "O3",
+      "context_window": {
+        "context_length": 200000,
+        "max_output_tokens": 100000
+      }
+    },
+    "deepreasoning": {
+      "name": "Deepreasoning"
     },
     "gemini-3.6-flash": {
       "name": "Gemini 3 6 FLASH"
@@ -2047,5 +2050,5 @@
       }
     }
   },
-  "_syncedAt": "2026-11-27T10:48:40.543Z"
+  "_syncedAt": "2026-12-12T16:05:06.311Z"
 }

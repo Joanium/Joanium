@@ -25,6 +25,10 @@
       "name": "DeepSeek V4.1 Flash 1017 Fast",
       "context_window": 1048576
     },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot": {
+      "name": "DeepSeek V4.1 Flash 1017 Spot",
+      "context_window": 1048576
+    },
     "deepseek-ai/DeepSeek-V4.1-Flash": {
       "name": "DeepSeek V4.1 Flash",
       "context_window": 1048576
@@ -41,6 +45,10 @@
       "name": "Inkling 2 Small",
       "context_window": 1048576
     },
+    "stepfun-ai/Step-5": {
+      "name": "StepFun Step 5",
+      "context_window": 1048576
+    },
     "Qwen/Qwen4-Max": {
       "name": "Qwen4 Max",
       "context_window": 1000000
@@ -48,6 +56,14 @@
     "moonshotai/Kimi-K3": {
       "name": "Kimi K3",
       "context_window": 1000000
+    },
+    "tencent/Hy4": {
+      "name": "Tencent Hy4",
+      "context_window": 1048576
+    },
+    "elorian-labs/glimpse-1.0": {
+      "name": "Elorian Glimpse 1.0",
+      "context_window": 262144
     },
     "reflection/Beam-1.0-501B-A23B": {
       "name": "Beam 1.0 501B A23B",
@@ -65,21 +81,9 @@
       "name": "Ripple 65B Preview",
       "context_window": 131072
     },
-    "deepseek-ai/DeepSeek-V4-Pro-0813": {
-      "name": "DeepSeek V4 Pro 0813",
-      "context_window": 1048576
-    },
     "meta-models/Muse-Glimmer-30B": {
       "name": "Muse Glimmer 30B",
       "context_window": 131072
-    },
-    "together/Tev1-4B-experimental": {
-      "name": "Tev1 4B Experimental",
-      "context_window": 32768
-    },
-    "thinkingmachines/Inkling": {
-      "name": "Inkling FP4",
-      "context_window": 524288
     },
     "Qwen/Qwen3.8-Flash": {
       "name": "Qwen3.8 Flash",
@@ -88,10 +92,6 @@
     "Qwen/Qwen3.7-Max": {
       "name": "Qwen3.7 Max",
       "context_window": 1000000
-    },
-    "openai/gpt-oss-120b": {
-      "name": "OpenAI GPT-OSS 120B",
-      "context_window": 131072
     },
     "Qwen/Qwen3.5-9B": {
       "name": "Qwen3.5 9B FP8",
@@ -112,14 +112,6 @@
     "Prism-ML/Ternary-Bonsai-27B": {
       "name": "Ternary Bonsai 27B",
       "context_window": 262144
-    },
-    "elorian-labs/glimpse-1.0": {
-      "name": "Elorian Glimpse 1.0",
-      "context_window": 262144
-    },
-    "tencent/Hy4": {
-      "name": "Tencent Hy4",
-      "context_window": 1048576
     },
     "mistralai/Mistral-7B-Instruct-v0.1": {
       "name": "Mistral (7B) Instruct v0.1",
@@ -819,6 +811,22 @@
       "name": "GLM 5.3 FP8 Lora",
       "context_window": 1048576
     },
+    "deepseek-ai/DeepSeek-V4-Pro-0813": {
+      "name": "DeepSeek V4 Pro 0813",
+      "context_window": 1048576
+    },
+    "together/Tev1-4B-experimental": {
+      "name": "Tev1 4B Experimental",
+      "context_window": 32768
+    },
+    "thinkingmachines/Inkling": {
+      "name": "Inkling FP4",
+      "context_window": 524288
+    },
+    "openai/gpt-oss-120b": {
+      "name": "OpenAI GPT-OSS 120B",
+      "context_window": 131072
+    },
     "MiniMaxAI/MiniMax-M3": {
       "name": "MiniMax M3",
       "context_window": 524288
@@ -904,5 +912,5 @@
       "context_window": 262144
     }
   },
-  "_syncedAt": "2026-11-27T10:48:25.148Z"
+  "_syncedAt": "2026-12-12T16:04:49.851Z"
 }

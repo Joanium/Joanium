@@ -82,6 +82,9 @@
     "nvidia/riva-translate-4b-instruct-v2": {
       "name": "Riva Translate 4B Instruct V2"
     },
+    "perplexity-ai/pplx-decider-v1.3": {
+      "name": "Pplx Decider V1 3"
+    },
     "poolside/laguna-xs-2.1": {
       "name": "Laguna Xs 2 1"
     },
@@ -90,6 +93,12 @@
     },
     "stepfun-ai/step-5-preview": {
       "name": "Step 5 Preview"
+    },
+    "thinkingmachines/inkling-2-mini": {
+      "name": "Inkling 2 MINI"
+    },
+    "thinkingmachines/inkling-2-small": {
+      "name": "Inkling 2 Small"
     },
     "z-ai/glm-5.3-flash": {
       "name": "Glm 5 3 FLASH"
@@ -518,5 +527,5 @@
       "name": "z-ai/glm-5.1"
     }
   },
-  "_syncedAt": "2026-11-27T10:48:16.198Z"
+  "_syncedAt": "2026-12-12T16:04:38.902Z"
 }

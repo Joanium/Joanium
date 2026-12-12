@@ -5,11 +5,77 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "accounts/fireworks/routers/spot-deepseek-v4-flash": {
+      "name": "Spot Deepseek V4 FLASH"
+    },
+    "accounts/fireworks/models/deepseek-v4p1-flash": {
+      "name": "Deepseek V4P1 FLASH"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-spot": {
+      "name": "Deepseek V4P1 FLASH Spot"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-us-spot": {
+      "name": "Deepseek V4P1 FLASH Us Spot"
+    },
+    "accounts/fireworks/models/deepseek-v4p1-flash-1017": {
+      "name": "Deepseek V4P1 FLASH 1017"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex": {
+      "name": "Deepseek V4P1 FLASH 1017 Flex"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot": {
+      "name": "Deepseek V4P1 FLASH 1017 Flex Spot"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot": {
+      "name": "Deepseek V4P1 FLASH 1017 Spot"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot": {
+      "name": "Deepseek V4P1 FLASH 1017 Us Spot"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast": {
+      "name": "Deepseek V4P1 FLASH 1017 Ultrafast"
+    },
+    "accounts/fireworks/models/ember-1": {
+      "name": "Ember 1"
+    },
+    "accounts/fireworks/routers/ember-1-spot": {
+      "name": "Ember 1 Spot"
+    },
     "accounts/fireworks/routers/glm-5p2-fast": {
       "name": "Glm 5p2 FAST"
     },
-    "accounts/fireworks/models/minimax-m3": {
-      "name": "Minimax M3"
+    "accounts/fireworks/models/glm-5p3": {
+      "name": "Glm 5p3"
+    },
+    "accounts/fireworks/routers/glm-5p3-fast": {
+      "name": "Glm 5p3 FAST"
+    },
+    "accounts/fireworks/routers/glm-5p3-flex": {
+      "name": "Glm 5p3 Flex"
+    },
+    "accounts/fireworks/routers/glm-5p3-flex-spot": {
+      "name": "Glm 5p3 Flex Spot"
+    },
+    "accounts/fireworks/routers/glm-5p3-spot": {
+      "name": "Glm 5p3 Spot"
+    },
+    "accounts/fireworks/routers/glm-5p3-us-spot": {
+      "name": "Glm 5p3 Us Spot"
+    },
+    "accounts/fireworks/models/glm-5p3-flash": {
+      "name": "Glm 5p3 FLASH"
+    },
+    "accounts/fireworks/routers/glm-5p3-flash-flex": {
+      "name": "Glm 5p3 FLASH Flex"
+    },
+    "accounts/fireworks/routers/glm-5p3-flash-flex-spot": {
+      "name": "Glm 5p3 FLASH Flex Spot"
+    },
+    "accounts/fireworks/routers/glm-5p3-flash-spot": {
+      "name": "Glm 5p3 FLASH Spot"
+    },
+    "accounts/fireworks/routers/glm-5p3-flash-us-spot": {
+      "name": "Glm 5p3 FLASH Us Spot"
     },
     "accounts/fireworks/models/gpt-oss-120b": {
       "name": "GPT OSS 120B",
@@ -27,17 +93,23 @@
         "output": 0.6
       }
     },
-    "accounts/fireworks/routers/spot-deepseek-v4-flash": {
-      "name": "Spot Deepseek V4 FLASH"
+    "accounts/fireworks/models/hy4-flash": {
+      "name": "Hy4 FLASH"
     },
-    "accounts/fireworks/models/nemotron-3-ultra-nvfp4": {
-      "name": "Nemotron 3 ULTRA Nvfp4"
+    "accounts/fireworks/routers/hy4-flash-spot": {
+      "name": "Hy4 FLASH Spot"
     },
-    "accounts/fireworks/models/qwen3-reranker-8b": {
-      "name": "Qwen3 Reranker 8B"
+    "accounts/fireworks/models/inkling": {
+      "name": "Inkling"
     },
-    "accounts/fireworks/models/qwen3-embedding-8b": {
-      "name": "Qwen3 Embedding 8B"
+    "accounts/fireworks/models/inkling-2-mini": {
+      "name": "Inkling 2 MINI"
+    },
+    "accounts/fireworks/routers/inkling-2-mini-spot": {
+      "name": "Inkling 2 MINI Spot"
+    },
+    "accounts/fireworks/models/inkling-2-small": {
+      "name": "Inkling 2 Small"
     },
     "accounts/fireworks/models/kimi-k3": {
       "name": "Kimi K3"
@@ -48,74 +120,62 @@
     "accounts/fireworks/routers/kimi-k3-spot": {
       "name": "Kimi K3 Spot"
     },
-    "accounts/fireworks/models/qwen3p8-max": {
-      "name": "Qwen3p8 MAX"
-    },
-    "accounts/fireworks/models/glm-5p3": {
-      "name": "Glm 5p3"
-    },
-    "accounts/fireworks/routers/glm-5p3-fast": {
-      "name": "Glm 5p3 FAST"
-    },
-    "accounts/fireworks/routers/glm-5p3-spot": {
-      "name": "Glm 5p3 Spot"
-    },
-    "accounts/fireworks/routers/glm-5p3-flex": {
-      "name": "Glm 5p3 Flex"
-    },
-    "accounts/fireworks/models/glm-5p3-flash": {
-      "name": "Glm 5p3 FLASH"
-    },
-    "accounts/fireworks/routers/glm-5p3-flash-flex": {
-      "name": "Glm 5p3 FLASH Flex"
-    },
-    "accounts/fireworks/models/deepseek-v4p1-flash": {
-      "name": "Deepseek V4P1 FLASH"
-    },
-    "accounts/fireworks/routers/deepseek-v4p1-flash-spot": {
-      "name": "Deepseek V4P1 FLASH Spot"
-    },
-    "accounts/fireworks/models/ember-1": {
-      "name": "Ember 1"
-    },
-    "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b": {
-      "name": "Nemotron Lightning 3p5 30B A3b"
-    },
-    "accounts/fireworks/models/inkling": {
-      "name": "Inkling"
-    },
-    "accounts/fireworks/models/muse-spark-open": {
-      "name": "Muse Spark Open"
-    },
-    "accounts/fireworks/models/deepseek-v4p1-flash-1017": {
-      "name": "Deepseek V4P1 FLASH 1017"
-    },
-    "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot": {
-      "name": "Deepseek V4P1 FLASH 1017 Spot"
-    },
-    "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast": {
-      "name": "Deepseek V4P1 FLASH 1017 Ultrafast"
-    },
-    "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex": {
-      "name": "Deepseek V4P1 FLASH 1017 Flex"
-    },
-    "accounts/fireworks/models/minimax-m3p1-flash": {
-      "name": "Minimax M3p1 FLASH"
-    },
-    "accounts/fireworks/routers/rune": {
-      "name": "Rune"
+    "accounts/fireworks/routers/kimi-k3-us-spot": {
+      "name": "Kimi K3 Us Spot"
     },
     "accounts/fireworks/models/kimi-k3p1-pro": {
       "name": "Kimi K3p1 PRO"
     },
+    "accounts/fireworks/routers/kimi-k3p1-pro-spot": {
+      "name": "Kimi K3p1 PRO Spot"
+    },
+    "accounts/fireworks/routers/kimi-k3p1-pro-us-spot": {
+      "name": "Kimi K3p1 PRO Us Spot"
+    },
     "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast": {
       "name": "Kimi K3p1 PRO Ultrafast"
+    },
+    "accounts/fireworks/models/minimax-m3": {
+      "name": "Minimax M3"
+    },
+    "accounts/fireworks/models/minimax-m3p1-flash": {
+      "name": "Minimax M3p1 FLASH"
+    },
+    "accounts/fireworks/models/muse-spark-open": {
+      "name": "Muse Spark Open"
+    },
+    "accounts/fireworks/routers/muse-spark-open-spot": {
+      "name": "Muse Spark Open Spot"
+    },
+    "accounts/fireworks/models/nemotron-3-ultra-nvfp4": {
+      "name": "Nemotron 3 ULTRA Nvfp4"
+    },
+    "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot": {
+      "name": "Nemotron 3 ULTRA Nvfp4 Spot"
+    },
+    "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b": {
+      "name": "Nemotron Lightning 3p5 30B A3b"
+    },
+    "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot": {
+      "name": "Nemotron Lightning 3p5 30B A3b Spot"
+    },
+    "accounts/fireworks/models/qwen3-embedding-8b": {
+      "name": "Qwen3 Embedding 8B"
+    },
+    "accounts/fireworks/models/qwen3p8-max": {
+      "name": "Qwen3p8 MAX"
+    },
+    "accounts/fireworks/models/qwen3-reranker-8b": {
+      "name": "Qwen3 Reranker 8B"
     },
     "accounts/fireworks/models/qwen4-max": {
       "name": "Qwen4 MAX"
     },
-    "accounts/fireworks/models/hy4-flash": {
-      "name": "Hy4 FLASH"
+    "accounts/fireworks/routers/qwen4-max-spot": {
+      "name": "Qwen4 MAX Spot"
+    },
+    "accounts/fireworks/routers/rune": {
+      "name": "Rune"
     },
     "auto": {
       "name": "Auto"
@@ -125,12 +185,6 @@
     },
     "accounts/fireworks/models/qwen3p8-2p4t-a95b": {
       "name": "Qwen3p8 2p4t A95b"
-    },
-    "accounts/fireworks/models/inkling-2-small": {
-      "name": "Inkling 2 Small"
-    },
-    "accounts/fireworks/models/inkling-2-mini": {
-      "name": "Inkling 2 MINI"
     },
     "accounts/fireworks/models/rune": {
       "name": "Rune"
@@ -213,5 +267,5 @@
       "name": "Kimi K2p5"
     }
   },
-  "_syncedAt": "2026-11-27T10:48:27.980Z"
+  "_syncedAt": "2026-12-12T16:04:53.484Z"
 }

@@ -5,6 +5,235 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "openai/gpt-6.3-astra": {
+      "name": "OpenAI: GPT-6.3 Astra",
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "context_window": 1050000,
+      "pricing": {
+        "input": 8,
+        "output": 40
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6.3-astra:batch": {
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "context_window": 1050000,
+      "pricing": {
+        "input": 4,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-nano-banana-3": {
+      "name": "Google: Nano Banana 3",
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "context_window": 131072,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "meta/muse-ember-1.1:free": {
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "qwen/qwen4-35b-a3b": {
+      "name": "Qwen: Qwen4 35B A3B",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.02,
+        "output": 0.14
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "qwen/qwen4-35b-a3b:tee": {
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.04,
+        "output": 0.29
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "minimax/minimax-m4": {
+      "name": "MiniMax: MiniMax M4",
+      "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+      "context_window": 1000000,
+      "pricing": {
+        "input": 0.8,
+        "output": 3.1
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "~recursive/flint-latest:free": {
+      "name": "Recursive: Flint Latest (free)",
+      "description": "This model always redirects to the latest model in the Flint family.",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "recursive/flint-v1.1:free": {
+      "name": "Recursive: Flint 1.1 (free)",
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "z-ai/glm-5.4": {
+      "name": "Z.ai: GLM 5.4",
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "amazon/ergo-1.0": {
+      "name": "Amazon Ergo",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1,
+        "output": 3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "amazon/ergo-1.0:tee": {
+      "name": "Amazon Ergo (TEE)",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.77,
+        "output": 2.39
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "scaledown/toolcall:free": {
+      "name": "ScaleDown: Toolcall (free)",
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+      "context_window": 1000000,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "~google/gemini-hydrogen-latest": {
+      "name": "Google: Gemini Hydrogen Latest",
+      "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "~google/gemini-carbon-latest": {
+      "name": "Google: Gemini Carbon Latest",
+      "description": "This model always redirects to the latest model in the Gemini Carbon family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 4,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "~google/gemini-neon-latest": {
+      "name": "Google: Gemini Neon Latest",
+      "description": "This model always redirects to the latest model in the Gemini Neon family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 3,
+        "output": 15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "~moonshotai/kimi-pro-latest": {
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.24,
+        "output": 8.15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "stepfun/step-5": {
+      "name": "StepFun: Step 5",
+      "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1,
+        "output": 2.7
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "inclusionai/lingsante-3.1-air-vl": {
       "name": "inclusionAI: LingSante 3.1 Air VL",
       "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
@@ -12,6 +241,19 @@
       "pricing": {
         "input": 0.06,
         "output": 0.18
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "inclusionai/ling-3.2-air": {
+      "name": "inclusionAI: Ling 3.2 Air",
+      "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.5,
+        "output": 1
       },
       "inputs": {
         "text": true,
@@ -62,6 +304,19 @@
       "pricing": {
         "input": 0.06,
         "output": 0.24
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "thinkingmachines/inkling-2-mini:tee": {
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.02,
+        "output": 0.1
       },
       "inputs": {
         "text": true,
@@ -250,13 +505,13 @@
         "image": true
       }
     },
-    "inclusionai/ling-3.2-flash:free": {
-      "name": "inclusionAI: Ling 3.2 Flash (free)",
+    "inclusionai/ling-3.2-flash": {
+      "name": "inclusionAI: Ling 3.2 Flash",
       "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-      "context_window": 1048576,
+      "context_window": 262144,
       "pricing": {
-        "input": 0,
-        "output": 0
+        "input": 0.3,
+        "output": 0.9
       },
       "inputs": {
         "text": true,
@@ -289,13 +544,13 @@
         "image": true
       }
     },
-    "baidu/ernie-5.5-flash-preview:free": {
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+    "baidu/ernie-5.5-flash-preview": {
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
       "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
       "context_window": 1024000,
       "pricing": {
-        "input": 0,
-        "output": 0
+        "input": 0.28,
+        "output": 1.13
       },
       "inputs": {
         "text": true
@@ -333,19 +588,6 @@
       "pricing": {
         "input": 1,
         "output": 5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "nex-agi/nex-n2.6": {
-      "name": "Nex AGI: Nex-N2.6",
-      "description": "Nex-N2.6 is an agentic model from Nex AGI, built on [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16) with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involve tools. Compared with...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0.12,
-        "output": 0.4
       },
       "inputs": {
         "text": true,
@@ -529,19 +771,6 @@
         "image": true
       }
     },
-    "particle-ai/particle-1:free": {
-      "name": "Particle AI: Particle-1 (free)",
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 0,
-        "output": 0
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "openai/gpt-6.1-terra-pro": {
       "name": "OpenAI: GPT-6.1 Terra Pro",
       "description": "GPT-6.1 Terra Pro is the same underlying model as [GPT-6.1 Terra](https://openrouter.ai/openai/gpt-6.1-terra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
@@ -620,18 +849,6 @@
         "image": true
       }
     },
-    "recursive/flint-v1.0:free": {
-      "name": "Recursive: Flint (free)",
-      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0,
-        "output": 0
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
@@ -671,6 +888,19 @@
         "image": true
       }
     },
+    "deepseek/deepseek-v4.1-flash-1017:tee": {
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "elorian/glimpse": {
       "name": "Elorian: Glimpse",
       "description": "Glimpse is a multimodal visual reasoning model from Elorian, built for visual understanding and complex visual reasoning in the physical world. It reasons directly over images and video rather than...",
@@ -703,32 +933,6 @@
       "pricing": {
         "input": 0.08,
         "output": 0.13
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "moondream/moondream3-preview": {
-      "name": "Moondream: Moondream 3 Preview",
-      "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with...",
-      "context_window": 32000,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "moondream/moondream3.1-9b-a2b": {
-      "name": "Moondream: Moondream 3.1",
-      "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and...",
-      "context_window": 32000,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
       },
       "inputs": {
         "text": true,
@@ -851,19 +1055,6 @@
         "image": true
       }
     },
-    "stepfun/step-5-preview": {
-      "name": "StepFun: Step 5 Preview",
-      "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 1,
-        "output": 2.7
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "anthropic/claude-haiku-5.5": {
       "name": "Anthropic: Claude Haiku 5.5",
       "description": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and...",
@@ -897,6 +1088,19 @@
       "pricing": {
         "input": 1.5,
         "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-nano-banana-2.1:batch": {
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "description": "Nano Banana 2.1 (Gemini Nano Banana 2.1) is Google's image generation and editing model on the Flash tier, succeeding Nano Banana 2 and Nano Banana Pro. It improves product recontextualization,...",
+      "context_window": 65536,
+      "pricing": {
+        "input": 0.75,
+        "output": 3.75
       },
       "inputs": {
         "text": true,
@@ -1076,18 +1280,6 @@
       "pricing": {
         "input": 3,
         "output": 6
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "upstage/solar-mini4": {
-      "name": "Upstage: Solar Mini 4",
-      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
-      "context_window": 524288,
-      "pricing": {
-        "input": 0.05,
-        "output": 0.2
       },
       "inputs": {
         "text": true
@@ -1365,6 +1557,19 @@
         "image": true
       }
     },
+    "~deepseek/deepseek-flash-latest:tee": {
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "inference-net/schematron-v2-turbo": {
       "name": "Inference.net: Schematron V2 Turbo",
       "description": "Schematron V2 Turbo is a 3B-parameter HTML-to-JSON extraction model from Inference.net. It prioritizes throughput for high-volume extraction workloads. Extraction instructions must be supplied through a JSON schema in response_format rather...",
@@ -1500,32 +1705,6 @@
       "pricing": {
         "input": 0.11,
         "output": 0.34
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "nex-agi/nex-n2.5-mini": {
-      "name": "Nex AGI: Nex-N2.5-Mini",
-      "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0.03,
-        "output": 0.1
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "nex-agi/nex-n2.5-pro": {
-      "name": "Nex AGI: Nex-N2.5-Pro",
-      "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0.08,
-        "output": 0.25
       },
       "inputs": {
         "text": true,
@@ -1687,18 +1866,6 @@
         "text": true
       }
     },
-    "tencent/hy4-preview": {
-      "name": "Tencent: Hy4 preview",
-      "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 0.83,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "~z-ai/glm-flash-latest": {
       "name": "Z.ai: GLM Flash Latest",
       "description": "This model always redirects to the latest model in the GLM Flash family.",
@@ -1706,6 +1873,19 @@
       "pricing": {
         "input": 0.08,
         "output": 0.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "~z-ai/glm-flash-latest:tee": {
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "description": "This model always redirects to the latest model in the GLM Flash family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.08,
+        "output": 0.5
       },
       "inputs": {
         "text": true,
@@ -1744,6 +1924,19 @@
       "context_window": 1048575,
       "pricing": {
         "input": 0.15,
+        "output": 0.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "z-ai/glm-5.3-flash:tee": {
+      "name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.08,
         "output": 0.5
       },
       "inputs": {
@@ -1856,6 +2049,19 @@
       "pricing": {
         "input": 0.16,
         "output": 2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "qwen/qwen3.8-27b:tee": {
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.06,
+        "output": 1.25
       },
       "inputs": {
         "text": true,
@@ -2011,18 +2217,6 @@
       "inputs": {
         "text": true,
         "image": true
-      }
-    },
-    "inclusionai/ling-3.0-tiny": {
-      "name": "inclusionAI: Ling 3.0 Tiny",
-      "description": "Ling 3.0 Tiny is a mixture-of-experts model from InclusionAI, with 1.3B active parameters out of 7.9B total. It is designed for responsive agents, instruction following, and multi-turn conversations, with switchable...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0.02,
-        "output": 0.05
-      },
-      "inputs": {
-        "text": true
       }
     },
     "meta/muse-spark-1.2": {
@@ -2461,18 +2655,6 @@
         "text": true
       }
     },
-    "tencent/hy3": {
-      "name": "Tencent: Hy3",
-      "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0.14,
-        "output": 0.58
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "anthropic/claude-sonnet-5": {
       "name": "Anthropic: Claude Sonnet 5",
       "description": "Sonnet 5 is Anthropic's most capable Sonnet-class model, with frontier performance across coding, agents, and professional work. It supports adaptive thinking with selectable reasoning effort levels (low, medium, high, max,...",
@@ -2511,18 +2693,6 @@
         "text": true
       }
     },
-    "z-ai/glm-5.2:batch": {
-      "name": "Z.ai: GLM 5.2 (batch)",
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "context_window": 512000,
-      "pricing": {
-        "input": 0.7,
-        "output": 2.2
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "moonshotai/kimi-k2.7-code": {
       "name": "MoonshotAI: Kimi K2.7 Code",
       "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts...",
@@ -2556,19 +2726,6 @@
       "pricing": {
         "input": 10,
         "output": 50
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "nvidia/nemotron-3.5-content-safety": {
-      "name": "NVIDIA: Nemotron 3.5 Content Safety",
-      "description": "NVIDIA Nemotron 3.5 Content Safety is a compact 4B-parameter multimodal guardrail model from NVIDIA, fine-tuned from Google Gemma-3-4B. It moderates both inputs to and responses from LLMs and VLMs, accepting...",
-      "context_window": 131072,
-      "pricing": {
-        "input": 0.2,
-        "output": 0.2
       },
       "inputs": {
         "text": true,
@@ -2962,6 +3119,19 @@
         "image": true
       }
     },
+    "qwen/qwen3.6-27b:tee": {
+      "name": "Qwen: Qwen3.6 27B (TEE)",
+      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.25,
+        "output": 2.43
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "openai/gpt-5.5-pro": {
       "name": "OpenAI: GPT-5.5 Pro",
       "description": "GPT-5.5 Pro is OpenAI’s high-capability model optimized for deep reasoning and accuracy on complex, high-stakes workloads. It features a 1M+ token context window (922K input, 128K output) with support for...",
@@ -3063,6 +3233,18 @@
         "text": true
       }
     },
+    "z-ai/glm-5.1:tee": {
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
+      "context_window": 202752,
+      "pricing": {
+        "input": 0.94,
+        "output": 2.95
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
@@ -3083,6 +3265,19 @@
       "pricing": {
         "input": 0,
         "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemma-4-26b-a4b-it:tee": {
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.12
       },
       "inputs": {
         "text": true,
@@ -3112,6 +3307,19 @@
       "pricing": {
         "input": 0,
         "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemma-4-31b-it:tee": {
+      "name": "Google: Gemma 4 31B (TEE)",
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.3
       },
       "inputs": {
         "text": true,
@@ -3398,6 +3606,19 @@
       "pricing": {
         "input": 0.2,
         "output": 1.56
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "qwen/qwen3.5-27b:tee": {
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.18,
+        "output": 1.5
       },
       "inputs": {
         "text": true,
@@ -3711,18 +3932,6 @@
         "image": true
       }
     },
-    "mistralai/devstral-2512": {
-      "name": "Mistral: Devstral 2 2512",
-      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0.4,
-        "output": 2
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "relace/relace-search": {
       "name": "Relace: Relace Search",
       "description": "The relace-search model uses 4-12 `view_file` and `grep` tools in parallel to explore a codebase and return relevant files to the user request. In contrast to RAG, relace-search performs agentic...",
@@ -3916,19 +4125,6 @@
         "image": true
       }
     },
-    "amazon/nova-premier-v1": {
-      "name": "Amazon: Nova Premier 1.0",
-      "description": "Amazon Nova Premier is the most capable of Amazon’s multimodal models for complex reasoning tasks and for use as the best teacher for distilling custom models.",
-      "context_window": 1000000,
-      "pricing": {
-        "input": 2.5,
-        "output": 12.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "perplexity/sonar-pro-search": {
       "name": "Perplexity: Sonar Pro Search",
       "description": "Exclusively available on the OpenRouter API, Sonar Pro's new Pro Search mode is Perplexity's most advanced agentic search system. It is designed for deeper reasoning and analysis. Pricing is based...",
@@ -3999,19 +4195,6 @@
       "pricing": {
         "input": 0.13,
         "output": 0.52
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5-pro": {
-      "name": "OpenAI: GPT-5 Pro",
-      "description": "GPT-5 Pro is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and...",
-      "context_window": 400000,
-      "pricing": {
-        "input": 15,
-        "output": 120
       },
       "inputs": {
         "text": true,
@@ -4128,18 +4311,6 @@
         "text": true
       }
     },
-    "moonshotai/kimi-k2-0905": {
-      "name": "MoonshotAI: Kimi K2 0905",
-      "description": "Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2). It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0.6,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "nousresearch/hermes-4-405b": {
       "name": "Nous: Hermes 4 405B",
       "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",
@@ -4210,19 +4381,6 @@
       "pricing": {
         "input": 0.05,
         "output": 0.4
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5-nano:batch": {
-      "name": "OpenAI: GPT-5 Nano (batch)",
-      "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
-      "context_window": 400000,
-      "pricing": {
-        "input": 0.03,
-        "output": 0.2
       },
       "inputs": {
         "text": true,
@@ -4362,18 +4520,6 @@
         "text": true
       }
     },
-    "qwen/qwen3-235b-a22b-thinking-2507": {
-      "name": "Qwen: Qwen3 235B A22B Thinking 2507",
-      "description": "Qwen3-235B-A22B-Thinking-2507 is a high-performance, open-weight Mixture-of-Experts (MoE) language model optimized for complex reasoning tasks. It activates 22B of its 235B parameters per forward pass and natively supports up to 262,144...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0.15,
-        "output": 1.5
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "qwen/qwen3-coder": {
       "name": "Qwen: Qwen3 Coder 480B A35B",
       "description": "Qwen3-Coder-480B-A35B-Instruct is a Mixture-of-Experts (MoE) code generation model developed by the Qwen team. It is optimized for agentic coding tasks such as function calling, tool use, and long-context reasoning over...",
@@ -4419,18 +4565,6 @@
       "pricing": {
         "input": 0.07,
         "output": 0.1
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "moonshotai/kimi-k2": {
-      "name": "MoonshotAI: Kimi K2 0711",
-      "description": "Kimi K2 Instruct is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It is optimized for...",
-      "context_window": 131072,
-      "pricing": {
-        "input": 0.57,
-        "output": 2.3
       },
       "inputs": {
         "text": true
@@ -4521,45 +4655,6 @@
         "image": true
       }
     },
-    "google/gemini-2.5-flash": {
-      "name": "Google: Gemini 2.5 Flash",
-      "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater...",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "google/gemini-2.5-pro": {
-      "name": "Google: Gemini 2.5 Pro",
-      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 1.25,
-        "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/o3-pro": {
-      "name": "OpenAI: o3 Pro",
-      "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently...",
-      "context_window": 200000,
-      "pricing": {
-        "input": 20,
-        "output": 80
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "google/gemini-2.5-pro-preview": {
       "name": "Google: Gemini 2.5 Pro Preview 06-05",
       "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
@@ -4632,19 +4727,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "openai/o3": {
-      "name": "OpenAI: o3",
-      "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
-      "context_window": 200000,
-      "pricing": {
-        "input": 2,
-        "output": 8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "openai/gpt-4.1": {
@@ -4856,18 +4938,6 @@
         "text": true
       }
     },
-    "mistralai/mistral-saba": {
-      "name": "Mistral: Saba",
-      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",
-      "context_window": 32768,
-      "pricing": {
-        "input": 0.2,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "aion-labs/aion-rp-llama-3.1-8b": {
       "name": "AionLabs: Aion-RP 1.0 (8B)",
       "description": "Aion-RP-Llama-3.1-8B ranks the highest in the character evaluation portion of the RPBench-Auto benchmark, a roleplaying-specific variant of Arena-Hard-Auto, where LLMs evaluate each other’s responses. It is a fine-tuned base model...",
@@ -5033,18 +5103,6 @@
         "image": true
       }
     },
-    "mistralai/mistral-large-2407": {
-      "name": "Mistral Large 2407",
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "context_window": 131072,
-      "pricing": {
-        "input": 2,
-        "output": 6
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "qwen/qwen-2.5-coder-32b-instruct": {
       "name": "Qwen2.5 Coder 32B Instruct",
       "description": "Qwen2.5-Coder is the latest series of Code-Specific Qwen large language models (formerly known as CodeQwen). Qwen2.5-Coder brings the following improvements upon CodeQwen1.5: - Significantly improvements in **code generation**, **code reasoning**...",
@@ -5064,18 +5122,6 @@
       "pricing": {
         "input": 0.4,
         "output": 0.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "anthracite-org/magnum-v4-72b": {
-      "name": "Magnum v4 72B",
-      "description": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).\n\nThe model is fine-tuned on top of [Qwen2.5 72B](https://openrouter.ai/qwen/qwen-",
-      "context_window": 32768,
-      "pricing": {
-        "input": 3,
-        "output": 5
       },
       "inputs": {
         "text": true
@@ -5124,18 +5170,6 @@
       "pricing": {
         "input": 2.5,
         "output": 10
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "sao10k/l3.1-euryale-70b": {
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b).",
-      "context_window": 131072,
-      "pricing": {
-        "input": 0.85,
-        "output": 0.85
       },
       "inputs": {
         "text": true
@@ -5266,82 +5300,6 @@
         "image": true
       }
     },
-    "mistralai/mixtral-8x22b-instruct": {
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
-      "context_window": 65536,
-      "pricing": {
-        "input": 2,
-        "output": 6
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "mistralai/mistral-large": {
-      "name": "Mistral Large 3",
-      "description": "Mistral's open-weight flagship — top-tier reasoning and multilingual support",
-      "context_window": 262000,
-      "max_output": 16384,
-      "inputs": {
-        "text": true,
-        "image": false,
-        "pdf": false,
-        "docx": false
-      },
-      "pricing": {
-        "input": 0.5,
-        "output": 1.5
-      }
-    },
-    "openai/gpt-3.5-turbo-0613": {
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021.",
-      "context_window": 4095,
-      "pricing": {
-        "input": 1,
-        "output": 2
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "openai/gpt-3.5-turbo-16k": {
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",
-      "context_window": 16385,
-      "pricing": {
-        "input": 3,
-        "output": 4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "mancer/weaver": {
-      "name": "Mancer: Weaver (alpha)",
-      "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",
-      "context_window": 8000,
-      "pricing": {
-        "input": 0.75,
-        "output": 1
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "undi95/remm-slerp-l2-13b": {
-      "name": "ReMM SLERP 13B",
-      "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge",
-      "context_window": 6144,
-      "pricing": {
-        "input": 0.45,
-        "output": 0.65
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "gryphe/mythomax-l2-13b": {
       "name": "MythoMax 13B",
       "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge",
@@ -5349,18 +5307,6 @@
       "pricing": {
         "input": 0.06,
         "output": 0.06
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "openai/gpt-4": {
-      "name": "OpenAI: GPT-4",
-      "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning...",
-      "context_window": 8191,
-      "pricing": {
-        "input": 30,
-        "output": 60
       },
       "inputs": {
         "text": true
@@ -5465,6 +5411,482 @@
       "inputs": {
         "text": true,
         "image": true
+      }
+    },
+    "inclusionai/ling-3.2-flash:free": {
+      "name": "inclusionAI: Ling 3.2 Flash (free)",
+      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "baidu/ernie-5.5-flash-preview:free": {
+      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+      "context_window": 1024000,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nex-agi/nex-n2.6": {
+      "name": "Nex AGI: Nex-N2.6",
+      "description": "Nex-N2.6 is an agentic model from Nex AGI, built on [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16) with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involve tools. Compared with...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.12,
+        "output": 0.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "particle-ai/particle-1:free": {
+      "name": "Particle AI: Particle-1 (free)",
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "recursive/flint-v1.0:free": {
+      "name": "Recursive: Flint (free)",
+      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "moondream/moondream3-preview": {
+      "name": "Moondream: Moondream 3 Preview",
+      "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with...",
+      "context_window": 32000,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moondream/moondream3.1-9b-a2b": {
+      "name": "Moondream: Moondream 3.1",
+      "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and...",
+      "context_window": 32000,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "stepfun/step-5-preview": {
+      "name": "StepFun: Step 5 Preview",
+      "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1,
+        "output": 2.7
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "upstage/solar-mini4": {
+      "name": "Upstage: Solar Mini 4",
+      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
+      "context_window": 524288,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nex-agi/nex-n2.5-mini": {
+      "name": "Nex AGI: Nex-N2.5-Mini",
+      "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.1
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "nex-agi/nex-n2.5-pro": {
+      "name": "Nex AGI: Nex-N2.5-Pro",
+      "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.08,
+        "output": 0.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "tencent/hy4-preview": {
+      "name": "Tencent: Hy4 preview",
+      "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.83,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "inclusionai/ling-3.0-tiny": {
+      "name": "inclusionAI: Ling 3.0 Tiny",
+      "description": "Ling 3.0 Tiny is a mixture-of-experts model from InclusionAI, with 1.3B active parameters out of 7.9B total. It is designed for responsive agents, instruction following, and multi-turn conversations, with switchable...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.02,
+        "output": 0.05
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "tencent/hy3": {
+      "name": "Tencent: Hy3",
+      "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.14,
+        "output": 0.58
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "z-ai/glm-5.2:batch": {
+      "name": "Z.ai: GLM 5.2 (batch)",
+      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+      "context_window": 512000,
+      "pricing": {
+        "input": 0.7,
+        "output": 2.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nvidia/nemotron-3.5-content-safety": {
+      "name": "NVIDIA: Nemotron 3.5 Content Safety",
+      "description": "NVIDIA Nemotron 3.5 Content Safety is a compact 4B-parameter multimodal guardrail model from NVIDIA, fine-tuned from Google Gemma-3-4B. It moderates both inputs to and responses from LLMs and VLMs, accepting...",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.2,
+        "output": 0.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistralai/devstral-2512": {
+      "name": "Mistral: Devstral 2 2512",
+      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.4,
+        "output": 2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "amazon/nova-premier-v1": {
+      "name": "Amazon: Nova Premier 1.0",
+      "description": "Amazon Nova Premier is the most capable of Amazon’s multimodal models for complex reasoning tasks and for use as the best teacher for distilling custom models.",
+      "context_window": 1000000,
+      "pricing": {
+        "input": 2.5,
+        "output": 12.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-pro": {
+      "name": "OpenAI: GPT-5 Pro",
+      "description": "GPT-5 Pro is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and...",
+      "context_window": 400000,
+      "pricing": {
+        "input": 15,
+        "output": 120
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moonshotai/kimi-k2-0905": {
+      "name": "MoonshotAI: Kimi K2 0905",
+      "description": "Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2). It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.6,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "openai/gpt-5-nano:batch": {
+      "name": "OpenAI: GPT-5 Nano (batch)",
+      "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
+      "context_window": 400000,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "qwen/qwen3-235b-a22b-thinking-2507": {
+      "name": "Qwen: Qwen3 235B A22B Thinking 2507",
+      "description": "Qwen3-235B-A22B-Thinking-2507 is a high-performance, open-weight Mixture-of-Experts (MoE) language model optimized for complex reasoning tasks. It activates 22B of its 235B parameters per forward pass and natively supports up to 262,144...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.15,
+        "output": 1.5
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "moonshotai/kimi-k2": {
+      "name": "MoonshotAI: Kimi K2 0711",
+      "description": "Kimi K2 Instruct is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It is optimized for...",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.57,
+        "output": 2.3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "google/gemini-2.5-flash": {
+      "name": "Google: Gemini 2.5 Flash",
+      "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-2.5-pro": {
+      "name": "Google: Gemini 2.5 Pro",
+      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1.25,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/o3-pro": {
+      "name": "OpenAI: o3 Pro",
+      "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently...",
+      "context_window": 200000,
+      "pricing": {
+        "input": 20,
+        "output": 80
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/o3": {
+      "name": "OpenAI: o3",
+      "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
+      "context_window": 200000,
+      "pricing": {
+        "input": 2,
+        "output": 8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistralai/mistral-saba": {
+      "name": "Mistral: Saba",
+      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",
+      "context_window": 32768,
+      "pricing": {
+        "input": 0.2,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "mistralai/mistral-large-2407": {
+      "name": "Mistral Large 2407",
+      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
+      "context_window": 131072,
+      "pricing": {
+        "input": 2,
+        "output": 6
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "anthracite-org/magnum-v4-72b": {
+      "name": "Magnum v4 72B",
+      "description": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).\n\nThe model is fine-tuned on top of [Qwen2.5 72B](https://openrouter.ai/qwen/qwen-",
+      "context_window": 32768,
+      "pricing": {
+        "input": 3,
+        "output": 5
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "sao10k/l3.1-euryale-70b": {
+      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
+      "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b).",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.85,
+        "output": 0.85
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "mistralai/mixtral-8x22b-instruct": {
+      "name": "Mistral: Mixtral 8x22B Instruct",
+      "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
+      "context_window": 65536,
+      "pricing": {
+        "input": 2,
+        "output": 6
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "mistralai/mistral-large": {
+      "name": "Mistral Large 3",
+      "description": "Mistral's open-weight flagship — top-tier reasoning and multilingual support",
+      "context_window": 262000,
+      "max_output": 16384,
+      "inputs": {
+        "text": true,
+        "image": false,
+        "pdf": false,
+        "docx": false
+      },
+      "pricing": {
+        "input": 0.5,
+        "output": 1.5
+      }
+    },
+    "openai/gpt-3.5-turbo-0613": {
+      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
+      "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021.",
+      "context_window": 4095,
+      "pricing": {
+        "input": 1,
+        "output": 2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "openai/gpt-3.5-turbo-16k": {
+      "name": "OpenAI: GPT-3.5 Turbo 16k",
+      "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",
+      "context_window": 16385,
+      "pricing": {
+        "input": 3,
+        "output": 4
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "mancer/weaver": {
+      "name": "Mancer: Weaver (alpha)",
+      "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",
+      "context_window": 8000,
+      "pricing": {
+        "input": 0.75,
+        "output": 1
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "undi95/remm-slerp-l2-13b": {
+      "name": "ReMM SLERP 13B",
+      "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge",
+      "context_window": 6144,
+      "pricing": {
+        "input": 0.45,
+        "output": 0.65
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "openai/gpt-4": {
+      "name": "OpenAI: GPT-4",
+      "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning...",
+      "context_window": 8191,
+      "pricing": {
+        "input": 30,
+        "output": 60
+      },
+      "inputs": {
+        "text": true
       }
     },
     "openrouter/bodybuilder": {
@@ -8171,5 +8593,5 @@
       }
     }
   },
-  "_syncedAt": "2026-11-27T10:48:19.516Z"
+  "_syncedAt": "2026-12-12T16:04:41.085Z"
 }

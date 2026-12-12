@@ -34,6 +34,16 @@
         "image": true
       }
     },
+    "zai-org/glm-5.3-flash-z-ai": {
+      "name": "GLM 5.3 Flash Z Ai",
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while reducing compute overhead.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "zai-org/glm-5.3-flashX": {
       "name": "GLM 5.3 FlashX",
       "description": "GLM-5.3-FlashX is a speed-optimized version built on the same foundation as GLM-5.3-Flash. Targeted at low-latency use cases including programming, Agents and real-time customer service, it features a 1 million token context window.",
@@ -188,6 +198,26 @@
         "docx": false
       }
     },
+    "qwen/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "description": "Qwen4-35B-A3B is the open-source version from the latest flagship series of the Qwen (Tongyi Qianwen) family, released in December 2026. It utilizes a sparse Mixture-of-Experts (MoE) architecture with a total of 35 billion parameters—of which approximately 3 billion are activated per step—and suppor",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "stepfun/step-5": {
+      "name": "Step 5",
+      "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it delivers stronger performance in software engineering and professional knowledge work while using substantia",
+      "context_window": 1000000,
+      "max_output": 64000,
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "qwen/qwen3-vl-plus": {
       "name": "Qwen3 VL Plus",
       "description": "The Qwen3 series VL models effectively integrates thinking and non-thinking modes, achieving world-leading performance in visual agent capabilities on public benchmark datasets such as OS World. This version features comprehensive upgrades in areas like visual coding, spatial perception, and multimo",
@@ -330,16 +360,6 @@
         "text": true
       }
     },
-    "moonshotai/kimi-k2.5": {
-      "name": "Kimi K2.5",
-      "description": "Kimi K2.5 is the latest flagship iteration of Moonshot AI's large language model series, representing a significant leap in multimodal and agentic capabilities. It features a native multimodal architecture supporting both visual and text inputs, alongside versatile thinking and non-thinking modes. T",
-      "context_window": 262144,
-      "max_output": 262144,
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "zai-org/glm-4.7": {
       "name": "GLM-4.7",
       "description": "GLM-4.7 is Z.AI's latest flagship model, with major upgrades focused on advanced coding capabilities and more reliable multi-step reasoning and execution. It shows clear gains in complex agent workflows, while delivering a more natural conversational experience and stronger front-end design sensibil",
@@ -354,24 +374,6 @@
       "description": "As the latest iteration in the GLM series, GLM-4.6 achieves comprehensive enhancements across multiple domains, including real-world coding, long-context processing, reasoning, searching, writing, and agentic applications. ",
       "context_window": 204800,
       "max_output": 131072,
-      "inputs": {
-        "text": true
-      }
-    },
-    "moonshotai/kimi-k2-0905": {
-      "name": "Kimi K2 0905",
-      "description": "Kimi K2 0905 is the September update of Kimi K2 0711. It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It supports long-context inference up to 256k tokens, extended from the previous ",
-      "context_window": 262144,
-      "max_output": 262144,
-      "inputs": {
-        "text": true
-      }
-    },
-    "moonshotai/kimi-k2-instruct": {
-      "name": "Kimi K2 Instruct",
-      "description": "Kimi K2 is a state-of-the-art mixture-of-experts (MoE) language model with 32 billion activated parameters and 1 trillion total parameters. Trained with the Muon optimizer, Kimi K2 achieves exceptional performance across frontier knowledge, reasoning, and coding tasks while being meticulously optimi",
-      "context_window": 131072,
-      "max_output": 32768,
       "inputs": {
         "text": true
       }
@@ -403,15 +405,6 @@
         "text": true
       }
     },
-    "qwen/qwen3-vl-30b-a3b-instruct": {
-      "name": "qwen/qwen3-vl-30b-a3b-instruct",
-      "context_window": 131072,
-      "max_output": 32768,
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "qwen/qwen-mt-plus": {
       "name": "Qwen MT Plus",
       "description": "Qwen-MT is a large language model optimized for machine translation, built upon the foundation of the Tongyi Qianwen model. It supports translation across 92 languages — including Chinese, English, Japanese, Korean, French, Spanish, German, Thai, Indonesian, Vietnamese, Arabic, and more — enabling s",
@@ -419,6 +412,43 @@
       "max_output": 8192,
       "inputs": {
         "text": true
+      }
+    },
+    "moonshotai/kimi-k2.5": {
+      "name": "Kimi K2.5",
+      "description": "Kimi K2.5 is the latest flagship iteration of Moonshot AI's large language model series, representing a significant leap in multimodal and agentic capabilities. It features a native multimodal architecture supporting both visual and text inputs, alongside versatile thinking and non-thinking modes. T",
+      "context_window": 262144,
+      "max_output": 262144,
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moonshotai/kimi-k2-0905": {
+      "name": "Kimi K2 0905",
+      "description": "Kimi K2 0905 is the September update of Kimi K2 0711. It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It supports long-context inference up to 256k tokens, extended from the previous ",
+      "context_window": 262144,
+      "max_output": 262144,
+      "inputs": {
+        "text": true
+      }
+    },
+    "moonshotai/kimi-k2-instruct": {
+      "name": "Kimi K2 Instruct",
+      "description": "Kimi K2 is a state-of-the-art mixture-of-experts (MoE) language model with 32 billion activated parameters and 1 trillion total parameters. Trained with the Muon optimizer, Kimi K2 achieves exceptional performance across frontier knowledge, reasoning, and coding tasks while being meticulously optimi",
+      "context_window": 131072,
+      "max_output": 32768,
+      "inputs": {
+        "text": true
+      }
+    },
+    "qwen/qwen3-vl-30b-a3b-instruct": {
+      "name": "qwen/qwen3-vl-30b-a3b-instruct",
+      "context_window": 131072,
+      "max_output": 32768,
+      "inputs": {
+        "text": true,
+        "image": true
       }
     },
     "minimax/minimax-m3.1-flash": {
@@ -1706,5 +1736,5 @@
       }
     }
   },
-  "_syncedAt": "2026-11-27T10:48:34.888Z"
+  "_syncedAt": "2026-12-12T16:04:59.742Z"
 }

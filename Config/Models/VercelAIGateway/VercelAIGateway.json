@@ -306,6 +306,20 @@
         "image": true
       }
     },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen 4 35B A3B",
+      "description": "Qwen 4 35B A3B is the first open-weight model in the Qwen 4 family: a natively multimodal mixture-of-experts model with 35 billion total and about 3 billion active parameters. It takes text, image, and video input with a 1M-token context window, and is built for agentic coding, professional knowledg",
+      "context_window": 1000000,
+      "max_output": 262144,
+      "pricing": {
+        "input": 0.06,
+        "output": 0.36
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "alibaba/qwen4-max": {
       "name": "Qwen 4 Max",
       "description": "Qwen 4 Max brings deeper knowledge, richer world understanding, and stronger coding and agentic capabilities. It is built for real-world tasks, from complex coding and knowledge work to front-end builds and professional software workflows.",
@@ -318,6 +332,19 @@
       "inputs": {
         "text": true,
         "image": true
+      }
+    },
+    "amazon/ergo-1.0": {
+      "name": "Ergo 1.0",
+      "description": "Amazon Ergo 1.0 on Amazon Bedrock, served through Global cross-Region inference by default and US Geo cross-Region inference through the geo-us endpoint. It has a 1,048,576-token context window, up to 131,072 output tokens, adjustable reasoning effort (low through max), tool calling, structured outp",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1,
+        "output": 3
+      },
+      "inputs": {
+        "text": true
       }
     },
     "amazon/nova-2-lite": {
@@ -1107,20 +1134,6 @@
         "image": true
       }
     },
-    "google/gemini-2.5-flash-batch": {
-      "name": "Gemini 2.5 Flash (Batch)",
-      "description": "Gemini 2.5 Flash is a thinking model that offers great, well-rounded capabilities. It is designed to offer a balance between price and performance with multimodal support and a 1M token context window.",
-      "context_window": 1000000,
-      "max_output": 64000,
-      "pricing": {
-        "input": 0.15,
-        "output": 1.25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "google/gemini-2.5-flash-lite": {
       "name": "Gemini 2.5 Flash Lite",
       "description": "Gemini 2.5 Flash-Lite is a balanced, low-latency model with configurable thinking budgets and tool connectivity (e.g., Google Search grounding and code execution). It supports multimodal input and offers a 1M-token context window.",
@@ -1157,20 +1170,6 @@
       "pricing": {
         "input": 1.25,
         "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "google/gemini-2.5-pro-batch": {
-      "name": "Gemini 2.5 Pro (Batch)",
-      "description": "Gemini 2.5 Pro is our most advanced reasoning Gemini model, capable of solving complex problems. Gemini 2.5 Pro can comprehend vast datasets and challenging problems from different information sources, including text, audio, images, video, and even entire code repositories.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.63,
-        "output": 5
       },
       "inputs": {
         "text": true,
@@ -1435,6 +1434,20 @@
       "description": "Gemini Nano Banana 2.1 is optimized for image understanding and generation and offers a balance of price and performance.",
       "context_window": 131072,
       "max_output": 32768,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-nano-banana-3": {
+      "name": "Gemini Nano Banana 3",
+      "description": "Gemini Nano Banana 3 generates and edits images from text and image prompts, with selectable thinking levels to trade latency for spatial reasoning and output sizes up to 4K.",
+      "context_window": 131072,
+      "max_output": 65536,
       "pricing": {
         "input": 1.5,
         "output": 7.5
@@ -1738,6 +1751,20 @@
         "image": true
       }
     },
+    "meta/llama-guard-4-12b": {
+      "name": "Llama Guard 4 12B",
+      "description": "Llama Guard 4 is Meta's 12-billion-parameter multimodal safety classifier, pruned from Llama 4 Scout and fine-tuned to classify prompts and model responses, including ones that contain images. It answers safe or unsafe and lists the content categories a message violates. Served by DeepInfra.",
+      "context_window": 163840,
+      "max_output": 163840,
+      "pricing": {
+        "input": 0.18,
+        "output": 0.18
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "meta/muse-ember": {
       "name": "Muse Ember",
       "description": "Muse Ember is Meta’s multimodal language model for conversational, reasoning, and agentic applications. It supports text and image understanding, tool calling, structured outputs, and document input, with a 1,048,576-token context window for working with large prompts and extended conversations. Imp",
@@ -1746,6 +1773,20 @@
       "pricing": {
         "input": 0.1,
         "output": 0.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "meta/muse-ember-1.1": {
+      "name": "Muse Ember 1.1",
+      "description": "Muse Ember 1.1 is Meta's multimodal language model for conversational, reasoning, and agentic applications, succeeding Muse Ember 1.0. It supports text and image understanding, tool calling, structured outputs, and document input, with a 1,048,576-token context window and six reasoning levels from m",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
       },
       "inputs": {
         "text": true,
@@ -1925,6 +1966,20 @@
       "pricing": {
         "input": 0.15,
         "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "minimax/minimax-m4": {
+      "name": "MiniMax M4",
+      "description": "MiniMax M4 is MiniMax's 3T-parameter flagship model with a 1M-token context window, built for long-horizon coding across large codebases. It reasons on every request with adjustable reasoning effort, supports tool use, and accepts text and image input.",
+      "context_window": 1000000,
+      "max_output": 262144,
+      "pricing": {
+        "input": 0.8,
+        "output": 3.1
       },
       "inputs": {
         "text": true,
@@ -2505,34 +2560,6 @@
         "image": true
       }
     },
-    "openai/gpt-5-fast": {
-      "name": "GPT-5 (Fast)",
-      "description": "GPT-5 is OpenAI's flagship language model that excels at complex reasoning, broad real-world knowledge, code-intensive, and multi-step agentic tasks.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.5,
-        "output": 20
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5-batch": {
-      "name": "GPT-5 (Batch)",
-      "description": "GPT-5 is OpenAI's flagship language model that excels at complex reasoning, broad real-world knowledge, code-intensive, and multi-step agentic tasks.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.63,
-        "output": 5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "openai/gpt-5-codex": {
       "name": "GPT-5-Codex",
       "description": "GPT-5-Codex is a version of GPT-5 optimized for agentic coding tasks in Codex or similar environments.",
@@ -2560,34 +2587,6 @@
         "image": true
       }
     },
-    "openai/gpt-5-mini-fast": {
-      "name": "GPT-5 mini (Fast)",
-      "description": "GPT-5 mini is a cost optimized model that excels at reasoning/chat tasks. It offers an optimal balance between speed, cost, and capability.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.45,
-        "output": 3.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5-mini-batch": {
-      "name": "GPT-5 mini (Batch)",
-      "description": "GPT-5 mini is a cost optimized model that excels at reasoning/chat tasks. It offers an optimal balance between speed, cost, and capability.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.13,
-        "output": 1
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "openai/gpt-5-nano": {
       "name": "GPT-5 nano",
       "description": "GPT-5 nano is a high throughput model that excels at simple instruction or classification tasks.",
@@ -2596,48 +2595,6 @@
       "pricing": {
         "input": 0.05,
         "output": 0.4
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5-nano-batch": {
-      "name": "GPT-5 nano (Batch)",
-      "description": "GPT-5 nano is a high throughput model that excels at simple instruction or classification tasks.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.03,
-        "output": 0.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5-pro": {
-      "name": "GPT-5 pro",
-      "description": "GPT-5 pro uses more compute to think harder and provide consistently better answers. Since GPT-5 pro is designed to tackle tough problems, some requests may take several minutes to finish.",
-      "context_window": 400000,
-      "max_output": 272000,
-      "pricing": {
-        "input": 15,
-        "output": 120
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5-pro-batch": {
-      "name": "GPT-5 pro (Batch)",
-      "description": "GPT-5 pro uses more compute to think harder and provide consistently better answers. Since GPT-5 pro is designed to tackle tough problems, some requests may take several minutes to finish.",
-      "context_window": 400000,
-      "max_output": 272000,
-      "pricing": {
-        "input": 7.5,
-        "output": 60
       },
       "inputs": {
         "text": true,
@@ -3388,6 +3345,34 @@
         "image": true
       }
     },
+    "openai/gpt-6.3-astra": {
+      "name": "GPT-6.3 Astra",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research. It can follow a project's conventions, check its work, and try a different approach when a check fails. It accepts text and images, generates text, and supports a 1,050,000-token context window with u",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8,
+        "output": 40
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6.3-astra-fast": {
+      "name": "GPT-6.3 Astra (Fast)",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research. It can follow a project's conventions, check its work, and try a different approach when a check fails. It accepts text and images, generates text, and supports a 1,050,000-token context window with u",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 16,
+        "output": 80
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "openai/gpt-oss-120b": {
       "name": "GPT OSS 120B",
       "description": "This model excels at efficient reasoning across science, math, and coding applications. It’s ideal for real-time coding assistance, processing large documents for Q&A and summarization, agentic research workflows, and regulated on-premises workloads.",
@@ -3454,34 +3439,6 @@
         "image": true
       }
     },
-    "openai/o3": {
-      "name": "o3",
-      "description": "OpenAI's o3 is their most powerful reasoning model, setting new state-of-the-art benchmarks in coding, math, science, and visual perception. It excels at complex queries requiring multi-faceted analysis, with particular strength in analyzing images, charts, and graphics.",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 2,
-        "output": 8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/o3-fast": {
-      "name": "o3 (Fast)",
-      "description": "OpenAI's o3 is their most powerful reasoning model, setting new state-of-the-art benchmarks in coding, math, science, and visual perception. It excels at complex queries requiring multi-faceted analysis, with particular strength in analyzing images, charts, and graphics.",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 3.5,
-        "output": 14
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "openai/o3-mini": {
       "name": "o3-mini",
       "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini.",
@@ -3493,20 +3450,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "openai/o3-pro": {
-      "name": "o3 Pro",
-      "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently better answers.",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 20,
-        "output": 80
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "openai/o4-mini": {
@@ -3589,9 +3532,9 @@
         "image": true
       }
     },
-    "recursive/flint-v1.0": {
-      "name": "Flint",
-      "description": "Flint is Recursive's open-weight mixture-of-experts model for agentic coding, with 40 billion total parameters and 2.5 billion active per token. It returns its reasoning alongside the answer and supports tool calling and structured outputs.",
+    "recursive/flint-v1.1": {
+      "name": "Flint v1.1",
+      "description": "Flint v1.1 is an updated release of Recursive's open-weight mixture-of-experts model for agentic coding, with 40 billion total parameters and 2.5 billion active per token. It returns its reasoning alongside the answer and supports tool calling and structured outputs.",
       "context_window": 262144,
       "max_output": 262144,
       "pricing": {
@@ -3615,9 +3558,9 @@
         "text": true
       }
     },
-    "reflection/beam-free": {
-      "name": "Beam 1.0 (Free)",
-      "description": "Beam is Reflection’s reasoning model for coding and agentic workflows, combining strong coding capabilities with fast, low-latency inference.",
+    "reflection/beam-contributor": {
+      "name": "Beam 1.0 Contributor",
+      "description": "Beam 1.0 Contributor is Reflection's Beam reasoning model for coding and agentic workflows, offered free under contributor terms: Reflection may use prompts and outputs to improve its models.",
       "context_window": 1048576,
       "max_output": 131072,
       "pricing": {
@@ -3710,6 +3653,19 @@
         "text": true
       }
     },
+    "scaledown/toolcall": {
+      "name": "Toolcall",
+      "description": "ScaleDown Toolcall is a task-specific model for tool selection. Given a conversation and up to 64 function tool definitions, it returns exactly one tool call in the OpenAI tool_calls format, constrained to the supplied tools so the function name always exists and the arguments validate against that ",
+      "context_window": 1000000,
+      "max_output": 0,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "stealth/glyph-cluster": {
       "name": "Glyph Cluster",
       "description": "Glyph Cluster is an anonymous reasoning model in early access. Prompts and outputs may be retained by the provider.",
@@ -3737,6 +3693,20 @@
         "image": true
       }
     },
+    "stepfun/step-5": {
+      "name": "Step 5",
+      "description": "Step 5 is StepFun's flagship model for agentic work, including software engineering, knowledge work, web design, and interactive applications. It accepts text, image, and video input with a 1M-token context window, and supports tool calling, structured outputs, prompt caching, and adjustable reasoni",
+      "context_window": 1000000,
+      "max_output": 64000,
+      "pricing": {
+        "input": 1,
+        "output": 2.7
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "stepfun/step-5-preview": {
       "name": "Step 5 Preview",
       "description": "Step 5 Preview is StepFun’s flagship AI model for agentic coding, professional knowledge work, and financial analysis. Built on a sparse Mixture-of-Experts architecture with 600B total parameters and 27B active per token, it combines a 1M-token context window with vision input. From building interac",
@@ -3745,6 +3715,20 @@
       "pricing": {
         "input": 1,
         "output": 2.7
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "subquadratic/subq-savant-1.4": {
+      "name": "SubQ Savant 1.4",
+      "description": "SubQ Savant 1.4 is Subquadratic's long-context reasoning model. It reads up to 4,194,304 tokens in one request, always reasons before it answers, and supports tool calling, JSON schema structured outputs, and image and PDF input.",
+      "context_window": 4194304,
+      "max_output": 4194304,
+      "pricing": {
+        "input": 0,
+        "output": 0
       },
       "inputs": {
         "text": true,
@@ -4363,6 +4347,20 @@
         "image": true
       }
     },
+    "zai/glm-5.4": {
+      "name": "GLM 5.4",
+      "description": "GLM-5.4 on Baseten is Z.ai's first Loop Transformer model, served in fp8, built for coding and agentic work. It accepts text and image input and supports always-on reasoning, tool calling, structured outputs, and automatic prefix caching, with a 1,048,576-token context window.",
+      "context_window": 1048576,
+      "max_output": 262144,
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "zai/glm-5v-turbo": {
       "name": "GLM 5V Turbo",
       "description": "GLM-5V-Turbo is Z.AI’s first multimodal coding foundation model, built for vision-based coding tasks. It can natively process multimodal inputs such as images, video, and text, while also excelling at long-horizon planning, complex coding, and action execution. Deeply optimized for agent workflows, ",
@@ -4375,6 +4373,200 @@
       "inputs": {
         "text": true,
         "image": true
+      }
+    },
+    "google/gemini-2.5-flash-batch": {
+      "name": "Gemini 2.5 Flash (Batch)",
+      "description": "Gemini 2.5 Flash is a thinking model that offers great, well-rounded capabilities. It is designed to offer a balance between price and performance with multimodal support and a 1M token context window.",
+      "context_window": 1000000,
+      "max_output": 64000,
+      "pricing": {
+        "input": 0.15,
+        "output": 1.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-2.5-pro-batch": {
+      "name": "Gemini 2.5 Pro (Batch)",
+      "description": "Gemini 2.5 Pro is our most advanced reasoning Gemini model, capable of solving complex problems. Gemini 2.5 Pro can comprehend vast datasets and challenging problems from different information sources, including text, audio, images, video, and even entire code repositories.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.63,
+        "output": 5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-fast": {
+      "name": "GPT-5 (Fast)",
+      "description": "GPT-5 is OpenAI's flagship language model that excels at complex reasoning, broad real-world knowledge, code-intensive, and multi-step agentic tasks.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.5,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-batch": {
+      "name": "GPT-5 (Batch)",
+      "description": "GPT-5 is OpenAI's flagship language model that excels at complex reasoning, broad real-world knowledge, code-intensive, and multi-step agentic tasks.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.63,
+        "output": 5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-mini-fast": {
+      "name": "GPT-5 mini (Fast)",
+      "description": "GPT-5 mini is a cost optimized model that excels at reasoning/chat tasks. It offers an optimal balance between speed, cost, and capability.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.45,
+        "output": 3.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-mini-batch": {
+      "name": "GPT-5 mini (Batch)",
+      "description": "GPT-5 mini is a cost optimized model that excels at reasoning/chat tasks. It offers an optimal balance between speed, cost, and capability.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.13,
+        "output": 1
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-nano-batch": {
+      "name": "GPT-5 nano (Batch)",
+      "description": "GPT-5 nano is a high throughput model that excels at simple instruction or classification tasks.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-pro": {
+      "name": "GPT-5 pro",
+      "description": "GPT-5 pro uses more compute to think harder and provide consistently better answers. Since GPT-5 pro is designed to tackle tough problems, some requests may take several minutes to finish.",
+      "context_window": 400000,
+      "max_output": 272000,
+      "pricing": {
+        "input": 15,
+        "output": 120
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-pro-batch": {
+      "name": "GPT-5 pro (Batch)",
+      "description": "GPT-5 pro uses more compute to think harder and provide consistently better answers. Since GPT-5 pro is designed to tackle tough problems, some requests may take several minutes to finish.",
+      "context_window": 400000,
+      "max_output": 272000,
+      "pricing": {
+        "input": 7.5,
+        "output": 60
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/o3": {
+      "name": "o3",
+      "description": "OpenAI's o3 is their most powerful reasoning model, setting new state-of-the-art benchmarks in coding, math, science, and visual perception. It excels at complex queries requiring multi-faceted analysis, with particular strength in analyzing images, charts, and graphics.",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 2,
+        "output": 8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/o3-fast": {
+      "name": "o3 (Fast)",
+      "description": "OpenAI's o3 is their most powerful reasoning model, setting new state-of-the-art benchmarks in coding, math, science, and visual perception. It excels at complex queries requiring multi-faceted analysis, with particular strength in analyzing images, charts, and graphics.",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 3.5,
+        "output": 14
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/o3-pro": {
+      "name": "o3 Pro",
+      "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently better answers.",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 20,
+        "output": 80
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "recursive/flint-v1.0": {
+      "name": "Flint",
+      "description": "Flint is Recursive's open-weight mixture-of-experts model for agentic coding, with 40 billion total parameters and 2.5 billion active per token. It returns its reasoning alongside the answer and supports tool calling and structured outputs.",
+      "context_window": 262144,
+      "max_output": 262144,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "reflection/beam-free": {
+      "name": "Beam 1.0 (Free)",
+      "description": "Beam is Reflection’s reasoning model for coding and agentic workflows, combining strong coding capabilities with fast, low-latency inference.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
       }
     },
     "alibaba/qwen-3-235b": {
@@ -5800,5 +5992,5 @@
       }
     }
   },
-  "_syncedAt": "2026-11-27T10:48:39.885Z"
+  "_syncedAt": "2026-12-12T16:05:05.294Z"
 }

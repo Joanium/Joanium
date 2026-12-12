@@ -5,6 +5,12 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "MiniMax-M4-Highspeed": {
+      "name": "MiniMax M4 Highspeed"
+    },
+    "MiniMax-M4": {
+      "name": "MiniMax M4"
+    },
     "MiniMax-M3.1-Flash": {
       "name": "MiniMax M3 1 FLASH"
     },
@@ -124,5 +130,5 @@
       }
     }
   },
-  "_syncedAt": "2026-11-27T10:48:26.408Z"
+  "_syncedAt": "2026-12-12T16:04:51.013Z"
 }
