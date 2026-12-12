@@ -6,6 +6,27 @@ Versions use `YYYY.MMDD.PATCH` (e.g. `2026.511.0`).
 
 ---
 
+## [2026.1212.0] - 2026-12-12
+
+* Updated AI Models
+* Chore(deps): Bump actions/setup-node from 7.1.0 to 7.2.0
+* Chore(deps-dev): Bump markdownlint-cli from 0.50.0 to 0.50.1
+* Chore(deps-dev): Bump lint-staged from 17.6.3 to 17.7.0
+* Chore(deps): Bump mammoth from 1.13.0 to 1.13.1
+* Chore(deps-dev): Bump prettier from 3.10.1 to 3.10.2
+* Chore(deps-dev): Bump electron from 45.5.0 to 45.6.1
+* Chore(deps): Bump github/codeql-action/analyze from 4.39.0 to 4.39.5
+* Chore(deps): Bump github/codeql-action/autobuild from 4.39.0 to 4.39.5
+* Chore(deps): Bump github/codeql-action/init from 4.39.2 to 4.39.5
+* Chore(deps): Bump github/codeql-action from 4.39.3 to 4.39.5
+* Chore(deps-dev): Bump cross-spawn
+* Chore(deps): Bump glob
+* Chore(deps-dev): Bump lint-staged from 17.6.2 to 17.6.3
+* Chore(deps-dev): Bump eslint from 10.15.0 to 10.16.0
+* Chore(deps-dev): Bump electron from 45.4.1 to 45.5.0
+
+---
+
 ## [2026.1127.0] - 2026-11-27
 
 * Updated AI Models
