@@ -1,13 +1,14 @@
-@import '../Common/Common.css';
+@import '../../Common/Common.css';
 
 .joanium-button {
   border: 0;
   border-radius: var(--radius-md);
+  corner-shape: superellipse(1.25);
   align-items: center;
   justify-content: center;
   display: inline-flex;
   gap: 10px;
-  cursor: pointer;
+  cursor: default;
   font: inherit;
   transition:
     transform var(--transition-lift),
@@ -26,12 +27,13 @@
 }
 
 .joanium-button:not(:disabled):hover {
-  transform: translateY(-2px);
+  transform: translateY(-1px);
   box-shadow: var(--glass-shadow-raised);
 }
 
 .joanium-button:not(:disabled):active {
-  transform: scale(0.975);
+  transform: var(--press-scale);
+  box-shadow: var(--glass-rim);
   transition-duration: 80ms;
 }
 
@@ -52,13 +54,13 @@
 .joanium-button--primary {
   color: var(--color-text);
   background: linear-gradient(135deg, #e8b0f2 0%, var(--color-accent) 100%);
-  box-shadow: var(--shadow-button-primary);
+  box-shadow: var(--glass-shadow);
 }
 
 .joanium-button--secondary {
   color: var(--color-text-accent);
   background: var(--color-surface-raised);
-  box-shadow: var(--shadow-button-secondary);
+  box-shadow: var(--glass-shadow);
 }
 
 .joanium-button--ghost {

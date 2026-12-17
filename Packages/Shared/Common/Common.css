@@ -98,7 +98,8 @@
   --transition-fast: 140ms cubic-bezier(0.2, 0, 0, 1);
   --transition-base: 200ms cubic-bezier(0.2, 0, 0, 1);
   --transition-slow: 280ms var(--transition-spring);
-  --transition-lift: 320ms cubic-bezier(0.2, 0.86, 0.28, 1.18);
+  --transition-lift: 340ms cubic-bezier(0.22, 1.36, 0.36, 1);
+  --press-scale: none;
 
   /* ── Semantic colours ─────────────────────────────────────────────────── */
   /* Define once here; use var(--color-danger) / rgba(var(--color-danger-rgb), α) everywhere. */
@@ -152,31 +153,22 @@
 
   --color-chat-app-background:
     radial-gradient(ellipse at 46% 40%, #fcf9ff 0%, transparent 61%),
-    radial-gradient(ellipse 72% 95% at 103% 107%, #bdaefa, transparent 74%),
-    radial-gradient(ellipse 64% 76% at 84% 88%, #f3b7e9, transparent 74%),
-    radial-gradient(ellipse 66% 92% at -6% 2%, #dfbaf6, transparent 78%),
+    radial-gradient(ellipse 72% 95% at 103% 107%, #bdaefab3, transparent 74%),
+    radial-gradient(ellipse 64% 76% at 84% 88%, #f3b7e9b3, transparent 74%),
+    radial-gradient(ellipse 66% 92% at -6% 2%, #dfbaf6bf, transparent 78%),
     linear-gradient(135deg, #f9edf8, #ede9fd 56%, #f6e0f4);
 
-  --glass-fill: rgba(255, 255, 255, 0.4);
-  --glass-fill-hover: rgba(255, 255, 255, 0.64);
-  --glass-highlight: rgba(255, 255, 255, 0.96);
-  --glass-edge: rgba(255, 255, 255, 0.56);
-  --glass-reflection: rgba(255, 255, 255, 0.62);
-  --glass-sheen: linear-gradient(
-    155deg,
-    rgba(255, 255, 255, 0.42),
-    rgba(255, 255, 255, 0.08) 49%,
-    transparent 70%,
-    rgba(255, 255, 255, 0.22)
-  );
-  --glass-blur: blur(26px) saturate(1.55);
-  --glass-rim:
-    inset 0 1px 0 var(--glass-highlight), inset 0 0 0 1px var(--glass-edge),
-    inset 0 -1px 3px var(--color-border);
+  --glass-fill: rgba(255, 255, 255, 0.54);
+  --glass-fill-hover: rgba(255, 255, 255, 0.78);
+  --glass-highlight: rgba(255, 255, 255, 0.64);
+  --glass-edge: rgba(255, 255, 255, 0.26);
+  --glass-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.18), transparent);
+  --glass-blur: blur(26px) saturate(1.12);
+  --glass-rim: inset 0 1px var(--glass-highlight), inset 0 0 0 1px var(--glass-edge);
   --glass-shadow:
-    var(--glass-rim), 0 1px 2px var(--color-shadow), 0 6px 16px -6px var(--color-shadow-deep);
+    var(--glass-rim), 0 1px 2px var(--color-shadow), 0 4px 10px -5px var(--color-shadow-deep);
   --glass-shadow-raised:
-    var(--glass-rim), 0 2px 6px var(--color-shadow), 0 16px 38px -10px var(--color-shadow-deep);
+    var(--glass-rim), 0 2px 4px var(--color-shadow), 0 10px 26px -9px var(--color-shadow-deep);
   --glass-focus: var(--glass-shadow), 0 0 0 2px var(--color-border-focus);
   --color-accent-ink: #853f9f;
   --color-accent-solid: #9244ae;
@@ -310,17 +302,11 @@
 
   /* ── Semantic colours ─────────────────────────────────────────────── */
 
-  --glass-fill: rgba(59, 48, 76, 0.46);
-  --glass-fill-hover: rgba(85, 68, 106, 0.64);
-  --glass-highlight: rgba(255, 255, 255, 0.22);
-  --glass-edge: rgba(255, 255, 255, 0.09);
-  --glass-reflection: rgba(246, 224, 255, 0.16);
-  --glass-sheen: linear-gradient(
-    155deg,
-    rgba(255, 255, 255, 0.1),
-    transparent 58%,
-    rgba(221, 190, 255, 0.04)
-  );
+  --glass-fill: rgba(59, 48, 76, 0.62);
+  --glass-fill-hover: rgba(85, 68, 106, 0.72);
+  --glass-highlight: rgba(255, 255, 255, 0.1);
+  --glass-edge: rgba(255, 255, 255, 0.045);
+  --glass-sheen: linear-gradient(180deg, rgba(221, 190, 255, 0.045), transparent);
   --color-accent-ink: #e7acff;
 
   --color-danger: #f4a09a;
@@ -382,7 +368,8 @@
   /* ── Chat shell ───────────────────────────────────────────────────── */
 
   --color-chat-app-background:
-    radial-gradient(circle at 14% 18%, rgba(80, 30, 110, 0.6), transparent 28%),
+    radial-gradient(ellipse at 0% 0%, rgba(80, 30, 110, 0.42), transparent 65%),
+    radial-gradient(ellipse at 96% 105%, rgba(var(--color-accent-rgb), 0.12), transparent 58%),
     linear-gradient(180deg, #130b1e 0%, #0e0816 100%);
 
   --color-chat-shell-surface: #140d20;
@@ -499,6 +486,12 @@
   --scrollbar-track: rgba(180, 130, 220, 0.06);
   --scrollbar-thumb: rgba(180, 130, 220, 0.2);
   --scrollbar-thumb-hover: rgba(180, 130, 220, 0.38);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not(.joanium-motion-reduced) {
+    --press-scale: scale(0.98, 0.94);
+  }
 }
 
 button:focus-visible,

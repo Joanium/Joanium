@@ -21,6 +21,8 @@
 * Use `--color-accent-ink` for text and icons and `--color-accent-solid` behind white text.
 * Animate position with transforms. Reveal a conversation as a unit so the time to
   read the latest message stays the same regardless of history length.
-* Keep pointer reflections behind content. Update the hovered surface at most once
-  per frame and disable reflections when reduced motion is active.
+* Use a soft top highlight and a short shadow. Keep the glass still as the pointer
+  moves. Let only the hovered control respond.
+* Give existing controls soft, continuous corners and a gentle spring on release.
+  Keep their layout and hit areas stable. Avoid decorative characters.
 * Respect both the operating system's reduced motion preference and the app setting.

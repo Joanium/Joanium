@@ -673,6 +673,7 @@
 }
 
 .chat-message__bubble {
+  corner-shape: superellipse(1.3);
   padding: 9px 16px;
   border-radius: var(--radius-md);
   font-size: 15px;
@@ -692,14 +693,14 @@
   background: var(--color-accent-solid);
   color: var(--color-chat-send-foreground);
   box-shadow: var(--shadow-chat-card);
-  border-bottom-right-radius: 6px;
+  border-bottom-right-radius: var(--radius-xs);
 }
 
 .chat-message--assistant .chat-message__bubble {
   background: var(--glass-sheen), var(--color-chat-card-surface);
   color: var(--color-chat-text-title);
   box-shadow: var(--glass-shadow);
-  border-bottom-left-radius: 6px;
+  border-bottom-left-radius: var(--radius-xs);
 }
 
 .chat-message--error .chat-message__bubble {
@@ -1263,6 +1264,7 @@
 }
 
 .chat-composer {
+  corner-shape: superellipse(1.4);
   position: relative;
   isolation: isolate;
   animation: chat-fade-in 380ms var(--transition-spring) 90ms backwards;
@@ -1275,6 +1277,7 @@
 }
 
 .chat-composer::before {
+  corner-shape: inherit;
   content: '';
   position: absolute;
   inset: 0;
@@ -1282,14 +1285,13 @@
   pointer-events: none;
   border-radius: inherit;
   background:
-    var(--glass-sheen), color-mix(in srgb, var(--color-chat-input-surface) 62%, transparent);
-  box-shadow: var(--glass-rim);
+    var(--glass-sheen), color-mix(in srgb, var(--color-chat-input-surface) 72%, transparent);
   transition: background-color var(--transition-slow);
   backdrop-filter: var(--glass-blur);
 }
 
 .chat-composer:focus-within::before {
-  background-color: color-mix(in srgb, var(--color-chat-input-surface) 72%, transparent);
+  background-color: color-mix(in srgb, var(--color-chat-input-surface) 82%, transparent);
 }
 
 .chat-composer:focus-within {
@@ -2283,7 +2285,7 @@
 }
 
 .chat-composer__footer button:enabled:active {
-  transform: scale(0.95);
+  transform: var(--press-scale);
   transition-duration: 80ms;
 }
 
@@ -4116,7 +4118,7 @@ summary.chat-terminal-call__header::marker {
   align-items: center;
   gap: 8px;
   height: 40px;
-  padding: 0 16px 0 14px;
+  padding: 0 14px 0 8px;
   border-radius: var(--radius-pill);
   background: var(--glass-sheen), var(--glass-fill);
   box-shadow: var(--glass-shadow);
@@ -4134,14 +4136,15 @@ summary.chat-terminal-call__header::marker {
 }
 
 .chat-prompt-bubble:hover {
-  transform: translateY(-2px) scale(1.025);
+  transform: translateY(-1px);
   background-color: var(--glass-fill-hover);
   box-shadow: var(--glass-shadow-raised);
   color: var(--color-chat-text-title);
 }
 
 .chat-prompt-bubble:active {
-  transform: scale(0.97);
+  transform: var(--press-scale);
+  box-shadow: var(--glass-rim);
   transition-duration: 80ms;
 }
 
@@ -4149,15 +4152,25 @@ summary.chat-terminal-call__header::marker {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 16px;
-  height: 16px;
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+  border-radius: var(--radius-pill);
+  background: rgba(var(--color-accent-rgb), 0.13);
   flex-shrink: 0;
   color: var(--color-accent-ink);
   transition: transform var(--transition-lift);
 }
 
-.chat-prompt-bubble:hover .chat-prompt-bubble__icon {
-  transform: rotate(-7deg) scale(1.12);
+@media (prefers-reduced-motion: no-preference) {
+  .joanium-motion-full .chat-prompt-bubble:hover .chat-prompt-bubble__icon {
+    transform: scale(1.1);
+  }
+
+  .joanium-motion-full .chat-prompt-bubble:active .chat-prompt-bubble__icon {
+    transform: scale(0.94);
+    transition-duration: 80ms;
+  }
 }
 
 .chat-prompt-bubble__icon svg {
@@ -4392,6 +4405,7 @@ summary.chat-terminal-call__header::marker {
 
 /* Card */
 .tech-feed__card {
+  corner-shape: superellipse(1.4);
   display: flex;
   align-items: flex-start;
   gap: 12px;
@@ -4402,7 +4416,7 @@ summary.chat-terminal-call__header::marker {
   background: var(--glass-sheen), var(--glass-fill);
   box-shadow: var(--glass-shadow);
   text-align: left;
-  cursor: pointer;
+  cursor: default;
   transition:
     background-color var(--transition-base),
     box-shadow var(--transition-base),
@@ -4413,7 +4427,7 @@ summary.chat-terminal-call__header::marker {
 .tech-feed__card:hover {
   background-color: var(--glass-fill-hover);
   box-shadow: var(--glass-shadow-raised);
-  transform: translateY(-3px);
+  transform: translateY(-1px);
 }
 
 .tech-feed__card:active {

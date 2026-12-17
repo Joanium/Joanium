@@ -112,7 +112,7 @@
   box-shadow: var(--glass-shadow);
   transition:
     background-color var(--transition-base),
-    transform var(--transition-base);
+    transform var(--transition-lift);
   border: 0;
   -webkit-app-region: no-drag;
 }
@@ -134,10 +134,23 @@
   box-shadow: var(--glass-shadow);
   transition:
     opacity var(--transition-base),
-    transform var(--transition-base),
+    transform var(--transition-lift),
     box-shadow var(--transition-base);
   border: 0;
   -webkit-app-region: no-drag;
+}
+
+:is(
+    .agents-form__btn-save,
+    .agents-form__btn-cancel,
+    .chat-templates__btn-save,
+    .chat-templates__btn-cancel,
+    .chat-projects__btn-save,
+    .chat-projects__btn-cancel
+  ):enabled:active {
+  transform: var(--press-scale);
+  box-shadow: var(--glass-rim);
+  transition-duration: 80ms;
 }
 
 :is(.agents-form__btn-save, .chat-templates__btn-save, .chat-projects__btn-save):disabled {
