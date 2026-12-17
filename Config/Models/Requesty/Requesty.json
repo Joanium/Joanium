@@ -5,6 +5,215 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "typesafe/jev-1.16.0": {
+      "name": "Jev 1 16 0",
+      "description": "Jev 1.16 is TypeSafe's first long-term-support System One model, with improved image and long-context handling.",
+      "context_window": 64000,
+      "max_output": 1024,
+      "pricing": {
+        "input": 0.04,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "doubleword/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served by Doubleword.",
+      "context_window": 1048576,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "melious/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in the EU by Melious.",
+      "context_window": 1000000,
+      "max_output": 384000,
+      "pricing": {
+        "input": 0.23,
+        "output": 1.14
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "parasail/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in FP8 by Parasail.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "deepinfra/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in FP8 by DeepInfra.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.29
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "fireworks/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served by Fireworks.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "lyceum/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in the EU by Lyceum.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.33,
+        "output": 1.3
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "tensorx/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update of DeepSeek V4.1 Flash, a 552B parameter Mixture-of-Experts model with native vision, 1M context window, 64K max output, thinking and non-thinking modes, tool calling, structured JSON output, and prompt caching. Served in the EU via TensorX with z",
+      "context_window": 1048576,
+      "max_output": 64000,
+      "pricing": {
+        "input": 0.33,
+        "output": 1.32
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Compared to 1017, it delivers major benchmark gains across agentic coding, computer use, science and math (61",
+      "context_window": 1000000,
+      "max_output": 384000,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "sail/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek's December 14 multimodal Flash checkpoint with improved parallel tool calling. Served via Sail Research.",
+      "context_window": 1048576,
+      "max_output": 384000,
+      "pricing": {
+        "input": 0.09,
+        "output": 0.3
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "sference/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in the EU by Sference.",
+      "context_window": 1048576,
+      "max_output": 393216,
+      "pricing": {
+        "input": 0.35,
+        "output": 1.32
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "together/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in FP4 by Together AI.",
+      "context_window": 1000000,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.24,
+        "output": 0.96
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.3-astra@us-west-2": {
+      "name": "Gpt 6 3 Astra@us West 2",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.3-astra@us-east-2": {
+      "name": "Gpt 6 3 Astra@us East 2",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.3-astra@us-east-1": {
+      "name": "Gpt 6 3 Astra@us East 1",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "openai/gpt-6.3-astra": {
       "name": "Gpt 6 3 Astra",
       "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
@@ -27,6 +236,76 @@
       "pricing": {
         "input": 2.16,
         "output": 10.82
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6.3-astra@eastus2": {
+      "name": "Gpt 6 3 Astra@eastus2",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and professional work.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8,
+        "output": 40
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6.3-astra@germanywestcentral": {
+      "name": "Gpt 6 3 Astra@germanywestcentral",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and professional work.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6.3-astra@polandcentral": {
+      "name": "Gpt 6 3 Astra@polandcentral",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and professional work.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6.3-astra@swedencentral": {
+      "name": "Gpt 6 3 Astra@swedencentral",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and professional work.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6.3-astra@westeurope": {
+      "name": "Gpt 6 3 Astra@westeurope",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and professional work.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8.8,
+        "output": 44
       },
       "inputs": {
         "text": true,
@@ -319,6 +598,34 @@
       },
       "inputs": {
         "text": true
+      }
+    },
+    "melious/ergo-1.0": {
+      "name": "Ergo 1 0",
+      "description": "Amazon Ergo is an open-weight reasoning model for software engineering and agentic workflows. Melious hosts it in Finland with limited preview capacity.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1,
+        "output": 3
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "nebius/glm-5.4": {
+      "name": "Glm 5 4",
+      "description": "Z.ai's multimodal reasoning model for multi-step software engineering.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
       }
     },
     "vertex/gemini-4-neon": {
@@ -811,6 +1118,20 @@
         "image": true
       }
     },
+    "vertex/claude-fable-5.2": {
+      "name": "Claude Fable 5 2",
+      "description": "Claude Fable 5.2 is Anthropic's model for long-running technical work.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8,
+        "output": 40
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "tencent/hy4": {
       "name": "Hy4",
       "description": "Hy4 is Tencent's flagship model and the official release after Hy4 Preview, with stronger agentic capabilities and better performance on long-horizon, real-world productivity tasks. It adds image input for the first time and supports a 1M token context window, optional reasoning, tool calling and st",
@@ -1175,20 +1496,6 @@
         "image": true
       }
     },
-    "lyceum/kimi-k3.1-pro": {
-      "name": "Kimi K3 1 PRO",
-      "description": "Kimi K3.1 Pro is the first model in the K3.1 series and Kimi's most capable flagship to date, a 3T class model with native visual understanding and a 1M token context window. It brings substantial gains in coding, 3D creation, financial research and modeling, and suits software engineering, knowledg",
-      "context_window": 1048576,
-      "max_output": 262144,
-      "pricing": {
-        "input": 2,
-        "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "moonshot/kimi-k3.1-pro": {
       "name": "Kimi K3 1 PRO",
       "description": "Kimi K3.1 Pro is the first model in the K3.1 series and Kimi's most capable flagship to date, a 3T class model with native visual understanding and a 1M token context window. It brings substantial gains in coding, 3D creation, financial research and modeling, and suits software engineering, knowledg",
@@ -1245,6 +1552,34 @@
         "image": true
       }
     },
+    "lyceum/kimi-k3.1-pro": {
+      "name": "Kimi K3 1 PRO",
+      "description": "Kimi K3.1 Pro is the first model in the K3.1 series and Kimi's most capable flagship to date, a 3T class model with native visual understanding and a 1M token context window. It brings substantial gains in coding, 3D creation, financial research and modeling, and suits software engineering, knowledg",
+      "context_window": 1048576,
+      "max_output": 262144,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "sail/kimi-k3.1-pro": {
+      "name": "Kimi K3 1 PRO",
+      "description": "Moonshot AI's post-trained K3 model for long-context coding, visual reasoning, and multi-step tasks. Served via Sail Research.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 1.5,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "melious/clef-flash": {
       "name": "Clef FLASH",
       "context_window": 0,
@@ -1274,20 +1609,6 @@
     "fireworks/minimax-m3.1-flash": {
       "name": "Minimax M3 1 FLASH",
       "description": "MiniMax's multimodal model for coding, tool use and long-context reasoning, served via Fireworks Serverless.",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "pricing": {
-        "input": 0.15,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "nebius/minimax-m3.1-flash": {
-      "name": "Minimax M3 1 FLASH",
-      "description": "MiniMax-M3.1-Flash is a native multimodal mixture-of-experts model for coding, agentic workflows, computer use, and cybersecurity. It supports text, image, and video inputs with a context window of up to 1M tokens. Hosted on Nebius.",
       "context_window": 1048576,
       "max_output": 943718,
       "pricing": {
@@ -1459,6 +1780,19 @@
       "pricing": {
         "input": 0.3,
         "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "fireworks/deepseek-v4.1-flash-1017:flex": {
+      "name": "Deepseek V4 1 FLASH 1017:flex",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
       },
       "inputs": {
         "text": true,
@@ -3601,6 +3935,18 @@
         "text": true
       }
     },
+    "fireworks/glm-5.3:flex": {
+      "name": "Glm 5 3:flex",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.7,
+        "output": 2.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "tensorx/glm-5.3": {
       "name": "Glm 5 3",
       "description": "GLM 5.3 is the latest Z.ai flagship model for long horizon coding, reasoning, and agentic workflows. It builds on GLM 5.2 with a 1M token context window, stronger engineering task performance, and multiple thinking effort levels. Released under the MIT license, it is designed for sustained work over",
@@ -3995,19 +4341,6 @@
       "pricing": {
         "input": 0.07,
         "output": 0.14
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "inceptron/deepseek-v4-flash-0731": {
-      "name": "Deepseek V4 FLASH 0731",
-      "description": "DeepSeek V4 Flash 0731 is the stable successor to the V4 Flash preview, with improved coding, reasoning, and tool use.",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "pricing": {
-        "input": 0.13,
-        "output": 0.5
       },
       "inputs": {
         "text": true
@@ -4449,34 +4782,6 @@
       "pricing": {
         "input": 3,
         "output": 15
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "thinkingmachines/inkling": {
-      "name": "Inkling",
-      "description": "Inkling is a large MoE hybrid reasoning model from Thinking Machines with audio and vision input support and a 64K context window.",
-      "context_window": 65536,
-      "max_output": 32768,
-      "pricing": {
-        "input": 1.87,
-        "output": 4.68
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "thinkingmachines/inkling-256k": {
-      "name": "Inkling 256K",
-      "description": "Inkling 256K is the extended context variant of Inkling, a large MoE hybrid reasoning model from Thinking Machines with audio and vision input support and a 256K context window.",
-      "context_window": 262144,
-      "max_output": 32768,
-      "pricing": {
-        "input": 1.87,
-        "output": 4.68
       },
       "inputs": {
         "text": true,
@@ -5256,32 +5561,6 @@
       "pricing": {
         "input": 1.05,
         "output": 3.3
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "inceptron/glm-5.2": {
-      "name": "Glm 5 2",
-      "description": "GLM 5.2 is the latest Z.ai flagship model for long horizon coding, reasoning, and agentic workflows. It improves on GLM 5.1 with a 1M token context window, stronger engineering task performance, multiple thinking effort levels, and architectural changes that reduce long context inference cost while ",
-      "context_window": 1000000,
-      "max_output": 1000000,
-      "pricing": {
-        "input": 1.2,
-        "output": 4.2
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "mistral/glm-5-2": {
-      "name": "Glm 5 2",
-      "description": "GLM 5.2 by Z.ai is an open weights MoE model (744B total / 40B active parameters) served by Mistral on EU infrastructure with no Mistral modifications. 1M token context window, 128K max output. Text only. Supports reasoning, function calling, structured outputs, predicted outputs and prefix. Built f",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 1.54,
-        "output": 4.84
       },
       "inputs": {
         "text": true
@@ -8319,20 +8598,6 @@
         "image": true
       }
     },
-    "openai/gpt-5-pro": {
-      "name": "Gpt 5 PRO",
-      "description": "GPT-5 Pro is OpenAI’s extended-reasoning tier of GPT-5, built to push reliability on hard problems, long tool chains, and agentic workflows. It keeps GPT-5’s multimodal skills and very large context (API page lists up to 400K tokens) while allocating more compute to think longer and plan better, imp",
-      "context_window": 400000,
-      "max_output": 272000,
-      "pricing": {
-        "input": 15,
-        "output": 120
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "zai/GLM-4.6": {
       "name": "GLM 4 6",
       "description": "GLM-4.6 is Z AI’s latest flagship model, designed to push agentic and coding performance further. It expands the context window from 128K to 200K tokens, improves reasoning and tool-use capabilities, and delivers stronger results in coding benchmarks and real-world development workflows. GLM-4.6 dem",
@@ -8447,34 +8712,6 @@
     "bedrock/claude-sonnet-4-5@us-west-2": {
       "name": "Claude Sonnet 4 5@us West 2",
       "description": "Anthropic's most intelligent model. The first hybrid reasoning model on the market with the highest level of intelligence and capability with toggleable extended thinking. Top-tier results in reasoning, coding, multilingual tasks, long-context handling, honesty, and image processing.",
-      "context_window": 200000,
-      "max_output": 64000,
-      "pricing": {
-        "input": 3.3,
-        "output": 16.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/claude-sonnet-4-5": {
-      "name": "Claude Sonnet 4 5",
-      "description": "The first hybrid reasoning model on the market with the highest level of intelligence and capability with toggleable extended thinking. Top-tier results in reasoning, coding, multilingual tasks, long-context handling, honesty, and image processing.",
-      "context_window": 200000,
-      "max_output": 64000,
-      "pricing": {
-        "input": 3,
-        "output": 15
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/claude-sonnet-4-5@us-east5": {
-      "name": "Claude Sonnet 4 5@us East5",
-      "description": "The first hybrid reasoning model on the market with the highest level of intelligence and capability with toggleable extended thinking. Top-tier results in reasoning, coding, multilingual tasks, long-context handling, honesty, and image processing.",
       "context_window": 200000,
       "max_output": 64000,
       "pricing": {
@@ -8662,34 +8899,6 @@
         "image": true
       }
     },
-    "openai/gpt-5:flex": {
-      "name": "Gpt 5:flex",
-      "description": "GPT-5 is OpenAI's flagship model for coding, reasoning, and agentic tasks across domains.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.63,
-        "output": 5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5:priority": {
-      "name": "Gpt 5:priority",
-      "description": "GPT-5 is OpenAI's flagship model for coding, reasoning, and agentic tasks across domains.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.5,
-        "output": 20
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-5-mini": {
       "name": "Gpt 5 MINI",
       "description": "GPT-5 mini is a faster, more cost-efficient version of GPT-5. It's great for well-defined tasks and precise prompts.",
@@ -8768,34 +8977,6 @@
         "text": true
       }
     },
-    "openai/gpt-5-mini:flex": {
-      "name": "Gpt 5 Mini:flex",
-      "description": "GPT-5 mini is a faster, more cost-efficient version of GPT-5. It's great for well-defined tasks and precise prompts.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.13,
-        "output": 1
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5-mini:priority": {
-      "name": "Gpt 5 Mini:priority",
-      "description": "GPT-5 is OpenAI's flagship model for coding, reasoning, and agentic tasks across domains.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.45,
-        "output": 3.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-5-nano": {
       "name": "Gpt 5 Nano",
       "description": "GPT-5 Nano is our fastest, cheapest version of GPT-5. It's great for summarization and classification tasks.",
@@ -8872,64 +9053,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "openai/gpt-5-nano:flex": {
-      "name": "Gpt 5 Nano:flex",
-      "description": "GPT-5 nano is OpenAI's fastest, cheapest version of GPT-5. It's great for summarization and classification tasks.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.03,
-        "output": 0.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5": {
-      "name": "GPT-5",
-      "description": "OpenAI flagship routed through Requesty for coding, reasoning, and agentic tasks",
-      "context_window": 400000,
-      "max_output": 128000,
-      "inputs": {
-        "text": true,
-        "image": true,
-        "pdf": false,
-        "docx": false
-      },
-      "pricing": {
-        "input": 1.25,
-        "output": 10
-      }
-    },
-    "openai/gpt-5-nano": {
-      "name": "Gpt 5 Nano",
-      "description": "GPT-5 nano is OpenAI's fastest, cheapest version of GPT-5. It's great for summarization and classification tasks.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.05,
-        "output": 0.4
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5-mini": {
-      "name": "Gpt 5 MINI",
-      "description": "GPT-5 mini is a faster, more cost-efficient version of GPT-5. It's great for well-defined tasks and precise prompts.",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.25,
-        "output": 2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "groq/openai/gpt-oss-120b": {
@@ -9996,20 +10119,6 @@
         "image": true
       }
     },
-    "openai/o3-pro": {
-      "name": "O3 PRO",
-      "description": "The o3 series of models are trained with reinforcement learning to perform complex reasoning. o1 models think before they answer, producing a long internal chain of thought before responding to the user. The o1 reasoning model is designed to solve hard problems across domains. The knowledge cutoff f",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 20,
-        "output": 80
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "deepinfra/Qwen/Qwen3-32B": {
       "name": "Qwen3 32B",
       "description": "Qwen3, the latest generation in the Qwen large language model series, features both dense and mixture-of-experts (MoE) architectures to excel in reasoning, multilingual support, and advanced agent tasks. Its unique ability to switch seamlessly between a thinking mode for complex reasoning and a non-",
@@ -10047,34 +10156,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "openai/o3": {
-      "name": "O3",
-      "description": "The o1 series of models are trained with reinforcement learning to perform complex reasoning. o1 models think before they answer, producing a long internal chain of thought before responding to the user. The o1 reasoning model is designed to solve hard problems across domains. The knowledge cutoff f",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 2,
-        "output": 8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/o3:flex": {
-      "name": "O3:flex",
-      "description": "O3 Flex is a cheaper version of the o3 model",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1,
-        "output": 4
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "openai/gpt-4.1": {
@@ -10820,6 +10901,285 @@
       },
       "inputs": {
         "text": true
+      }
+    },
+    "nebius/minimax-m3.1-flash": {
+      "name": "Minimax M3 1 FLASH",
+      "description": "MiniMax-M3.1-Flash is a native multimodal mixture-of-experts model for coding, agentic workflows, computer use, and cybersecurity. It supports text, image, and video inputs with a context window of up to 1M tokens. Hosted on Nebius.",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "inceptron/deepseek-v4-flash-0731": {
+      "name": "Deepseek V4 FLASH 0731",
+      "description": "DeepSeek V4 Flash 0731 is the stable successor to the V4 Flash preview, with improved coding, reasoning, and tool use.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.13,
+        "output": 0.5
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "thinkingmachines/inkling": {
+      "name": "Inkling",
+      "description": "Inkling is a large MoE hybrid reasoning model from Thinking Machines with audio and vision input support and a 64K context window.",
+      "context_window": 65536,
+      "max_output": 32768,
+      "pricing": {
+        "input": 1.87,
+        "output": 4.68
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "thinkingmachines/inkling-256k": {
+      "name": "Inkling 256K",
+      "description": "Inkling 256K is the extended context variant of Inkling, a large MoE hybrid reasoning model from Thinking Machines with audio and vision input support and a 256K context window.",
+      "context_window": 262144,
+      "max_output": 32768,
+      "pricing": {
+        "input": 1.87,
+        "output": 4.68
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "inceptron/glm-5.2": {
+      "name": "Glm 5 2",
+      "description": "GLM 5.2 is the latest Z.ai flagship model for long horizon coding, reasoning, and agentic workflows. It improves on GLM 5.1 with a 1M token context window, stronger engineering task performance, multiple thinking effort levels, and architectural changes that reduce long context inference cost while ",
+      "context_window": 1000000,
+      "max_output": 1000000,
+      "pricing": {
+        "input": 1.2,
+        "output": 4.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "mistral/glm-5-2": {
+      "name": "Glm 5 2",
+      "description": "GLM 5.2 by Z.ai is an open weights MoE model (744B total / 40B active parameters) served by Mistral on EU infrastructure with no Mistral modifications. 1M token context window, 128K max output. Text only. Supports reasoning, function calling, structured outputs, predicted outputs and prefix. Built f",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.54,
+        "output": 4.84
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "openai/gpt-5-pro": {
+      "name": "Gpt 5 PRO",
+      "description": "GPT-5 Pro is OpenAI’s extended-reasoning tier of GPT-5, built to push reliability on hard problems, long tool chains, and agentic workflows. It keeps GPT-5’s multimodal skills and very large context (API page lists up to 400K tokens) while allocating more compute to think longer and plan better, imp",
+      "context_window": 400000,
+      "max_output": 272000,
+      "pricing": {
+        "input": 15,
+        "output": 120
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-sonnet-4-5": {
+      "name": "Claude Sonnet 4 5",
+      "description": "The first hybrid reasoning model on the market with the highest level of intelligence and capability with toggleable extended thinking. Top-tier results in reasoning, coding, multilingual tasks, long-context handling, honesty, and image processing.",
+      "context_window": 200000,
+      "max_output": 64000,
+      "pricing": {
+        "input": 3,
+        "output": 15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-sonnet-4-5@us-east5": {
+      "name": "Claude Sonnet 4 5@us East5",
+      "description": "The first hybrid reasoning model on the market with the highest level of intelligence and capability with toggleable extended thinking. Top-tier results in reasoning, coding, multilingual tasks, long-context handling, honesty, and image processing.",
+      "context_window": 200000,
+      "max_output": 64000,
+      "pricing": {
+        "input": 3.3,
+        "output": 16.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5:flex": {
+      "name": "Gpt 5:flex",
+      "description": "GPT-5 is OpenAI's flagship model for coding, reasoning, and agentic tasks across domains.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.63,
+        "output": 5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5:priority": {
+      "name": "Gpt 5:priority",
+      "description": "GPT-5 is OpenAI's flagship model for coding, reasoning, and agentic tasks across domains.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.5,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-mini:flex": {
+      "name": "Gpt 5 Mini:flex",
+      "description": "GPT-5 mini is a faster, more cost-efficient version of GPT-5. It's great for well-defined tasks and precise prompts.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.13,
+        "output": 1
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-mini:priority": {
+      "name": "Gpt 5 Mini:priority",
+      "description": "GPT-5 is OpenAI's flagship model for coding, reasoning, and agentic tasks across domains.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.45,
+        "output": 3.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-nano:flex": {
+      "name": "Gpt 5 Nano:flex",
+      "description": "GPT-5 nano is OpenAI's fastest, cheapest version of GPT-5. It's great for summarization and classification tasks.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5": {
+      "name": "GPT-5",
+      "description": "OpenAI flagship routed through Requesty for coding, reasoning, and agentic tasks",
+      "context_window": 400000,
+      "max_output": 128000,
+      "inputs": {
+        "text": true,
+        "image": true,
+        "pdf": false,
+        "docx": false
+      },
+      "pricing": {
+        "input": 1.25,
+        "output": 10
+      }
+    },
+    "openai/gpt-5-nano": {
+      "name": "Gpt 5 Nano",
+      "description": "GPT-5 nano is OpenAI's fastest, cheapest version of GPT-5. It's great for summarization and classification tasks.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5-mini": {
+      "name": "Gpt 5 MINI",
+      "description": "GPT-5 mini is a faster, more cost-efficient version of GPT-5. It's great for well-defined tasks and precise prompts.",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.25,
+        "output": 2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/o3-pro": {
+      "name": "O3 PRO",
+      "description": "The o3 series of models are trained with reinforcement learning to perform complex reasoning. o1 models think before they answer, producing a long internal chain of thought before responding to the user. The o1 reasoning model is designed to solve hard problems across domains. The knowledge cutoff f",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 20,
+        "output": 80
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/o3": {
+      "name": "O3",
+      "description": "The o1 series of models are trained with reinforcement learning to perform complex reasoning. o1 models think before they answer, producing a long internal chain of thought before responding to the user. The o1 reasoning model is designed to solve hard problems across domains. The knowledge cutoff f",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 2,
+        "output": 8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/o3:flex": {
+      "name": "O3:flex",
+      "description": "O3 Flex is a cheaper version of the o3 model",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1,
+        "output": 4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
       }
     },
     "runware/kimi-k3.1-pro": {
@@ -14911,5 +15271,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-12T16:05:01.837Z"
+  "_syncedAt": "2026-12-17T12:53:48.104Z"
 }

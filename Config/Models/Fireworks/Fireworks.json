@@ -35,6 +35,24 @@
     "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast": {
       "name": "Deepseek V4P1 FLASH 1017 Ultrafast"
     },
+    "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
+      "name": "Deepseek V4P1 FLASH 1214"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us": {
+      "name": "Deepseek V4P1 FLASH 1214 Us"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex": {
+      "name": "Deepseek V4P1 FLASH 1214 Flex"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot": {
+      "name": "Deepseek V4P1 FLASH 1214 Spot"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot": {
+      "name": "Deepseek V4P1 FLASH 1214 Us Spot"
+    },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast": {
+      "name": "Deepseek V4P1 FLASH 1214 Ultrafast"
+    },
     "accounts/fireworks/models/ember-1": {
       "name": "Ember 1"
     },
@@ -141,6 +159,9 @@
     "accounts/fireworks/models/minimax-m3p1-flash": {
       "name": "Minimax M3p1 FLASH"
     },
+    "accounts/fireworks/models/minimax-m4": {
+      "name": "Minimax M4"
+    },
     "accounts/fireworks/models/muse-spark-open": {
       "name": "Muse Spark Open"
     },
@@ -183,11 +204,14 @@
     "firerouter/auto": {
       "name": "Auto"
     },
-    "accounts/fireworks/models/qwen3p8-2p4t-a95b": {
-      "name": "Qwen3p8 2p4t A95b"
+    "accounts/fireworks/models/minimax-m4-1209": {
+      "name": "Minimax M4 1209"
     },
     "accounts/fireworks/models/rune": {
       "name": "Rune"
+    },
+    "accounts/fireworks/models/qwen3p8-2p4t-a95b": {
+      "name": "Qwen3p8 2p4t A95b"
     },
     "accounts/fireworks/models/glm-5p2": {
       "name": "Glm 5p2"
@@ -267,5 +291,5 @@
       "name": "Kimi K2p5"
     }
   },
-  "_syncedAt": "2026-12-12T16:04:53.484Z"
+  "_syncedAt": "2026-12-17T12:53:40.699Z"
 }

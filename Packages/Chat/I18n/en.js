@@ -33,6 +33,7 @@ const en = {
     voiceInputDownloadingInitial: 'Preparing local speech model…',
     voiceInputDownloading: 'Downloading local speech model… {progress}%',
     voiceInputNoSpeech: 'No speech was detected. Please try again.',
+    voiceInputSilent: 'Microphone input is too quiet. Check your input device, mute and volume.',
     voiceInputRecordingFailed: 'Could not record audio. Please try again.',
     voiceInputModelFailed:
       'Could not load the local speech model. Check your connection for the first download.',

@@ -4,6 +4,8 @@
 
 The chat composer includes a microphone control for dictation. It requests audio-only microphone access in the Electron main process, records audio in the renderer, and sends 16 kHz mono samples to the Chat main process. The main process transcribes with a local Whisper model supplied by `@huggingface/transformers`. The model downloads once to the user's data directory, and later transcriptions work entirely offline.
 
+Joanium checks 100 ms windows against the original 0.005 RMS threshold so pauses do not mask speech. If no window reaches that level, the composer suggests checking the microphone. Audio passes to Whisper without added gain.
+
 Renderer-side UI components for the chat interface.
 
 ---

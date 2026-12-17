@@ -5,6 +5,9 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+      "name": "DeepSeek V4 1 FLASH 1214"
+    },
     "XingChenAGI/Xing4.1-Preview": {
       "name": "Xing4 1 Preview"
     },
@@ -260,5 +263,5 @@
       "name": "Hy3 Preview"
     }
   },
-  "_syncedAt": "2026-12-12T16:04:56.807Z"
+  "_syncedAt": "2026-12-17T12:53:43.610Z"
 }

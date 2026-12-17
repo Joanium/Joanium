@@ -29,6 +29,9 @@
     "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
       "name": "DeepSeek V4 1 FLASH 1017"
     },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+      "name": "DeepSeek V4 1 FLASH 1214"
+    },
     "deepseek-ai/DeepSeek-V4.1-Flash-fast": {
       "name": "DeepSeek V4 1 FLASH FAST"
     },
@@ -97,6 +100,9 @@
     },
     "parasail-deepseek-v41-flash-1017": {
       "name": "Parasail Deepseek V41 FLASH 1017"
+    },
+    "parasail-deepseek-v41-flash-1214": {
+      "name": "Parasail Deepseek V41 FLASH 1214"
     },
     "parasail-glm-53-flash": {
       "name": "Parasail Glm 53 FLASH"
@@ -435,5 +441,5 @@
       "name": "GLM 5 2 NVFP4"
     }
   },
-  "_syncedAt": "2026-12-12T16:05:09.322Z"
+  "_syncedAt": "2026-12-17T12:53:54.038Z"
 }

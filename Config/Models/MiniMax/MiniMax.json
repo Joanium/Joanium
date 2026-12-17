@@ -5,6 +5,9 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "DeepSeek-Flash": {
+      "name": "DeepSeek FLASH"
+    },
     "MiniMax-M4-Highspeed": {
       "name": "MiniMax M4 Highspeed"
     },
@@ -130,5 +133,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-12T16:04:51.013Z"
+  "_syncedAt": "2026-12-17T12:53:37.828Z"
 }

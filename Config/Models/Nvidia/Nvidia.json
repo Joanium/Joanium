@@ -21,9 +21,6 @@
     "minimaxai/minimax-m3.1-flash": {
       "name": "Minimax M3 1 FLASH"
     },
-    "mistralai/mistral-large-4-1t-a52b": {
-      "name": "Mistral Large 4 1t A52b"
-    },
     "moonshotai/kimi-k3.1-pro": {
       "name": "Kimi K3 1 PRO",
       "context_window": 1048576
@@ -58,8 +55,8 @@
     "nvidia/nemotron-3.5-bolt-e4b": {
       "name": "Nemotron 3 5 Bolt E4b"
     },
-    "nvidia/nemotron-3.5-content-safety": {
-      "name": "Nemotron 3 5 Content Safety"
+    "nvidia/nemotron-3.5-decision-8b": {
+      "name": "Nemotron 3 5 Decision 8B"
     },
     "nvidia/nemotron-3.5-embed-1b": {
       "name": "Nemotron 3 5 Embed 1B"
@@ -88,6 +85,10 @@
     "poolside/laguna-xs-2.1": {
       "name": "Laguna Xs 2 1"
     },
+    "qwen/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3b",
+      "context_window": 1048576
+    },
     "snowflake/arctic-embed-l": {
       "name": "snowflake/arctic-embed-l"
     },
@@ -102,6 +103,12 @@
     },
     "z-ai/glm-5.3-flash": {
       "name": "Glm 5 3 FLASH"
+    },
+    "mistralai/mistral-large-4-1t-a52b": {
+      "name": "Mistral Large 4 1t A52b"
+    },
+    "nvidia/nemotron-3.5-content-safety": {
+      "name": "Nemotron 3 5 Content Safety"
     },
     "01-ai/yi-large": {
       "name": "01-ai/yi-large"
@@ -527,5 +534,5 @@
       "name": "z-ai/glm-5.1"
     }
   },
-  "_syncedAt": "2026-12-12T16:04:38.902Z"
+  "_syncedAt": "2026-12-17T12:53:19.437Z"
 }

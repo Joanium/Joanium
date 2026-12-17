@@ -197,6 +197,11 @@
       "context_window": 1048576,
       "max_output": 65536
     },
+    "lyria-4": {
+      "name": "Lyria 4",
+      "context_window": 1048576,
+      "max_output": 65536
+    },
     "gemini-robotics-er-2-preview": {
       "name": "Gemini Robotics-ER 2 Preview",
       "context_window": 131072,
@@ -280,5 +285,5 @@
       "max_output": 65536
     }
   },
-  "_syncedAt": "2026-12-12T16:04:43.467Z"
+  "_syncedAt": "2026-12-17T12:53:28.713Z"
 }

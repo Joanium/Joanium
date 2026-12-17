@@ -1078,6 +1078,20 @@
         "image": true
       }
     },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek's December 2026 upgrade of the 1017 checkpoint, served by Baseten. It makes parallel tool calls so coding agents finish tasks in fewer round trips, and supports text and image input, reasoning, structured outputs, and automatic prefix caching with a 1,048,576-tok",
+      "context_window": 1048576,
+      "max_output": 262144,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "deepseek/deepseek-v4.1-flash-fast": {
       "name": "DeepSeek V4.1 Flash Fast",
       "description": "Speed-optimized deployment of DeepSeek V4.1 Flash using tensor parallelism and DSpark speculative decoding for faster token output and lower latency.",
@@ -1657,6 +1671,20 @@
         "text": true
       }
     },
+    "juice/juice-1": {
+      "name": "Juice 1",
+      "description": "Juice 1 is Juice AI's web design and HTML generation model. Given a natural-language prompt and optional reference images, it designs a finished, self-contained HTML page with bespoke generated photography, illustrations, cutouts, and inline SVG. It supports streaming and single-response generation ",
+      "context_window": 32000,
+      "max_output": 32000,
+      "pricing": {
+        "input": 4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "liquid/lfm2.5-24b-a2b": {
       "name": "LFM2.5-24B-A2B",
       "description": "LFM2.5-24B-A2B is a text-generation model from Liquid AI with a 128,000-token context window.",
@@ -1834,20 +1862,6 @@
         "image": true
       }
     },
-    "meta/muse-spark-1.2-contributor": {
-      "name": "Muse Spark 1.2 Contributor",
-      "description": "A coding-optimized model with pricing designed for builders. Same model, same capabilities — up to 95% less than Standard. Your inputs and outputs are used to train and improve Meta's AI models.",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "pricing": {
-        "input": 0.1,
-        "output": 0.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "meta/muse-spark-1.3": {
       "name": "Muse Spark 1.3",
       "description": "Muse Spark 1.3 is Meta’s multimodal reasoning model for long-horizon agentic and coding workflows. With a 1M-token context window, reliable tool calling, higher first-attempt accuracy, and native understanding of video, images, and documents, it helps developers build capable coding agents and AI de",
@@ -1856,20 +1870,6 @@
       "pricing": {
         "input": 1.25,
         "output": 4.25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "meta/muse-spark-1.3-contributor": {
-      "name": "Muse Spark 1.3 Contributor",
-      "description": "Muse Spark 1.3 Contributor is Meta’s cost-optimized API option for agentic coding workflows. It offers a 1M-token context window, dependable tool calling, and multimodal perception at $0.10 per million input tokens and $0.20 per million output tokens, with usage permitted to improve Meta’s products.",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "pricing": {
-        "input": 0.1,
-        "output": 0.2
       },
       "inputs": {
         "text": true,
@@ -3532,6 +3532,34 @@
         "image": true
       }
     },
+    "quiverai/arrow-2.5": {
+      "name": "Arrow 2.5",
+      "description": "Preview SVG generation model from QuiverAI that generates, edits, vectorizes and animates SVGs, including icon generation and editing, from text, image or SVG input.",
+      "context_window": 131072,
+      "max_output": 65536,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "quiverai/arrow-2.5-telos": {
+      "name": "Arrow 2.5 Telos",
+      "description": "Higher-refinement variant of QuiverAI's preview Arrow 2.5 SVG generation model, generating, editing, vectorizing and animating SVGs, including icon generation and editing, from text, image or SVG input.",
+      "context_window": 131072,
+      "max_output": 125000,
+      "pricing": {
+        "input": 6,
+        "output": 30
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "recursive/flint-v1.1": {
       "name": "Flint v1.1",
       "description": "Flint v1.1 is an updated release of Recursive's open-weight mixture-of-experts model for agentic coding, with 40 billion total parameters and 2.5 billion active per token. It returns its reasoning alongside the answer and supports tool calling and structured outputs.",
@@ -4369,6 +4397,34 @@
       "pricing": {
         "input": 1.2,
         "output": 4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "meta/muse-spark-1.2-contributor": {
+      "name": "Muse Spark 1.2 Contributor",
+      "description": "A coding-optimized model with pricing designed for builders. Same model, same capabilities — up to 95% less than Standard. Your inputs and outputs are used to train and improve Meta's AI models.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "meta/muse-spark-1.3-contributor": {
+      "name": "Muse Spark 1.3 Contributor",
+      "description": "Muse Spark 1.3 Contributor is Meta’s cost-optimized API option for agentic coding workflows. It offers a 1M-token context window, dependable tool calling, and multimodal perception at $0.10 per million input tokens and $0.20 per million output tokens, with usage permitted to improve Meta’s products.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.2
       },
       "inputs": {
         "text": true,
@@ -5992,5 +6048,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-12T16:05:05.294Z"
+  "_syncedAt": "2026-12-17T12:53:50.955Z"
 }

@@ -5,8 +5,8 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
-    "inkling-2-small": {
-      "name": "Inkling 2 Small"
+    "qwen-3.8-27b": {
+      "name": "Qwen 3 8 27B"
     },
     "gpt-oss-120b": {
       "name": "GPT OSS 120B",
@@ -24,8 +24,8 @@
         "output": 0.6
       }
     },
-    "qwen-3.8-27b": {
-      "name": "Qwen 3 8 27B"
+    "inkling-2-small": {
+      "name": "Inkling 2 Small"
     },
     "gemma-4-31b": {
       "name": "Gemma 4 31B"
@@ -47,5 +47,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-12T16:04:52.041Z"
+  "_syncedAt": "2026-12-17T12:53:39.612Z"
 }

@@ -2346,6 +2346,7 @@ export async function createChatView(
       microphone: strings.composer.voiceInputMicrophoneUnavailable,
       recording: strings.composer.voiceInputRecordingFailed,
       model: strings.composer.voiceInputModelFailed,
+      silent: strings.composer.voiceInputSilent,
       'no-speech': strings.composer.voiceInputNoSpeech,
       start: strings.composer.voiceInputStartFailed,
     };

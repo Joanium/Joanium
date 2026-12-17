@@ -1,19 +1,12 @@
 import { mkdir } from 'node:fs/promises';
+import { hasAudibleInput } from './Utils.js';
 
 const VOICE_MODEL = 'Xenova/whisper-base.en';
-const MINIMUM_SAMPLE_COUNT = 1600;
-const MINIMUM_RMS_AMPLITUDE = 0.005;
 
 function createVoiceTranscriptionError(code, message) {
   const error = new Error(message);
   error.code = code;
   return error;
-}
-
-function hasAudibleSpeech(samples) {
-  let total = 0;
-  for (const sample of samples) total += sample * sample;
-  return Math.sqrt(total / samples.length) >= MINIMUM_RMS_AMPLITUDE;
 }
 
 export function createVoiceTranscriber({ cacheDirectory }) {
@@ -44,12 +37,11 @@ export function createVoiceTranscriber({ cacheDirectory }) {
   }
 
   async function transcribe(samples, onProgress) {
-    if (
-      !(samples instanceof Float32Array) ||
-      samples.length < MINIMUM_SAMPLE_COUNT ||
-      !hasAudibleSpeech(samples)
-    ) {
+    if (!(samples instanceof Float32Array) || samples.length < 1600) {
       throw createVoiceTranscriptionError('no-speech', 'No speech was detected.');
+    }
+    if (!hasAudibleInput(samples)) {
+      throw createVoiceTranscriptionError('silent', 'Microphone signal is too low.');
     }
 
     const transcriber = await getTranscriber(onProgress);

@@ -5,6 +5,16 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "description": "DeepSeek-V4.1-Flash-1214 is the latest lightweight, cost-effective update to the DeepSeek V4.1 Flash family, jointly trained on NVIDIA GPUs and Huawei Ascend 950DT and open-sourced on HuggingFace, with upgraded Agent capabilities while keeping the same API interface and peak/off-peak pricing; it inh",
+      "context_window": 1048576,
+      "max_output": 393216,
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek V4.1 Flash 1017",
       "context_window": 1048576,
@@ -37,6 +47,16 @@
     "zai-org/glm-5.3-flash-z-ai": {
       "name": "GLM 5.3 Flash Z Ai",
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while reducing compute overhead.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "zai-org/glm-5.4": {
+      "name": "GLM 5.4",
+      "description": "GLM-5.4 is Zhipu AI's first flagship model to adopt the Loop Transformer architecture, with newly added visual understanding capabilities, and its programming support has been extended to video production, game development, 3D modeling and mechanical design.",
       "context_window": 1048576,
       "max_output": 131072,
       "inputs": {
@@ -1736,5 +1756,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-12T16:04:59.742Z"
+  "_syncedAt": "2026-12-17T12:53:46.180Z"
 }

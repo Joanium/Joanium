@@ -5,6 +5,69 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "google/lyria-4": {
+      "name": "Google: Lyria 4",
+      "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "juice/juice-1": {
+      "name": "MagicPath: Juice 1",
+      "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+      "context_window": 32000,
+      "pricing": {
+        "input": 3.2,
+        "output": 17.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "scaledown/toolcall-fast:free": {
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+      "context_window": 100000,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.46
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214:batch": {
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "openai/gpt-6.3-astra": {
       "name": "OpenAI: GPT-6.3 Astra",
       "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
@@ -44,13 +107,13 @@
         "image": true
       }
     },
-    "meta/muse-ember-1.1:free": {
-      "name": "Meta: Muse Ember 1.1 (free)",
+    "meta/muse-ember-1.1": {
+      "name": "Meta: Muse Ember 1.1",
       "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
       "context_window": 1048576,
       "pricing": {
-        "input": 0,
-        "output": 0
+        "input": 0.07,
+        "output": 0.35
       },
       "inputs": {
         "text": true,
@@ -1672,19 +1735,6 @@
         "image": true
       }
     },
-    "inclusionai/ling-3.0-flash-vl": {
-      "name": "inclusionAI: Ling 3.0 Flash VL",
-      "description": "Ling 3.0 Flash VL builds on Ling 3.0 Flash (124B total / 5.5B active MoE from InclusionAI), further strengthening its language capabilities while adding native visual perception and advanced visual...",
-      "context_window": 131072,
-      "pricing": {
-        "input": 0.06,
-        "output": 0.18
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
@@ -1993,6 +2043,18 @@
         "text": true
       }
     },
+    "~z-ai/glm-latest:free": {
+      "name": "Z.ai: GLM Latest (free)",
+      "description": "This model always redirects to the latest GLM model from Z.ai.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "tencent/hy-mt2-7b": {
       "name": "Tencent: Hy-MT2-7B",
       "description": "Hy-MT2-7B is a 7B-parameter translation model from Tencent. It supports 33 language pairs and five Chinese dialect and minority-language pairs, with workflows for structured, delimiter-based, contextual, glossary-based, and style-guided translation.",
@@ -2024,6 +2086,18 @@
       "pricing": {
         "input": 0.7,
         "output": 2.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "z-ai/glm-5.3:free": {
+      "name": "Z.ai: GLM 5.3 (free)",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
       },
       "inputs": {
         "text": true
@@ -5413,6 +5487,32 @@
         "image": true
       }
     },
+    "meta/muse-ember-1.1:free": {
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "inclusionai/ling-3.0-flash-vl": {
+      "name": "inclusionAI: Ling 3.0 Flash VL",
+      "description": "Ling 3.0 Flash VL builds on Ling 3.0 Flash (124B total / 5.5B active MoE from InclusionAI), further strengthening its language capabilities while adding native visual perception and advanced visual...",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.06,
+        "output": 0.18
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "inclusionai/ling-3.2-flash:free": {
       "name": "inclusionAI: Ling 3.2 Flash (free)",
       "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
@@ -8593,5 +8693,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-12T16:04:41.085Z"
+  "_syncedAt": "2026-12-17T12:53:24.940Z"
 }

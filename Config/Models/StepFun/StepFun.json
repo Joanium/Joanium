@@ -5,6 +5,9 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "dr-search-api": {
+      "name": "Dr Search API"
+    },
     "step-3.5-flash": {
       "name": "Step 3.5 Flash",
       "description": "Efficient StepFun MoE model for reasoning, tool use, coding, and chat",
@@ -38,15 +41,12 @@
         "docx": false
       }
     },
-    "step-5-preview": {
-      "name": "Step 5 Preview"
-    },
-    "dr-search-api": {
-      "name": "Dr Search API"
-    },
     "step-5": {
       "name": "Step 5"
+    },
+    "step-5-preview": {
+      "name": "Step 5 Preview"
     }
   },
-  "_syncedAt": "2026-12-12T16:05:08.515Z"
+  "_syncedAt": "2026-12-17T12:53:53.364Z"
 }
