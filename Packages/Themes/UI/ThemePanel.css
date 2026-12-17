@@ -10,13 +10,13 @@ html.joanium-theme-dark {
         Without these, any component using var(--color-surface-raised) etc.
         renders with the light-mode lavender surfaces. ─────────────────── */
 
-  --color-text: rgba(255, 250, 244, 0.96);
+  --color-text: rgba(251, 248, 255, 0.97);
   --color-text-label: rgba(240, 224, 210, 0.7);
   --color-text-secondary: rgba(235, 218, 204, 0.72);
   --color-text-muted: rgba(220, 205, 190, 0.6);
-  --color-text-placeholder: rgba(235, 218, 204, 0.42);
+  --color-text-placeholder: rgba(227, 216, 244, 0.62);
   --color-text-accent: rgba(210, 170, 255, 0.9);
-  --color-text-deep: rgba(255, 250, 244, 0.96);
+  --color-text-deep: rgba(251, 248, 255, 0.97);
 
   --color-surface: rgba(36, 28, 46, 0.88);
   --color-surface-raised: rgba(38, 30, 50, 0.82);
@@ -49,10 +49,10 @@ html.joanium-theme-dark {
   --shadow-button-ghost: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
 
   /* Dropdown palette */
-  --dropdown-color-text: rgba(255, 250, 244, 0.96);
+  --dropdown-color-text: rgba(251, 248, 255, 0.97);
   --dropdown-color-text-label: rgba(240, 224, 210, 0.7);
-  --dropdown-color-text-placeholder: rgba(235, 218, 204, 0.42);
-  --dropdown-color-text-selected: rgba(255, 250, 244, 0.96);
+  --dropdown-color-text-placeholder: rgba(227, 216, 244, 0.62);
+  --dropdown-color-text-selected: rgba(251, 248, 255, 0.97);
   --dropdown-color-chevron: rgba(220, 205, 190, 0.6);
   --dropdown-color-border: rgba(255, 255, 255, 0.08);
   --dropdown-color-border-hover: rgba(255, 255, 255, 0.11);
@@ -70,13 +70,13 @@ html.joanium-theme-dark {
   );
 
   /* ── Text ─────────────────────────────────────────────────────────────── */
-  --color-chat-text-title: rgba(255, 250, 244, 0.96);
-  --color-chat-text-secondary: rgba(245, 232, 220, 0.78);
-  --color-chat-text-muted: rgba(235, 218, 204, 0.6);
+  --color-chat-text-title: rgba(251, 248, 255, 0.97);
+  --color-chat-text-secondary: rgba(238, 229, 248, 0.84);
+  --color-chat-text-muted: rgba(224, 212, 242, 0.7);
   --color-chat-text-label: rgba(240, 224, 210, 0.7);
-  --color-chat-text-placeholder: rgba(235, 218, 204, 0.42);
-  --color-chat-tab-text: rgba(235, 218, 204, 0.7);
-  --color-chat-icon: rgba(240, 224, 210, 0.72);
+  --color-chat-text-placeholder: rgba(227, 216, 244, 0.62);
+  --color-chat-tab-text: rgba(235, 224, 248, 0.78);
+  --color-chat-icon: rgba(235, 224, 248, 0.78);
   --color-chat-plan-text: rgba(220, 160, 90, 0.9);
 
   /* ── Shell / canvas surfaces ──────────────────────────────────────────── */
@@ -86,8 +86,11 @@ html.joanium-theme-dark {
   --color-chat-hover-surface: rgba(255, 255, 255, 0.07);
 
   --color-chat-app-background:
-    radial-gradient(circle at 14% 18%, rgba(50, 20, 65, 0.72), transparent 26%),
-    linear-gradient(180deg, #15121a 0%, #1a1520 100%);
+    radial-gradient(ellipse at 46% 40%, #241d30, transparent 62%),
+    radial-gradient(ellipse 76% 82% at 105% 109%, #423b70, transparent 78%),
+    radial-gradient(ellipse 68% 78% at 91% 89%, #522d52, transparent 74%),
+    radial-gradient(ellipse 66% 92% at -6% 2%, #402b55, transparent 78%),
+    linear-gradient(135deg, #17141e, #1e1929 56%, #251a2c);
 
   --color-chat-canvas-background:
     radial-gradient(circle at 24% 8%, rgba(118, 70, 132, 0.24), transparent 28%),
@@ -122,7 +125,7 @@ html.joanium-theme-dark {
 
   /* ── Dock ─────────────────────────────────────────────────────────────── */
   --color-chat-dock-area-background: transparent;
-  --color-chat-dock-surface: rgba(255, 255, 255, 0.07);
+  --color-chat-dock-surface: rgba(36, 30, 48, 0.52);
   --color-chat-dock-divider: rgba(200, 116, 217, 0.14);
   --color-chat-dock-icon: rgba(215, 195, 230, 0.52);
   --color-chat-dock-active-icon: rgba(215, 195, 230, 0.92);
@@ -202,15 +205,6 @@ html.joanium-theme-dark {
   --shadow-chat-send: inset 0 0 0 1px rgba(255, 255, 255, 0.1), 0 10px 18px rgba(0, 0, 0, 0.26);
 }
 
-/* ── Body background ────────────────────────────────────────────────────────── */
-
-html.joanium-theme-dark body {
-  background:
-    radial-gradient(circle at 18% 18%, rgba(118, 70, 132, 0.42), transparent 34%),
-    radial-gradient(circle at 84% 74%, rgba(72, 46, 92, 0.54), transparent 32%),
-    linear-gradient(135deg, #17131a 0%, #211826 52%, #2b1d34 100%);
-}
-
 /* ════════════════════════════════════════════════════════════════════════════
    SHARED: Frosted-glass panel surface
    All panels that use rgba(255,255,255,…) as a card/column background.
@@ -232,72 +226,6 @@ html.joanium-theme-dark .chat-templates__form-card {
     0 10px 28px rgba(0, 0, 0, 0.24);
   backdrop-filter: blur(14px) saturate(1.15);
   -webkit-backdrop-filter: blur(14px) saturate(1.15);
-}
-
-/* ════════════════════════════════════════════════════════════════════════════
-   SHARED: Search bar override
-   All panels override joanium-search__input with warm light tones — must be
-   re-overridden to dark in every context.
-   ════════════════════════════════════════════════════════════════════════════ */
-
-html.joanium-theme-dark .joanium-search__input {
-  background: rgba(44, 36, 54, 0.72);
-  color: var(--color-chat-text-title);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.09),
-    0 4px 14px rgba(0, 0, 0, 0.18);
-}
-
-html.joanium-theme-dark .joanium-search__input::placeholder {
-  color: var(--color-chat-text-placeholder);
-}
-
-html.joanium-theme-dark .joanium-search__input:focus {
-  background: rgba(52, 44, 64, 0.9);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(var(--color-accent-rgb), 0.3),
-    0 6px 22px rgba(0, 0, 0, 0.22);
-}
-
-/* Per-panel search overrides all collapse into the global rule above — no-op */
-html.joanium-theme-dark .chat-history .joanium-search__input,
-html.joanium-theme-dark .chat-projects__list-search .joanium-search__input,
-html.joanium-theme-dark .agents-list__search .joanium-search__input,
-html.joanium-theme-dark .chat-templates__list-search .joanium-search__input,
-html.joanium-theme-dark .chat-skills__list-search .joanium-search__input {
-  background: rgba(44, 36, 54, 0.72);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.09),
-    0 4px 14px rgba(0, 0, 0, 0.18);
-}
-
-html.joanium-theme-dark .chat-history .joanium-search__input:focus,
-html.joanium-theme-dark .chat-projects__list-search .joanium-search__input:focus,
-html.joanium-theme-dark .agents-list__search .joanium-search__input:focus,
-html.joanium-theme-dark .chat-templates__list-search .joanium-search__input:focus,
-html.joanium-theme-dark .chat-skills__list-search .joanium-search__input:focus {
-  background: rgba(52, 44, 64, 0.9);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(var(--color-accent-rgb), 0.3),
-    0 6px 22px rgba(0, 0, 0, 0.22);
-}
-
-html.joanium-theme-dark .chat-history .joanium-search__clear,
-html.joanium-theme-dark .chat-projects__list-search .joanium-search__clear,
-html.joanium-theme-dark .agents-list__search .joanium-search__clear,
-html.joanium-theme-dark .chat-templates__list-search .joanium-search__clear,
-html.joanium-theme-dark .chat-skills__list-search .joanium-search__clear {
-  background: rgba(255, 255, 255, 0.1);
-  color: var(--color-chat-text-muted);
-}
-
-html.joanium-theme-dark .chat-history .joanium-search__clear:hover,
-html.joanium-theme-dark .chat-projects__list-search .joanium-search__clear:hover,
-html.joanium-theme-dark .agents-list__search .joanium-search__clear:hover,
-html.joanium-theme-dark .chat-templates__list-search .joanium-search__clear:hover,
-html.joanium-theme-dark .chat-skills__list-search .joanium-search__clear:hover {
-  background: rgba(255, 255, 255, 0.16);
-  color: var(--color-chat-text-title);
 }
 
 /* ════════════════════════════════════════════════════════════════════════════
@@ -689,20 +617,6 @@ html.joanium-theme-dark .chat-skills__viewer-trigger {
    SIDEBAR PILL + INDICATOR
    ════════════════════════════════════════════════════════════════════════════ */
 
-html.joanium-theme-dark .chat-sidebar__tabs,
-html.joanium-theme-dark .chat-sidebar__indicator {
-  background: rgba(35, 29, 40, 0.72);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
-    inset 0 1px 0 rgba(255, 255, 255, 0.08),
-    0 18px 42px rgba(0, 0, 0, 0.24);
-}
-
-/* Sidebar tab hover: override hardcoded brown text */
-html.joanium-theme-dark .chat-sidebar__tab:hover:not(.chat-sidebar__tab--active) {
-  color: rgba(255, 248, 240, 0.88);
-}
-
 /* Sidebar avatar divider: override hardcoded warm tan line */
 html.joanium-theme-dark .chat-sidebar__avatar-divider {
   background: rgba(255, 255, 255, 0.1);
@@ -716,19 +630,6 @@ html.joanium-theme-dark .chat-sidebar__avatar::after {
   box-shadow:
     inset 0 0 0 1px rgba(255, 255, 255, 0.12),
     0 10px 24px rgba(0, 0, 0, 0.32);
-}
-
-/* ════════════════════════════════════════════════════════════════════════════
-   SETTINGS NAV
-   ════════════════════════════════════════════════════════════════════════════ */
-
-html.joanium-theme-dark .chat-settings__nav {
-  border-right-color: rgba(255, 255, 255, 0.07);
-}
-
-html.joanium-theme-dark .chat-settings__nav-item--active {
-  background: rgba(var(--color-accent-rgb), 0.16);
-  box-shadow: none;
 }
 
 /* ════════════════════════════════════════════════════════════════════════════
@@ -831,26 +732,6 @@ html.joanium-theme-dark .chat-file-diff__line--add {
 html.joanium-theme-dark .chat-file-diff__line--remove {
   background: rgba(196, 77, 52, 0.12);
   color: #fb8b78;
-}
-
-/* ════════════════════════════════════════════════════════════════════════════
-   PROMPT BUBBLES
-   ════════════════════════════════════════════════════════════════════════════ */
-
-html.joanium-theme-dark .chat-prompt-bubble {
-  background: rgba(40, 34, 50, 0.72);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
-    0 4px 12px rgba(0, 0, 0, 0.22);
-  color: var(--color-chat-text-secondary);
-}
-
-html.joanium-theme-dark .chat-prompt-bubble:hover {
-  background: rgba(52, 44, 64, 0.94);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.12),
-    0 10px 24px rgba(0, 0, 0, 0.28);
-  color: var(--color-chat-text-title);
 }
 
 /* ════════════════════════════════════════════════════════════════════════════
@@ -1055,36 +936,6 @@ html.joanium-theme-dark .chat-subagent-call__agent-section {
 /* ════════════════════════════════════════════════════════════════════════════
    MISC CHROME
    ════════════════════════════════════════════════════════════════════════════ */
-
-html.joanium-theme-dark .chat-private-btn {
-  background: rgba(40, 32, 50, 0.88);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.1),
-    0 4px 14px rgba(0, 0, 0, 0.22);
-}
-
-html.joanium-theme-dark .chat-private-btn:hover {
-  background: rgba(52, 44, 64, 0.98);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.14),
-    0 6px 18px rgba(0, 0, 0, 0.28);
-  color: var(--color-chat-text-title);
-}
-
-html.joanium-theme-dark .chat-leaderboard-btn {
-  background: rgba(40, 32, 50, 0.88);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.1),
-    0 4px 14px rgba(0, 0, 0, 0.22);
-}
-
-html.joanium-theme-dark .chat-leaderboard-btn:hover {
-  background: rgba(52, 44, 64, 0.98);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.14),
-    0 6px 18px rgba(0, 0, 0, 0.28);
-  color: var(--color-chat-text-title);
-}
 
 html.joanium-theme-dark .chat-thread-track::before {
   background: rgba(255, 255, 255, 0.1);
@@ -1352,69 +1203,6 @@ html.joanium-theme-dark .joanium-ddm-lite__option.is-selected {
 }
 
 /* ════════════════════════════════════════════════════════════════════════════
-   PANEL CONTROLS (shared inputs, textareas, cancel buttons)
-   Used by Agents form, Templates form, Projects form.
-   ════════════════════════════════════════════════════════════════════════════ */
-
-html.joanium-theme-dark
-  :is(
-    .agents-form__name-input,
-    .agents-form__time-input,
-    .chat-templates__command-input,
-    .chat-templates__name-input,
-    .joanium-input-lite__field
-  ) {
-  background: rgba(32, 26, 40, 0.82);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.09),
-    inset 0 1px 0 rgba(255, 255, 255, 0.04);
-}
-
-html.joanium-theme-dark
-  :is(
-    .agents-form__name-input,
-    .agents-form__time-input,
-    .chat-templates__command-input,
-    .chat-templates__name-input,
-    .joanium-input-lite__field
-  ):focus {
-  background: rgba(42, 36, 54, 0.96);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(var(--color-accent-rgb), 0.3),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05),
-    0 4px 14px rgba(0, 0, 0, 0.18);
-}
-
-html.joanium-theme-dark :is(.agents-form__prompt-textarea, .chat-templates__prompt-textarea) {
-  background: rgba(32, 26, 40, 0.82);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.09),
-    inset 0 1px 0 rgba(255, 255, 255, 0.04);
-}
-
-html.joanium-theme-dark :is(.agents-form__prompt-textarea, .chat-templates__prompt-textarea):focus {
-  background: rgba(42, 36, 54, 0.96);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(var(--color-accent-rgb), 0.3),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05),
-    0 4px 14px rgba(0, 0, 0, 0.18);
-}
-
-html.joanium-theme-dark
-  :is(.agents-form__btn-cancel, .chat-templates__btn-cancel, .chat-projects__btn-cancel) {
-  background: rgba(44, 36, 54, 0.72);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.09),
-    inset 0 1px 0 rgba(255, 255, 255, 0.04);
-  color: var(--color-chat-text-secondary);
-}
-
-html.joanium-theme-dark
-  :is(.agents-form__btn-cancel, .chat-templates__btn-cancel, .chat-projects__btn-cancel):hover {
-  background: rgba(56, 48, 68, 0.92);
-}
-
-/* ════════════════════════════════════════════════════════════════════════════
    PROVIDERS PANEL
    ════════════════════════════════════════════════════════════════════════════ */
 
@@ -1648,33 +1436,6 @@ html.joanium-theme-dark .usage-models__table {
 
 html.joanium-theme-dark .usage-models__row {
   border-bottom-color: rgba(255, 255, 255, 0.06);
-}
-
-/* ════════════════════════════════════════════════════════════════════════════
-   USER PANEL
-   ════════════════════════════════════════════════════════════════════════════ */
-
-html.joanium-theme-dark .chat-settings__avatar-card {
-  background: rgba(30, 24, 38, 0.72);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
-    0 1px 4px rgba(0, 0, 0, 0.18);
-}
-
-html.joanium-theme-dark .chat-settings__instructions-textarea {
-  background: rgba(26, 20, 34, 0.82);
-  color: var(--color-chat-text-title);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.09),
-    inset 0 1px 0 rgba(255, 255, 255, 0.04);
-}
-
-html.joanium-theme-dark .chat-settings__instructions-textarea:focus {
-  background: rgba(36, 28, 48, 0.96);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(var(--color-accent-rgb), 0.3),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05),
-    0 4px 14px rgba(0, 0, 0, 0.18);
 }
 
 /* ════════════════════════════════════════════════════════════════════════════
@@ -1922,6 +1683,8 @@ html.joanium-motion-reduced *,
 html.joanium-motion-reduced *::before,
 html.joanium-motion-reduced *::after {
   animation-duration: 1ms !important;
+  animation-delay: 0s !important;
+  transition-delay: 0s !important;
   animation-iteration-count: 1 !important;
   scroll-behavior: auto !important;
   transition-duration: 1ms !important;
@@ -2005,22 +1768,6 @@ html.joanium-motion-reduced *::after {
 /* ══════════════════════════════════════════════════════════════════════════
    TECH FEED
    ══════════════════════════════════════════════════════════════════════════ */
-
-html.joanium-theme-dark .tech-feed__card {
-  background: rgba(40, 34, 50, 0.72);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
-    0 4px 12px rgba(0, 0, 0, 0.22);
-  color: var(--color-chat-text-secondary);
-}
-
-html.joanium-theme-dark .tech-feed__card:hover {
-  background: rgba(52, 44, 64, 0.94);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.12),
-    0 10px 24px rgba(0, 0, 0, 0.28);
-  color: var(--color-chat-text-title);
-}
 
 html.joanium-theme-dark .tech-feed__card-img-wrap--shimmer,
 html.joanium-theme-dark .tech-feed__shimmer-line {

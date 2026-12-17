@@ -20,7 +20,7 @@
   background: rgba(var(--color-accent-rgb), 0.15);
   backdrop-filter: blur(12px) saturate(1.4);
   -webkit-backdrop-filter: blur(12px) saturate(1.4);
-  color: var(--color-accent);
+  color: var(--color-accent-ink);
   box-shadow:
     inset 0 0 0 1px rgba(var(--color-accent-rgb), 0.22),
     0 4px 12px rgba(var(--color-accent-rgb), 0.12);
@@ -73,37 +73,6 @@
 .chat-history__search-inner .joanium-search {
   flex: 1;
   min-width: 0;
-}
-
-/* Override SearchBar tokens to match the warm chat palette */
-.chat-history .joanium-search__input {
-  background: rgba(255, 255, 255, 0.72);
-  box-shadow:
-    inset 0 0 0 1px rgba(170, 134, 104, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8),
-    0 4px 14px rgba(130, 95, 65, 0.06);
-}
-
-.chat-history .joanium-search__input:focus {
-  background: rgba(255, 255, 255, 0.9);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(170, 134, 104, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 6px 22px rgba(130, 95, 65, 0.08);
-}
-
-.chat-history .joanium-search:focus-within .joanium-search__icon {
-  color: var(--color-chat-text-secondary);
-}
-
-.chat-history .joanium-search__clear {
-  background: rgba(220, 200, 180, 0.3);
-  color: var(--color-chat-text-muted);
-}
-
-.chat-history .joanium-search__clear:hover {
-  background: rgba(200, 180, 158, 0.4);
-  color: var(--color-chat-text-secondary);
 }
 
 .chat-history__content {
@@ -166,22 +135,23 @@
   flex-direction: row;
   align-items: center;
   width: 100%;
-  margin-bottom: 6px;
-  border-radius: 20px;
-  background: var(--color-chat-card-surface);
-  box-shadow: var(--shadow-chat-card);
+  margin-bottom: 9px;
+  border-radius: var(--radius-md);
+  background: var(--glass-sheen), var(--glass-fill);
+  box-shadow: var(--glass-shadow);
   overflow: hidden;
   transition:
-    transform 130ms ease,
-    box-shadow 130ms ease;
+    transform var(--transition-slow),
+    background-color var(--transition-base),
+    box-shadow var(--transition-base);
   -webkit-app-region: no-drag;
 }
 
-.chat-history__card:hover {
+.chat-history__card:hover,
+.chat-history__card:focus-within {
   transform: translateY(-1px);
-  box-shadow:
-    var(--shadow-chat-card),
-    0 6px 20px rgba(100, 60, 140, 0.08);
+  background-color: var(--glass-fill-hover);
+  box-shadow: var(--glass-shadow-raised);
 }
 
 /* Body — primary click target */
@@ -212,7 +182,8 @@
   transition: opacity 150ms ease;
 }
 
-.chat-history__card:hover .chat-history__card-actions {
+.chat-history__card:hover .chat-history__card-actions,
+.chat-history__card:focus-within .chat-history__card-actions {
   opacity: 1;
   pointer-events: auto;
 }

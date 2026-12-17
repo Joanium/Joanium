@@ -24,36 +24,8 @@ body {
 
 body {
   height: 100vh;
-  background:
-    radial-gradient(circle at 18% 18%, rgba(242, 220, 252, 0.94), transparent 36%),
-    radial-gradient(circle at 84% 74%, rgba(210, 150, 230, 0.54), transparent 32%),
-    linear-gradient(135deg, #f4eefa 0%, #f2e8fa 52%, #ead5f7 100%);
+  background: var(--color-chat-app-background);
   overflow: hidden;
-}
-
-body::before,
-body::after {
-  content: '';
-  position: fixed;
-  border-radius: var(--radius-pill);
-  filter: blur(22px);
-  pointer-events: none;
-}
-
-body::before {
-  width: 280px;
-  height: 280px;
-  left: 6%;
-  top: 10%;
-  background: rgba(222, 172, 238, 0.72);
-}
-
-body::after {
-  width: 420px;
-  height: 420px;
-  right: 4%;
-  bottom: 2%;
-  background: rgba(var(--color-accent-rgb), 0.38);
 }
 
 #app {
@@ -92,11 +64,9 @@ body::after {
   max-height: calc(100vh - 48px);
   padding: 46px;
   border-radius: var(--radius-4xl);
-  background:
-    radial-gradient(circle at top right, rgba(255, 255, 255, 0.74), transparent 30%),
-    linear-gradient(180deg, rgba(251, 246, 254, 0.86), rgba(247, 238, 254, 0.8));
-  box-shadow: var(--shadow-stage);
-  animation: setup-stage-enter 540ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  background: var(--glass-sheen), var(--glass-fill);
+  box-shadow: var(--glass-shadow-raised);
+  animation: setup-stage-enter 360ms var(--transition-spring);
   overflow-y: hidden;
   overflow-x: hidden;
 }

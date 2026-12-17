@@ -113,6 +113,7 @@ async function bootstrap() {
   let currentScrollbar = null;
   let isImporting = false;
 
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const root = document.getElementById('app');
   const modal = createModal({ closeLabel: strings.common.close });
   document.body.append(modal.element);
@@ -128,7 +129,7 @@ async function bootstrap() {
   function transitionScene(next) {
     return new Promise((resolve) => {
       const wrapper = root.querySelector('.setup-stage-wrapper');
-      if (!wrapper) {
+      if (!wrapper || reducedMotion.matches) {
         next();
         resolve();
         return;
@@ -773,7 +774,7 @@ async function bootstrap() {
     });
   }
 
-  await showSplash();
+  if (!reducedMotion.matches) await showSplash();
   render();
 }
 

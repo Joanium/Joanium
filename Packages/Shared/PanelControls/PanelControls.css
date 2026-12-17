@@ -16,11 +16,9 @@
   width: 100%;
   height: var(--panel-control-height, 46px);
   padding: 0 14px;
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.7);
-  box-shadow:
-    inset 0 0 0 1px rgba(170, 134, 104, 0.14),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  border-radius: var(--radius-md);
+  background: var(--glass-sheen), var(--glass-fill);
+  box-shadow: var(--glass-shadow);
   font-size: 14px;
   font-weight: 520;
   letter-spacing: -0.01em;
@@ -32,8 +30,8 @@
   user-select: text;
   cursor: text;
   transition:
-    background-color 140ms ease,
-    box-shadow 140ms ease;
+    background-color var(--transition-base),
+    box-shadow var(--transition-base);
 }
 
 :is(
@@ -54,11 +52,8 @@
   .chat-templates__name-input,
   .joanium-input-lite__field
 ):focus {
-  background: rgba(255, 255, 255, 0.98);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(var(--color-accent-rgb), 0.32),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 4px 14px rgba(130, 95, 65, 0.07);
+  background-color: var(--glass-fill-hover);
+  box-shadow: var(--glass-focus);
 }
 
 .agents-form__prompt-textarea {
@@ -74,11 +69,9 @@
 :is(.agents-form__prompt-textarea, .chat-templates__prompt-textarea) {
   width: 100%;
   padding: 12px 14px;
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.7);
-  box-shadow:
-    inset 0 0 0 1px rgba(170, 134, 104, 0.14),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  border-radius: var(--radius-md);
+  background: var(--glass-sheen), var(--glass-fill);
+  box-shadow: var(--glass-shadow);
   font-size: 13.5px;
   font-weight: 440;
   line-height: 1.6;
@@ -92,8 +85,8 @@
   user-select: text;
   cursor: text;
   transition:
-    background-color 140ms ease,
-    box-shadow 140ms ease;
+    background-color var(--transition-base),
+    box-shadow var(--transition-base);
 }
 
 :is(.agents-form__prompt-textarea, .chat-templates__prompt-textarea)::placeholder {
@@ -103,11 +96,8 @@
 }
 
 :is(.agents-form__prompt-textarea, .chat-templates__prompt-textarea):focus {
-  background: rgba(255, 255, 255, 0.98);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(var(--color-accent-rgb), 0.32),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 4px 14px rgba(130, 95, 65, 0.07);
+  background-color: var(--glass-fill-hover);
+  box-shadow: var(--glass-focus);
 }
 
 :is(.agents-form__btn-cancel, .chat-templates__btn-cancel, .chat-projects__btn-cancel) {
@@ -118,19 +108,17 @@
   font-weight: 620;
   letter-spacing: -0.01em;
   color: var(--color-chat-text-secondary);
-  background: rgba(255, 255, 255, 0.56);
-  box-shadow:
-    inset 0 0 0 1px rgba(170, 134, 104, 0.14),
-    inset 0 1px 0 rgba(255, 255, 255, 0.86);
+  background: var(--glass-sheen), var(--glass-fill);
+  box-shadow: var(--glass-shadow);
   transition:
-    background-color 140ms ease,
-    transform 140ms ease;
+    background-color var(--transition-base),
+    transform var(--transition-base);
   border: 0;
   -webkit-app-region: no-drag;
 }
 
 :is(.agents-form__btn-cancel, .chat-templates__btn-cancel, .chat-projects__btn-cancel):hover {
-  background: rgba(255, 255, 255, 0.9);
+  background-color: var(--glass-fill-hover);
   transform: translateY(-1px);
 }
 
@@ -141,17 +129,13 @@
   font-size: 14px;
   font-weight: 640;
   letter-spacing: -0.015em;
-  color: rgba(255, 255, 255, 0.97);
-  background: linear-gradient(
-    135deg,
-    rgba(var(--color-accent-rgb), 0.92) 0%,
-    rgba(var(--color-accent-rgb), 1) 100%
-  );
-  box-shadow: var(--shadow-button-primary);
+  color: var(--color-chat-send-foreground);
+  background: var(--color-accent-solid);
+  box-shadow: var(--glass-shadow);
   transition:
-    opacity 140ms ease,
-    transform 140ms ease,
-    box-shadow 140ms ease;
+    opacity var(--transition-base),
+    transform var(--transition-base),
+    box-shadow var(--transition-base);
   border: 0;
   -webkit-app-region: no-drag;
 }

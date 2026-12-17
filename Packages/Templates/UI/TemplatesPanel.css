@@ -132,36 +132,6 @@
   flex-shrink: 0;
 }
 
-.chat-templates__list-search .joanium-search__input {
-  background: rgba(255, 255, 255, 0.72);
-  box-shadow:
-    inset 0 0 0 1px rgba(170, 134, 104, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8),
-    0 4px 14px rgba(130, 95, 65, 0.06);
-}
-
-.chat-templates__list-search .joanium-search__input:focus {
-  background: rgba(255, 255, 255, 0.9);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(170, 134, 104, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 6px 22px rgba(130, 95, 65, 0.08);
-}
-
-.chat-templates__list-search .joanium-search:focus-within .joanium-search__icon {
-  color: var(--color-chat-text-secondary);
-}
-
-.chat-templates__list-search .joanium-search__clear {
-  background: rgba(220, 200, 180, 0.3);
-  color: var(--color-chat-text-muted);
-}
-
-.chat-templates__list-search .joanium-search__clear:hover {
-  background: rgba(200, 180, 158, 0.4);
-  color: var(--color-chat-text-secondary);
-}
-
 /* Skeleton loaders */
 
 .chat-templates__skeleton {

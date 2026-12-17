@@ -18,7 +18,7 @@
   --color-text-label: rgba(40, 15, 55, 0.82); /* input / section labels    */
   --color-text-secondary: rgba(58, 20, 78, 0.72); /* body descriptions         */
   --color-text-muted: rgba(60, 20, 80, 0.62); /* helper / caption text     */
-  --color-text-placeholder: rgba(100, 55, 120, 0.45); /* input placeholders        */
+  --color-text-placeholder: rgba(71, 47, 94, 0.66); /* input placeholders        */
   --color-text-accent: #4a1e65; /* ghost buttons / links     */
   --color-text-deep: #2a1040; /* security card titles etc. */
 
@@ -94,10 +94,11 @@
 
   /* ── Transitions ────────────────────────────────────────────────────── */
 
-  --transition-fast: 160ms ease;
-  --transition-base: 180ms ease;
-  --transition-slow: 220ms ease;
-  --transition-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 140ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-base: 200ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-slow: 280ms var(--transition-spring);
+  --transition-lift: 320ms cubic-bezier(0.2, 0.86, 0.28, 1.18);
 
   /* ── Semantic colours ─────────────────────────────────────────────────── */
   /* Define once here; use var(--color-danger) / rgba(var(--color-danger-rgb), α) everywhere. */
@@ -150,8 +151,35 @@
   /* Chat shell */
 
   --color-chat-app-background:
-    radial-gradient(circle at 14% 18%, rgba(255, 255, 255, 0.9), transparent 24%),
-    linear-gradient(180deg, #eae3f2 0%, #e2d9ef 100%);
+    radial-gradient(ellipse at 46% 40%, #fcf9ff 0%, transparent 61%),
+    radial-gradient(ellipse 72% 95% at 103% 107%, #bdaefa, transparent 74%),
+    radial-gradient(ellipse 64% 76% at 84% 88%, #f3b7e9, transparent 74%),
+    radial-gradient(ellipse 66% 92% at -6% 2%, #dfbaf6, transparent 78%),
+    linear-gradient(135deg, #f9edf8, #ede9fd 56%, #f6e0f4);
+
+  --glass-fill: rgba(255, 255, 255, 0.4);
+  --glass-fill-hover: rgba(255, 255, 255, 0.64);
+  --glass-highlight: rgba(255, 255, 255, 0.96);
+  --glass-edge: rgba(255, 255, 255, 0.56);
+  --glass-reflection: rgba(255, 255, 255, 0.62);
+  --glass-sheen: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.42),
+    rgba(255, 255, 255, 0.08) 49%,
+    transparent 70%,
+    rgba(255, 255, 255, 0.22)
+  );
+  --glass-blur: blur(26px) saturate(1.55);
+  --glass-rim:
+    inset 0 1px 0 var(--glass-highlight), inset 0 0 0 1px var(--glass-edge),
+    inset 0 -1px 3px var(--color-border);
+  --glass-shadow:
+    var(--glass-rim), 0 1px 2px var(--color-shadow), 0 6px 16px -6px var(--color-shadow-deep);
+  --glass-shadow-raised:
+    var(--glass-rim), 0 2px 6px var(--color-shadow), 0 16px 38px -10px var(--color-shadow-deep);
+  --glass-focus: var(--glass-shadow), 0 0 0 2px var(--color-border-focus);
+  --color-accent-ink: #853f9f;
+  --color-accent-solid: #9244ae;
 
   --color-chat-shell-surface: #f5f0fb;
   --color-chat-dock-area-background: transparent;
@@ -171,9 +199,9 @@
 
   --color-chat-text-title: #18131e;
   --color-chat-text-secondary: rgba(42, 22, 58, 0.78);
-  --color-chat-text-muted: rgba(72, 40, 92, 0.58);
-  --color-chat-text-label: rgba(92, 55, 112, 0.65);
-  --color-chat-text-placeholder: rgba(100, 58, 122, 0.42);
+  --color-chat-text-muted: rgba(60, 38, 82, 0.7);
+  --color-chat-text-label: rgba(72, 43, 92, 0.8);
+  --color-chat-text-placeholder: rgba(71, 47, 94, 0.66);
   --color-chat-tab-text: rgba(52, 28, 70, 0.68);
   --color-chat-plan-text: var(--color-accent);
   --color-chat-icon: rgba(62, 38, 82, 0.65);
@@ -193,7 +221,7 @@
   --color-chat-nav-avatar-text: rgba(255, 255, 255, 0.96);
   --color-chat-avatar-surface: #151423;
   --color-chat-avatar-text: rgba(255, 255, 255, 0.96);
-  --color-chat-dock-surface: rgba(255, 255, 255, 0.28);
+  --color-chat-dock-surface: rgba(255, 255, 255, 0.38);
   --color-chat-dock-divider: rgba(200, 116, 217, 0.15);
   --color-chat-dock-icon: rgba(88, 44, 120, 0.5);
   --color-chat-dock-active-icon: rgba(88, 44, 120, 0.92);
@@ -211,8 +239,8 @@
   --color-chat-send-background: rgba(228, 222, 242, 0.92);
   --color-chat-send-background-strong: rgba(220, 214, 238, 0.98);
   --color-chat-send-foreground: rgba(255, 255, 255, 0.96);
-  --color-chat-send-disabled-background: rgba(237, 237, 235, 0.92);
-  --color-chat-send-disabled-foreground: rgba(255, 255, 255, 0.88);
+  --color-chat-send-disabled-background: rgba(100, 60, 140, 0.12);
+  --color-chat-send-disabled-foreground: rgba(80, 42, 110, 0.56);
 
   --color-chat-traffic-red: #ff5f57;
   --color-chat-traffic-amber: #febc2e;
@@ -281,6 +309,19 @@
   color-scheme: dark;
 
   /* ── Semantic colours ─────────────────────────────────────────────── */
+
+  --glass-fill: rgba(59, 48, 76, 0.46);
+  --glass-fill-hover: rgba(85, 68, 106, 0.64);
+  --glass-highlight: rgba(255, 255, 255, 0.22);
+  --glass-edge: rgba(255, 255, 255, 0.09);
+  --glass-reflection: rgba(246, 224, 255, 0.16);
+  --glass-sheen: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.1),
+    transparent 58%,
+    rgba(221, 190, 255, 0.04)
+  );
+  --color-accent-ink: #e7acff;
 
   --color-danger: #f4a09a;
   --color-danger-rgb: 244, 160, 154;
@@ -458,4 +499,23 @@
   --scrollbar-track: rgba(180, 130, 220, 0.06);
   --scrollbar-thumb: rgba(180, 130, 220, 0.2);
   --scrollbar-thumb-hover: rgba(180, 130, 220, 0.38);
+}
+
+button:focus-visible,
+[role='button']:focus-visible {
+  outline: 2px solid var(--color-accent-ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root *,
+  :root *::before,
+  :root *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
 }

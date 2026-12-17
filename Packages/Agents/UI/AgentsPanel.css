@@ -344,22 +344,6 @@
   flex-shrink: 0;
 }
 
-.agents-list__search .joanium-search__input {
-  background: rgba(255, 255, 255, 0.72);
-  box-shadow:
-    inset 0 0 0 1px rgba(170, 134, 104, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8),
-    0 4px 14px rgba(130, 95, 65, 0.06);
-}
-
-.agents-list__search .joanium-search__input:focus {
-  background: rgba(255, 255, 255, 0.9);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(170, 134, 104, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 6px 22px rgba(130, 95, 65, 0.08);
-}
-
 .agents-list__content {
   flex: 1;
   min-height: 0;
@@ -763,22 +747,6 @@
 
 .joanium-theme-dark .agents-list-col {
   border-left-color: rgba(180, 130, 220, 0.08);
-}
-
-.joanium-theme-dark .agents-list__search .joanium-search__input {
-  background: rgba(255, 255, 255, 0.06);
-  box-shadow:
-    inset 0 0 0 1px rgba(180, 130, 220, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.04),
-    0 4px 14px rgba(10, 4, 20, 0.14);
-}
-
-.joanium-theme-dark .agents-list__search .joanium-search__input:focus {
-  background: rgba(255, 255, 255, 0.09);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(var(--color-accent-rgb), 0.3),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05),
-    0 6px 22px rgba(10, 4, 20, 0.2);
 }
 
 /* ── Agent cards ─────────────────────────────────────────────────────────── */

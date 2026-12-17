@@ -10,7 +10,7 @@
   cursor: pointer;
   font: inherit;
   transition:
-    transform var(--transition-base),
+    transform var(--transition-lift),
     box-shadow var(--transition-slow),
     opacity var(--transition-base),
     background-color var(--transition-base),
@@ -26,11 +26,13 @@
 }
 
 .joanium-button:not(:disabled):hover {
-  transform: translateY(-1px) scale(1.01);
+  transform: translateY(-2px);
+  box-shadow: var(--glass-shadow-raised);
 }
 
 .joanium-button:not(:disabled):active {
-  transform: translateY(1px) scale(0.985);
+  transform: scale(0.975);
+  transition-duration: 80ms;
 }
 
 .joanium-button--regular {
@@ -61,7 +63,7 @@
 
 .joanium-button--ghost {
   color: var(--color-text-accent);
-  background: rgba(255, 255, 255, 0.52);
+  background: var(--glass-fill);
   box-shadow: var(--shadow-button-ghost);
 }
 

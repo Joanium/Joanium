@@ -154,16 +154,48 @@ async function bootstrap() {
   const dragRegion = createElement('div', 'chat-shell__drag-region');
   shell.append(dragRegion);
 
+  const pointerMotion = window.matchMedia(
+    '(hover: hover) and (prefers-reduced-motion: no-preference)',
+  );
+  const glassSurfaces = [
+    '.chat-sidebar__tabs',
+    '.chat-composer',
+    '.chat-prompt-bubble',
+    '.tech-feed__card',
+    '.chat-history__card',
+    '.chat-settings__nav-item',
+  ].join(', ');
+  let pendingPointer = null;
+  shell.addEventListener('pointermove', (event) => {
+    if (
+      !pointerMotion.matches ||
+      !document.documentElement.classList.contains('joanium-motion-full')
+    ) {
+      return;
+    }
+    const scheduled = pendingPointer !== null;
+    pendingPointer = event;
+    if (scheduled) return;
+
+    requestAnimationFrame(() => {
+      const { target, clientX, clientY } = pendingPointer;
+      pendingPointer = null;
+      const surface = target.closest(glassSurfaces);
+      if (!surface?.isConnected) return;
+
+      const rect = surface.getBoundingClientRect();
+      surface.style.setProperty('--reflection-x', `${clientX - rect.left}px`);
+      surface.style.setProperty('--reflection-y', `${clientY - rect.top}px`);
+    });
+  });
+
   function moveIndicatorToTab(tabEl, animate) {
     if (!tabEl) return;
     if (!animate) {
       tabIndicator.style.transition = 'none';
     }
 
-    const tabsRect = sidebarTabs.getBoundingClientRect();
-    const tabRect = tabEl.getBoundingClientRect();
-    tabIndicator.style.top = `${tabRect.top - tabsRect.top}px`;
-    tabIndicator.style.height = `${tabRect.height}px`;
+    tabIndicator.style.transform = `translateY(${tabEl.offsetTop}px)`;
 
     if (!animate) {
       tabIndicator.offsetHeight;

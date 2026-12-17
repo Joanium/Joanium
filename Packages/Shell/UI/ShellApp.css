@@ -25,15 +25,6 @@
   display: none !important;
 }
 
-.joanium-reduce-motion *,
-.joanium-reduce-motion *::before,
-.joanium-reduce-motion *::after {
-  animation-duration: 1ms !important;
-  animation-delay: 0ms !important;
-  transition-duration: 1ms !important;
-  scroll-behavior: auto !important;
-}
-
 html,
 body {
   margin: 0;
@@ -43,22 +34,8 @@ body {
 body {
   height: 100vh;
   overflow: hidden;
-  background:
-    radial-gradient(circle at 18% 18%, rgba(242, 220, 252, 0.94), transparent 36%),
-    radial-gradient(circle at 84% 74%, rgba(210, 150, 230, 0.54), transparent 32%),
-    linear-gradient(135deg, #f4eefa 0%, #f2e8fa 52%, #ead5f7 100%);
+  background: var(--color-chat-app-background);
   color: var(--color-chat-text-title);
-}
-
-.joanium-theme-dark body {
-  background:
-    radial-gradient(circle at 14% 18%, rgba(80, 30, 110, 0.6), transparent 28%),
-    radial-gradient(circle at 82% 76%, rgba(50, 16, 80, 0.5), transparent 30%),
-    linear-gradient(135deg, #130b1e 0%, #0e0816 100%);
-}
-
-.joanium-theme-dark :root {
-  color-scheme: dark;
 }
 
 button,
@@ -91,8 +68,44 @@ textarea {
   overflow: hidden;
 }
 
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .joanium-motion-full
+    :is(
+      .chat-sidebar__tabs,
+      .chat-composer,
+      .chat-prompt-bubble,
+      .tech-feed__card,
+      .chat-history__card,
+      .chat-settings__nav-item
+    ) {
+    position: relative;
+    isolation: isolate;
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      border-radius: inherit;
+      background: radial-gradient(
+        circle 148px at var(--reflection-x, 50%) var(--reflection-y, 50%),
+        var(--glass-reflection),
+        transparent
+      );
+      opacity: 0;
+      transition: opacity var(--transition-slow);
+    }
+
+    &:hover::after {
+      opacity: 1;
+      transition-duration: 160ms;
+    }
+  }
+}
+
 .chat-sidebar {
-  animation: chat-fade-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: chat-fade-in 360ms var(--transition-spring) backwards;
   position: relative;
   z-index: 10;
   display: flex;
@@ -107,6 +120,7 @@ textarea {
 }
 
 .chat-sidebar__tabs {
+  --tab-size: 48px;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -114,35 +128,25 @@ textarea {
   gap: 0;
   padding: 4px;
   border-radius: 28px;
-  background: rgba(255, 255, 255, 0.28);
-  backdrop-filter: blur(22px) saturate(1.5);
-  -webkit-backdrop-filter: blur(22px) saturate(1.5);
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.52),
-    inset 0 1px 0 rgba(255, 255, 255, 0.78),
-    0 4px 14px rgba(80, 35, 105, 0.06);
+  background: var(--glass-sheen), var(--color-chat-dock-surface);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-shadow-raised);
   -webkit-app-region: no-drag;
 }
 
 .chat-sidebar__indicator {
   position: absolute;
   left: 4px;
-  top: 4px;
+  top: 0;
   width: calc(100% - 8px);
-  height: 0;
+  height: var(--tab-size);
   border-radius: var(--radius-pill);
-  background: rgba(var(--color-accent-rgb), 0.18);
-  backdrop-filter: blur(16px) saturate(1.6);
-  -webkit-backdrop-filter: blur(16px) saturate(1.6);
-  box-shadow:
-    inset 0 0 0 1px rgba(var(--color-accent-rgb), 0.28),
-    inset 0 1px 0 rgba(255, 255, 255, 0.45),
-    0 4px 12px rgba(var(--color-accent-rgb), 0.12);
+  background: var(--glass-sheen), rgba(var(--color-accent-rgb), 0.22);
+  box-shadow: var(--glass-shadow);
   transition:
-    top 340ms cubic-bezier(0.34, 1.36, 0.64, 1),
-    height 340ms cubic-bezier(0.34, 1.36, 0.64, 1);
+    transform 360ms cubic-bezier(0.24, 0.88, 0.28, 1.035),
+    opacity var(--transition-fast);
   pointer-events: none;
-  will-change: top, height;
   z-index: 0;
 }
 
@@ -191,23 +195,26 @@ textarea {
 
 .chat-sidebar__tab {
   z-index: 1;
-  width: 48px;
-  height: 48px;
+  width: var(--tab-size);
+  height: var(--tab-size);
   padding: 0;
   border-radius: var(--radius-pill);
   display: flex;
   align-items: center;
   justify-content: center;
   color: var(--color-chat-tab-text);
-  transition: color var(--transition-base);
+  transition:
+    color var(--transition-base),
+    background-color var(--transition-base);
 }
 
 .chat-sidebar__tab:hover:not(.chat-sidebar__tab--active) {
-  color: rgba(30, 13, 40, 0.88);
+  color: var(--color-chat-text-title);
+  background-color: var(--color-chat-dock-hover-surface);
 }
 
 .chat-sidebar__tab--active {
-  color: var(--color-accent);
+  color: var(--color-accent-ink);
 }
 
 .chat-sidebar__tab-icon {
@@ -215,6 +222,21 @@ textarea {
   width: 21px;
   height: 21px;
   color: currentColor;
+  transition: transform var(--transition-lift);
+}
+
+.chat-sidebar__tab:has(+ .chat-sidebar__tab:hover) .chat-sidebar__tab-icon,
+.chat-sidebar__tab:hover + .chat-sidebar__tab .chat-sidebar__tab-icon {
+  transform: scale(1.045);
+}
+
+.chat-sidebar__tab:hover .chat-sidebar__tab-icon {
+  transform: scale(1.16);
+}
+
+.chat-sidebar__tab:active .chat-sidebar__tab-icon {
+  transform: scale(0.93);
+  transition-duration: 80ms;
 }
 
 .chat-sidebar__tab-icon svg {
@@ -297,13 +319,21 @@ textarea {
   overflow: visible;
 }
 
-.chat-sidebar__avatar:hover,
-.chat-sidebar__avatar--active {
-  opacity: 0.85;
+.chat-sidebar__avatar:hover {
+  transform: scale(1.05);
 }
 
 .chat-sidebar__avatar--active {
-  transform: scale(0.96);
+  outline: 2px solid var(--color-accent-ink);
+  outline-offset: 2px;
+}
+
+.chat-sidebar__tabs:has(.chat-sidebar__avatar--active) .chat-sidebar__indicator {
+  opacity: 0;
+}
+
+.chat-sidebar__tabs:has(.chat-sidebar__avatar--active) .chat-sidebar__tab--active {
+  color: var(--color-chat-tab-text);
 }
 
 .chat-sidebar__avatar-initials {
@@ -403,7 +433,7 @@ textarea {
 .chat-settings__header {
   display: flex;
   align-items: center;
-  padding: 60px 4px 20px;
+  padding: 50px 10px 20px;
   flex-shrink: 0;
 }
 
@@ -430,8 +460,14 @@ textarea {
   flex-shrink: 0;
   display: flex;
   flex-direction: column;
-  padding: 8px 0 40px;
-  border-right: 1px solid rgba(var(--color-accent-rgb), 0.07);
+  padding: 8px 0;
+  margin: 0 0 24px 8px;
+  border-radius: var(--radius-lg);
+  background: var(--glass-sheen), var(--color-chat-dock-surface);
+  box-shadow: var(--glass-shadow);
+  align-self: flex-start;
+  backdrop-filter: var(--glass-blur);
+  max-height: calc(100% - 24px);
   overflow-y: auto;
 }
 
@@ -448,7 +484,7 @@ textarea {
   gap: 10px;
   width: 100%;
   padding: 10px 12px;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   font-size: 13.5px;
   font-weight: 560;
   letter-spacing: -0.01em;
@@ -456,8 +492,15 @@ textarea {
   background: transparent;
   text-align: left;
   transition:
-    background-color 130ms ease,
-    color 130ms ease;
+    transform var(--transition-lift),
+    background-color var(--transition-base),
+    box-shadow var(--transition-base),
+    color var(--transition-base);
+}
+
+.chat-settings__nav-item:active {
+  transform: scale(0.975);
+  transition-duration: 90ms;
 }
 
 .chat-settings__nav-item:hover:not(.chat-settings__nav-item--active) {
@@ -466,8 +509,9 @@ textarea {
 }
 
 .chat-settings__nav-item--active {
-  background: rgba(var(--color-accent-rgb), 0.1);
-  color: var(--color-chat-text-title);
+  background: var(--color-chat-nav-active-surface);
+  box-shadow: var(--glass-shadow);
+  color: var(--color-accent-ink);
   font-weight: 640;
 }
 
@@ -479,6 +523,11 @@ textarea {
   width: 18px;
   height: 18px;
   color: currentColor;
+  transition: transform var(--transition-lift);
+}
+
+.chat-settings__nav-item:hover .chat-settings__nav-item-icon {
+  transform: scale(1.1);
 }
 
 .chat-settings__nav-item-icon svg {
@@ -498,11 +547,11 @@ textarea {
   flex: 1;
   min-width: 0;
   overflow-y: auto;
-  padding: 24px 52px 40px;
+  padding: 8px 48px 40px;
 }
 
 .chat-settings__main-heading {
-  margin: 0 0 28px;
+  margin: 0 0 24px;
   font-size: 42px;
   font-weight: 440;
   letter-spacing: -0.065em;
@@ -605,14 +654,6 @@ textarea {
 
 /* ── Dark mode overrides ──────────────────────────────────────────────────── */
 
-.joanium-theme-dark .chat-sidebar__tabs {
-  background: rgba(255, 255, 255, 0.06);
-  box-shadow:
-    inset 0 0 0 1px rgba(180, 130, 220, 0.14),
-    inset 0 1px 0 rgba(255, 255, 255, 0.08),
-    0 4px 14px rgba(10, 4, 20, 0.22);
-}
-
 .joanium-theme-dark .chat-sidebar__tab::after,
 .joanium-theme-dark .chat-sidebar__avatar::after {
   background: rgba(30, 16, 46, 0.96);
@@ -624,10 +665,6 @@ textarea {
   background: rgba(30, 16, 46, 0.96);
   box-shadow: var(--shadow-chat-pill);
   color: var(--color-chat-text-title);
-}
-
-.joanium-theme-dark .chat-sidebar__tab:hover:not(.chat-sidebar__tab--active) {
-  color: rgba(230, 210, 255, 0.88);
 }
 
 .joanium-theme-dark .chat-shortcuts__rows {

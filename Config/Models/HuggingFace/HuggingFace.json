@@ -63,11 +63,11 @@
         "docx": false
       }
     },
-    "tencent/Hy4-flash": {
-      "name": "Hy4 FLASH"
-    },
     "meta-llama/Llama-3.2-3B-Instruct": {
       "name": "Llama 3 2 3B Instruct"
+    },
+    "tencent/Hy4-flash": {
+      "name": "Hy4 FLASH"
     },
     "openai/gpt-oss-20b": {
       "name": "Gpt OSS 20B"
@@ -93,23 +93,20 @@
     "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
       "name": "Qwen3 Coder 30B A3B Instruct"
     },
-    "tencent/Hy4": {
-      "name": "Hy4"
-    },
     "dphn/Dolphin-Mistral-24B-Venice-Edition": {
       "name": "Dolphin Mistral 24B Venice Edition"
     },
     "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
       "name": "NVIDIA Nemotron 3 ULTRA 550B A55B BF16"
     },
+    "tencent/Hy4": {
+      "name": "Hy4"
+    },
     "google/gemma-3-12b-it": {
       "name": "Gemma 3 12B It"
     },
     "Qwen/Qwen3-VL-8B-Instruct": {
       "name": "Qwen3 VL 8B Instruct"
-    },
-    "meta-llama/Llama-3.3-70B-Instruct": {
-      "name": "Llama 3 3 70B Instruct"
     },
     "Qwen/Qwen3-Coder-Next": {
       "name": "Qwen3 Coder Next"
@@ -119,6 +116,9 @@
     },
     "mistralai/Mistral-Large-4-1T-A52B": {
       "name": "Mistral Large 4 1T A52B"
+    },
+    "meta-llama/Llama-3.3-70B-Instruct": {
+      "name": "Llama 3 3 70B Instruct"
     },
     "deepseek-ai/DeepSeek-V3.2": {
       "name": "DeepSeek V3 2"
@@ -244,9 +244,6 @@
     "tngtech/DeepSeek-TNG-R1T2-Chimera": {
       "name": "DeepSeek TNG R1T2 Chimera"
     },
-    "Qwen/Qwen3-30B-A3B-Instruct-2507": {
-      "name": "Qwen3 30B A3B Instruct 2507"
-    },
     "deepseek-ai/DeepSeek-V3.1": {
       "name": "DeepSeek V3 1"
     },
@@ -333,6 +330,9 @@
     },
     "CohereLabs/command-a-plus-05-2026-bf16": {
       "name": "Command A PLUS 05 2026 BF16"
+    },
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": {
+      "name": "Qwen3 30B A3B Instruct 2507"
     },
     "Qwen/Qwen3.8-Flash-Next": {
       "name": "Qwen3 8 FLASH Next"
@@ -645,5 +645,5 @@
       "name": "Qwen3 Next 80B A3B Thinking"
     }
   },
-  "_syncedAt": "2026-12-17T12:53:42.840Z"
+  "_syncedAt": "2026-12-17T13:59:47.502Z"
 }

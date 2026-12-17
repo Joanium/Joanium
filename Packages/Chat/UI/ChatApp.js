@@ -2508,7 +2508,7 @@ export async function createChatView(
   }
 
   function renderThread() {
-    if (!thread || !title || !composer || !scroll || !bottom) return;
+    if (!thread || !welcomeWrap || !composer || !scroll || !bottom) return;
     refreshContextVisualizer();
 
     const currentProfile = getProfile?.() ?? profile;
@@ -2521,97 +2521,21 @@ export async function createChatView(
     prevHasMessages = hasMessages;
 
     if (isFirstMessage) {
-      // ── Sequential FLIP transition ──────────────────────────────────────────
-      // Phase 1: pin welcome elements at their visual coords, swap the layout
-      // class (fixed elements are immune to the reflow), then animate them out.
-      // Phase 2: only after they're fully gone, reveal and animate the thread in.
-      // No overlap — no z-index battles, no bleed-through.
-
-      const WELCOME_EXIT_MS = 220;
-      const THREAD_ENTER_MS = 400;
-
-      // 1. Capture visual positions before any change
-      const titleRect = title.getBoundingClientRect();
-      const bubblesRect = bubblesEl.getBoundingClientRect();
-      const techFeedRect = techFeedEl ? techFeedEl.getBoundingClientRect() : null;
-
-      // 2. Pin elements at their exact screen positions
-      const pinTargets = [
-        [title, titleRect],
-        [bubblesEl, bubblesRect],
-        ...(techFeedEl && techFeedRect ? [[techFeedEl, techFeedRect]] : []),
-      ];
-      for (const [el, rect] of pinTargets) {
-        el.style.position = 'fixed';
-        el.style.top = `${rect.top}px`;
-        el.style.left = `${rect.left}px`;
-        el.style.width = `${rect.width}px`;
-        el.style.margin = '0';
-        el.style.zIndex = '100';
-      }
-
-      // 3. Swap layout and composer state — fixed elements are unaffected
-      scroll.classList.add('chat-stage__scroll--conversation');
-      bottom.classList.add('chat-stage__bottom--conversation');
-      composer.classList.add('chat-composer--conversation');
-      composer.classList.add('chat-composer--entering');
-
-      // 4. Start welcome exit on the next paint
-      requestAnimationFrame(() => {
-        title.classList.add('chat-stage__title--exiting');
-        bubblesEl.classList.add('chat-prompt-bubbles--exiting');
-        if (techFeedEl) techFeedEl.classList.add('tech-feed--exiting');
-      });
-
-      // 5. Phase 2 — after welcome is fully gone, reveal and animate thread
-      setTimeout(() => {
-        for (const el of [welcomeWrap, title, bubblesEl, techFeedEl].filter(Boolean)) {
-          el.hidden = true;
-          for (const prop of ['position', 'top', 'left', 'width', 'margin', 'zIndex']) {
-            el.style[prop] = '';
-          }
-        }
-        title.classList.remove('chat-stage__title--exiting');
-        bubblesEl.classList.remove('chat-prompt-bubbles--exiting');
-        if (techFeedEl) techFeedEl.classList.remove('tech-feed--exiting');
-
-        thread.hidden = false;
-        thread.classList.add('chat-thread--entering');
-
-        // Stagger messages in after thread is visible
-        requestAnimationFrame(() => {
-          const msgEls = thread.querySelectorAll('.chat-message');
-          msgEls.forEach((el, i) => {
-            el.classList.add('chat-message--entering');
-            el.style.setProperty('--msg-enter-delay', `${i * 55}ms`);
-          });
-        });
-      }, WELCOME_EXIT_MS);
-
-      // 6. Cleanup thread and composer animation classes
-      setTimeout(() => {
-        thread.classList.remove('chat-thread--entering');
-        composer.classList.remove('chat-composer--entering');
-      }, WELCOME_EXIT_MS + THREAD_ENTER_MS);
-    } else {
-      title.hidden = hasMessages;
-      bubblesEl.hidden = hasMessages;
-      if (techFeedEl) {
-        techFeedEl.hidden = hasMessages || currentAppSettings?.showTechFeed === false;
-        techFeedEl.style.display = techFeedEl.hidden ? 'none' : '';
-      }
-      if (welcomeWrap) {
-        welcomeWrap.hidden = hasMessages;
-        welcomeWrap.classList.toggle(
-          'chat-welcome--no-feed',
-          currentAppSettings?.showTechFeed === false,
-        );
-      }
-      thread.hidden = !hasMessages;
-      composer.classList.toggle('chat-composer--conversation', hasMessages);
-      scroll.classList.toggle('chat-stage__scroll--conversation', hasMessages);
-      bottom.classList.toggle('chat-stage__bottom--conversation', hasMessages);
+      const rect = welcomeWrap.getBoundingClientRect();
+      welcomeWrap.style.setProperty('--welcome-top', `${rect.top}px`);
+      welcomeWrap.style.setProperty('--welcome-left', `${rect.left}px`);
+      welcomeWrap.style.setProperty('--welcome-width', `${rect.width}px`);
     }
+
+    const feedDisabled = currentAppSettings?.showTechFeed === false;
+    welcomeWrap.classList.toggle('chat-welcome--no-feed', feedDisabled);
+    if (techFeedEl) techFeedEl.hidden = feedDisabled;
+    thread.hidden = !hasMessages;
+    if (isFirstMessage || !hasMessages) {
+      thread.classList.toggle('chat-thread--entering', isFirstMessage && !isLoadingSession);
+    }
+    composer.classList.toggle('chat-composer--conversation', hasMessages);
+    scroll.classList.toggle('chat-stage__scroll--conversation', hasMessages);
 
     if (!hasMessages) {
       thread.replaceChildren();
@@ -2748,13 +2672,6 @@ export async function createChatView(
     requestAnimationFrame(() => {
       if (!userScrolledUp) scroll.scrollTop = scroll.scrollHeight;
       renderTrack();
-      if (isFirstMessage) {
-        const msgEls = thread.querySelectorAll('.chat-message');
-        msgEls.forEach((el, i) => {
-          el.classList.add('chat-message--entering');
-          el.style.setProperty('--msg-enter-delay', `${90 + i * 55}ms`);
-        });
-      }
     });
   }
 
@@ -4106,6 +4023,9 @@ export async function createChatView(
   const greeting = rawGreeting.replace(/\s(\S+\s*)$/, '\u00A0$1');
   title = createElement('h1', 'chat-stage__title', greeting);
   thread = createElement('section', 'chat-thread');
+  thread.addEventListener('animationend', (event) => {
+    if (event.target === thread) thread.classList.remove('chat-thread--entering');
+  });
   thread.hidden = true;
 
   // ── Prompt bubbles ──────────────────────────────────────────────────────
@@ -4269,7 +4189,7 @@ export async function createChatView(
   projectPill.append(projectMainEl, gitBarEl, projectClearBtn, gitCommitPanelEl);
 
   composerField = document.createElement('textarea');
-  composerField.className = 'chat-composer__field';
+  composerField.className = 'chat-composer__field joanium-scrollbar';
 
   const placeholders = strings.composer.placeholders || [strings.composer.placeholder];
   composerField.placeholder = placeholders[Math.floor(Math.random() * placeholders.length)];
@@ -4287,7 +4207,6 @@ export async function createChatView(
   composerField.addEventListener('input', (event) => {
     if (voiceInput?.isListening) voiceInput.stop();
     draftValue = event.target.value;
-    syncComposerFieldHeight();
     syncComposer();
     void updateSlashMenu();
     void play('type');
@@ -4527,7 +4446,12 @@ export async function createChatView(
   scrollToBottomBtn.append(createIcon('chevronDown', 'chat-scroll-to-bottom-btn__icon'));
   scrollToBottomBtn.addEventListener('click', () => {
     userScrolledUp = false;
-    if (scroll) scroll.scrollTo({ top: scroll.scrollHeight, behavior: 'smooth' });
+    if (scroll) {
+      const reduced =
+        document.documentElement.classList.contains('joanium-motion-reduced') ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      scroll.scrollTo({ top: scroll.scrollHeight, behavior: reduced ? 'instant' : 'smooth' });
+    }
     syncScrollToBottomBtn();
   });
   bottom.append(scrollToBottomBtn, composer);
@@ -4770,9 +4694,7 @@ export async function createChatView(
     // Sync feed visibility immediately — no refresh required.
     if (techFeedEl) {
       const feedEnabled = currentAppSettings?.showTechFeed !== false;
-      const feedVisible = feedEnabled && messages.length === 0;
-      techFeedEl.hidden = !feedVisible;
-      techFeedEl.style.display = feedVisible ? '' : 'none';
+      techFeedEl.hidden = !feedEnabled;
     }
     if (welcomeWrap) {
       welcomeWrap.classList.toggle(

@@ -27,10 +27,10 @@
   position: fixed;
   top: 18%;
   left: 50%;
-  transform: translateX(-50%) scale(0.94);
+  transform: translate(-50%, -6px) scale(0.975);
   width: min(560px, calc(100vw - 48px));
   border-radius: var(--radius-3xl);
-  background: rgba(255, 255, 255, 0.78);
+  background: var(--glass-sheen), rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(44px) saturate(1.8);
   -webkit-backdrop-filter: blur(44px) saturate(1.8);
   box-shadow:
@@ -40,8 +40,8 @@
   opacity: 0;
   pointer-events: none;
   transition:
-    opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity var(--transition-fast),
+    transform var(--transition-lift);
   overflow: hidden;
   -webkit-app-region: no-drag;
 }
@@ -281,7 +281,7 @@
 /* ── Dark theme ───────────────────────────────────────────────────────── */
 
 .joanium-theme-dark .spotlight {
-  background: rgba(28, 14, 42, 0.88);
+  background: var(--glass-sheen), rgba(28, 20, 42, 0.82);
   backdrop-filter: blur(44px) saturate(1.4);
   -webkit-backdrop-filter: blur(44px) saturate(1.4);
   box-shadow:
