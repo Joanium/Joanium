@@ -278,6 +278,7 @@
 
 .events-row {
   width: 100%;
+  flex-shrink: 0;
   display: grid;
   grid-template-columns: 40px minmax(0, 1fr);
   gap: 12px;
@@ -369,6 +370,7 @@
 .events-row__body {
   flex-direction: column;
   gap: 3px;
+  overflow-wrap: anywhere;
 }
 
 .events-row__top {
