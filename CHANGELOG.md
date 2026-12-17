@@ -6,6 +6,16 @@ Versions use `YYYY.MMDD.PATCH` (e.g. `2026.511.0`).
 
 ---
 
+## [2026.1217.0] - 2026-12-17
+
+* Enhance UI with glassmorphism effects and improved animations
+* Update model configurations and improve voice input handling
+* Chore(deps-dev): Bump prettier from 3.10.2 to 3.10.3
+* Chore(deps-dev): Bump eslint from 10.16.0 to 10.17.0
+* Chore(deps-dev): Bump electron from 45.6.1 to 45.7.0
+
+---
+
 ## [2026.1212.0] - 2026-12-12
 
 * Updated AI Models
