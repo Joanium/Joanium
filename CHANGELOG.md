@@ -6,6 +6,18 @@ Versions use `YYYY.MMDD.PATCH` (e.g. `2026.511.0`).
 
 ---
 
+## [2026.1218.0] - 2026-12-18
+
+* Update model synchronization timestamps and enhance Whats New overlay functionality
+* Chore(deps): Bump github/codeql-action/analyze from 4.39.5 to 4.39.7
+* Chore(deps): Bump github/codeql-action from 4.39.5 to 4.39.7
+* Chore(deps): Bump github/codeql-action/autobuild from 4.39.5 to 4.39.7
+* Chore(deps): Bump github/codeql-action/init from 4.39.5 to 4.39.7
+* fix: keep event previews inside their cards in crowded feeds
+* style: soften glass surfaces and add spring feedback to controls
+
+---
+
 ## [2026.1217.0] - 2026-12-17
 
 * Enhance UI with glassmorphism effects and improved animations
