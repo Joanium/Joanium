@@ -11,10 +11,10 @@ import { attachCustomScrollbar } from '../../Shared/CustomScrollbar/CustomScroll
  * @param {string}   options.imagePath  – URL for the portrait image on the right
  * @param {string[]} options.entries    – Changelog bullet points for this version
  * @param {Function} options.onDismiss  – () => void
- * @returns {HTMLElement}
+ * @returns {HTMLDialogElement}
  */
 export function createWhatsNewOverlay({ strings, version, imagePath, entries, onDismiss }) {
-  const overlay = createElement('div', 'whats-new-overlay');
+  const overlay = createElement('dialog', 'whats-new-overlay');
 
   const backdrop = createElement('div', 'whats-new-overlay__backdrop');
   backdrop.addEventListener('click', dismiss);
@@ -40,6 +40,8 @@ export function createWhatsNewOverlay({ strings, version, imagePath, entries, on
     'whats-new-overlay__heading',
     strings.whatsNew?.heading ?? "What's New",
   );
+  heading.id = 'whats-new-heading';
+  overlay.setAttribute('aria-labelledby', heading.id);
   left.append(heading);
 
   const versionEl = createElement('p', 'whats-new-overlay__version', `v${version}`);
@@ -90,26 +92,24 @@ export function createWhatsNewOverlay({ strings, version, imagePath, entries, on
   });
 
   // ── Escape key to close ───────────────────────────────────────────────
-  function onKeyDown(event) {
-    if (event.key === 'Escape') dismiss();
-  }
-  document.addEventListener('keydown', onKeyDown);
+  overlay.addEventListener('cancel', (event) => {
+    event.preventDefault();
+    dismiss();
+  });
 
+  let closing = false;
   function dismiss() {
+    if (closing) return;
+    closing = true;
     scrollbar.dispose();
     overlay.classList.remove('whats-new-overlay--visible');
-    document.removeEventListener('keydown', onKeyDown);
-    overlay.addEventListener(
-      'transitionend',
-      () => {
-        overlay.remove();
-      },
-      { once: true },
-    );
-    // Fallback in case transitionend never fires
-    setTimeout(() => {
-      if (overlay.isConnected) overlay.remove();
-    }, 400);
+    const finish = () => {
+      if (!overlay.open) return;
+      overlay.close();
+      overlay.remove();
+    };
+    overlay.addEventListener('transitionend', finish, { once: true });
+    setTimeout(finish, 400);
     onDismiss?.();
   }
 

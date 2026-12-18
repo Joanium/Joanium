@@ -2039,6 +2039,34 @@
         "text": true
       }
     },
+    "mistral/mistral-5-flash": {
+      "name": "Mistral 5 Flash",
+      "description": "Mistral 5 Flash is a mixture-of-experts model from Mistral with 422B total and 24B active parameters, in preview. It always reasons, with low, high, or max effort, and supports a 1M-token context window, image and PDF input, tool calling, structured outputs, and prompt caching.",
+      "context_window": 1048576,
+      "max_output": 262144,
+      "pricing": {
+        "input": 0.21,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistral/mistral-5-nano": {
+      "name": "Mistral 5 Nano",
+      "description": "Mistral 5 Nano is a compact mixture-of-experts model from Mistral with 95B total and 7B active parameters, in preview. It always reasons, with low, high, or max effort, and supports a 1M-token context window, image and PDF input, tool calling, structured outputs, and prompt caching.",
+      "context_window": 1048576,
+      "max_output": 262144,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.3
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "mistral/mistral-large-3": {
       "name": "Mistral Large 3",
       "description": "Mistral Large 3 2512 is Mistral’s most capable model to date. It has a sparse mixture-of-experts architecture with 41B active parameters (675B total).",
@@ -6048,5 +6076,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-17T13:59:57.102Z"
+  "_syncedAt": "2026-12-17T16:02:45.186Z"
 }

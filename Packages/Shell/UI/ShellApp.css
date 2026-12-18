@@ -68,7 +68,12 @@ textarea {
   overflow: hidden;
 }
 
+body:has(> .whats-new-overlay[open]) .chat-sidebar {
+  opacity: 0;
+}
+
 .chat-sidebar {
+  transition-property: none;
   animation: chat-fade-in 360ms var(--transition-spring) backwards;
   position: relative;
   z-index: 10;

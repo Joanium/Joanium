@@ -4727,7 +4727,8 @@ export async function createChatView(
           void invokeIpc('whats-new:mark-seen', whatsNewData.version).catch(() => {});
         },
       });
-      view.append(whatsNewOverlay);
+      document.body.append(whatsNewOverlay);
+      whatsNewOverlay.showModal();
     } catch {
       // Non-fatal — the overlay is a nice-to-have.
     }

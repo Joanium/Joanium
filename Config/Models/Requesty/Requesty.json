@@ -130,6 +130,20 @@
         "image": true
       }
     },
+    "inceptron/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in FP4 in the EU by Inceptron.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "sail/deepseek-v4.1-flash-1214": {
       "name": "Deepseek V4 1 FLASH 1214",
       "description": "DeepSeek's December 14 multimodal Flash checkpoint with improved parallel tool calling. Served via Sail Research.",
@@ -561,8 +575,8 @@
         "text": true
       }
     },
-    "bedrock/ergo-1.0@us-west-2": {
-      "name": "Ergo 1 0@us West 2",
+    "bedrock/ergo-1.0@us-east-1": {
+      "name": "Ergo 1 0@us East 1",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
       "context_window": 1048568,
       "max_output": 131072,
@@ -587,8 +601,8 @@
         "text": true
       }
     },
-    "bedrock/ergo-1.0@us-east-1": {
-      "name": "Ergo 1 0@us East 1",
+    "bedrock/ergo-1.0@us-west-2": {
+      "name": "Ergo 1 0@us West 2",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
       "context_window": 1048568,
       "max_output": 131072,
@@ -15271,5 +15285,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-17T13:59:53.848Z"
+  "_syncedAt": "2026-12-17T16:02:42.261Z"
 }

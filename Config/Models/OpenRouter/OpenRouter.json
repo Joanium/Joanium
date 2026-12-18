@@ -5,6 +5,32 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "mistralai/mistral-5-flash": {
+      "name": "Mistral: Mistral 5 Flash",
+      "description": "Mistral 5 Flash is a mixture-of-experts reasoning model from Mistral AI, with 24B active parameters out of 422B total. It is the larger and more capable of the two Mistral...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.3
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistralai/mistral-5-nano": {
+      "name": "Mistral: Mistral 5 Nano",
+      "description": "Mistral 5 Nano is a compact mixture-of-experts reasoning model from Mistral AI, with 7B active parameters out of 95B total. It is the fastest and lowest-cost Mistral 5 model, suited...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "google/lyria-4": {
       "name": "Google: Lyria 4",
       "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
@@ -330,18 +356,6 @@
       "pricing": {
         "input": 0.01,
         "output": 0.04
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "upstage/solar-pro-4-contributor": {
-      "name": "Upstage: Solar Pro 4 Contributor",
-      "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
-      "context_window": 524288,
-      "pricing": {
-        "input": 0.09,
-        "output": 0.36
       },
       "inputs": {
         "text": true
@@ -2767,6 +2781,18 @@
         "text": true
       }
     },
+    "z-ai/glm-5.2:batch": {
+      "name": "Z.ai: GLM 5.2 (batch)",
+      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+      "context_window": 512000,
+      "pricing": {
+        "input": 0.7,
+        "output": 2.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "moonshotai/kimi-k2.7-code": {
       "name": "MoonshotAI: Kimi K2.7 Code",
       "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts...",
@@ -4704,18 +4730,6 @@
         "text": true
       }
     },
-    "morph/morph-v3-fast:batch": {
-      "name": "Morph: Morph V3 Fast (batch)",
-      "description": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code> <update>{edit_snippet}</update>...",
-      "context_window": 81920,
-      "pricing": {
-        "input": 0.4,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "mistralai/mistral-small-3.2-24b-instruct": {
       "name": "Mistral: Mistral Small 3.2 24B",
       "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...",
@@ -5487,6 +5501,30 @@
         "image": true
       }
     },
+    "upstage/solar-pro-4-contributor": {
+      "name": "Upstage: Solar Pro 4 Contributor",
+      "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
+      "context_window": 524288,
+      "pricing": {
+        "input": 0.09,
+        "output": 0.36
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "morph/morph-v3-fast:batch": {
+      "name": "Morph: Morph V3 Fast (batch)",
+      "description": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code> <update>{edit_snippet}</update>...",
+      "context_window": 81920,
+      "pricing": {
+        "input": 0.4,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "meta/muse-ember-1.1:free": {
       "name": "Meta: Muse Ember 1.1 (free)",
       "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
@@ -5684,18 +5722,6 @@
       "pricing": {
         "input": 0.14,
         "output": 0.58
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "z-ai/glm-5.2:batch": {
-      "name": "Z.ai: GLM 5.2 (batch)",
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "context_window": 512000,
-      "pricing": {
-        "input": 0.7,
-        "output": 2.2
       },
       "inputs": {
         "text": true
@@ -8693,5 +8719,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-17T13:59:33.152Z"
+  "_syncedAt": "2026-12-17T16:02:21.852Z"
 }

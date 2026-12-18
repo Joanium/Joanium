@@ -5,6 +5,112 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "gpt-realtime-mini": {
+      "name": "gpt-realtime-mini"
+    },
+    "gpt-5.4": {
+      "name": "GPT-5.4",
+      "description": "Latest flagship (Mar 2026) — native computer use, 1M context, best coding and reasoning",
+      "context_window": 1048576,
+      "max_output": 128000,
+      "inputs": {
+        "text": true,
+        "image": true,
+        "pdf": false,
+        "docx": false
+      },
+      "pricing": {
+        "input": 2.5,
+        "output": 10
+      }
+    },
+    "gpt-4o-transcribe-diarize": {
+      "name": "gpt-4o-transcribe-diarize"
+    },
+    "gpt-5.1-2025-11-13": {
+      "name": "gpt-5.1-2025-11-13"
+    },
+    "gpt-5.6-terra": {
+      "name": "Gpt 5 6 Terra"
+    },
+    "text-embedding-3-small": {
+      "name": "text-embedding-3-small"
+    },
+    "gpt-6-astra": {
+      "name": "Gpt 6 Astra"
+    },
+    "gpt-6.1-terra": {
+      "name": "Gpt 6 1 Terra"
+    },
+    "gpt-6.1-sol-healthcare": {
+      "name": "Gpt 6 1 Sol Healthcare"
+    },
+    "gpt-6.2-sol": {
+      "name": "Gpt 6 2 Sol"
+    },
+    "gpt-4o-mini-transcribe-2025-12-15": {
+      "name": "gpt-4o-mini-transcribe-2025-12-15"
+    },
+    "gpt-5.5-pro": {
+      "name": "gpt-5.5-pro"
+    },
+    "chat-latest": {
+      "name": "chat-latest"
+    },
+    "gpt-5.2-pro-2025-12-11": {
+      "name": "gpt-5.2-pro-2025-12-11"
+    },
+    "gpt-4o-mini-transcribe-2025-03-20": {
+      "name": "gpt-4o-mini-transcribe-2025-03-20"
+    },
+    "gpt-5.4-pro-2026-03-05": {
+      "name": "gpt-5.4-pro-2026-03-05"
+    },
+    "gpt-realtime-translate": {
+      "name": "gpt-realtime-translate"
+    },
+    "gpt-5.6-sol": {
+      "name": "Gpt 5 6 Sol"
+    },
+    "gpt-5.5-pro-2026-04-23": {
+      "name": "gpt-5.5-pro-2026-04-23"
+    },
+    "gpt-6.2-astra": {
+      "name": "Gpt 6 2 Astra"
+    },
+    "gpt-6.2-astra-healthcare": {
+      "name": "Gpt 6 2 Astra Healthcare"
+    },
+    "gpt-5.2": {
+      "name": "gpt-5.2"
+    },
+    "gpt-4.1-mini-2025-04-14": {
+      "name": "gpt-4.1-mini-2025-04-14"
+    },
+    "gpt-4.1-2025-04-14": {
+      "name": "gpt-4.1-2025-04-14"
+    },
+    "gpt-4o-mini-2024-07-18": {
+      "name": "gpt-4o-mini-2024-07-18"
+    },
+    "gpt-5.4-nano-2026-03-17": {
+      "name": "gpt-5.4-nano-2026-03-17"
+    },
+    "gpt-4o-transcribe": {
+      "name": "gpt-4o-transcribe"
+    },
+    "gpt-6.1-sol": {
+      "name": "Gpt 6 1 Sol"
+    },
+    "gpt-6.2-sol-healthcare": {
+      "name": "Gpt 6 2 Sol Healthcare"
+    },
+    "gpt-6.3-astra": {
+      "name": "Gpt 6 3 Astra"
+    },
+    "gpt-5.2-2025-12-11": {
+      "name": "gpt-5.2-2025-12-11"
+    },
     "gpt-4.1-mini": {
       "name": "GPT-4.1 Mini",
       "description": "Fast and affordable with 1M context — great for most tasks",
@@ -20,9 +126,6 @@
         "input": 0.4,
         "output": 1.6
       }
-    },
-    "gpt-5.2-2025-12-11": {
-      "name": "gpt-5.2-2025-12-11"
     },
     "gpt-4o-mini": {
       "name": "GPT-4o Mini (Legacy)",
@@ -46,8 +149,47 @@
     "gpt-6-astra-healthcare": {
       "name": "Gpt 6 Astra Healthcare"
     },
+    "gpt-realtime-2.1-mini": {
+      "name": "Gpt Realtime 2 1 MINI"
+    },
+    "omni-moderation-2024-09-26": {
+      "name": "omni-moderation-2024-09-26"
+    },
+    "gpt-realtime-2025-08-28": {
+      "name": "gpt-realtime-2025-08-28"
+    },
+    "gpt-5.4-2026-03-05": {
+      "name": "gpt-5.4-2026-03-05"
+    },
+    "gpt-live-transcribe": {
+      "name": "Gpt Live Transcribe"
+    },
+    "gpt-5.6-luna": {
+      "name": "Gpt 5 6 Luna"
+    },
+    "gpt-4o-2024-11-20": {
+      "name": "gpt-4o-2024-11-20"
+    },
     "omni-moderation-latest": {
       "name": "omni-moderation-latest"
+    },
+    "gpt-realtime": {
+      "name": "gpt-realtime"
+    },
+    "gpt-realtime-1.5": {
+      "name": "gpt-realtime-1.5"
+    },
+    "gpt-realtime-2": {
+      "name": "gpt-realtime-2"
+    },
+    "gpt-5-search-api": {
+      "name": "gpt-5-search-api"
+    },
+    "gpt-5.5-2026-04-23": {
+      "name": "gpt-5.5-2026-04-23"
+    },
+    "gpt-5.1": {
+      "name": "gpt-5.1"
     },
     "gpt-5.4-mini": {
       "name": "GPT-5.4 Mini",
@@ -64,27 +206,6 @@
         "input": 0.75,
         "output": 4.5
       }
-    },
-    "gpt-4o-2024-11-20": {
-      "name": "gpt-4o-2024-11-20"
-    },
-    "gpt-realtime-1.5": {
-      "name": "gpt-realtime-1.5"
-    },
-    "gpt-realtime-2": {
-      "name": "gpt-realtime-2"
-    },
-    "gpt-realtime": {
-      "name": "gpt-realtime"
-    },
-    "gpt-5.1": {
-      "name": "gpt-5.1"
-    },
-    "gpt-5-search-api": {
-      "name": "gpt-5-search-api"
-    },
-    "gpt-5.5-2026-04-23": {
-      "name": "gpt-5.5-2026-04-23"
     },
     "gpt-5.2-pro": {
       "name": "gpt-5.2-pro"
@@ -130,111 +251,17 @@
     "gpt-5.3-codex": {
       "name": "gpt-5.3-codex"
     },
-    "gpt-5-search-api-2025-10-14": {
-      "name": "gpt-5-search-api-2025-10-14"
-    },
     "gpt-transcribe": {
       "name": "Gpt Transcribe"
+    },
+    "gpt-5-search-api-2025-10-14": {
+      "name": "gpt-5-search-api-2025-10-14"
     },
     "gpt-6.1-terra-healthcare": {
       "name": "Gpt 6 1 Terra Healthcare"
     },
     "gpt-6-luna-healthcare": {
       "name": "Gpt 6 Luna Healthcare"
-    },
-    "gpt-4o-mini-transcribe-2025-12-15": {
-      "name": "gpt-4o-mini-transcribe-2025-12-15"
-    },
-    "chat-latest": {
-      "name": "chat-latest"
-    },
-    "gpt-5.5-pro": {
-      "name": "gpt-5.5-pro"
-    },
-    "gpt-realtime-translate": {
-      "name": "gpt-realtime-translate"
-    },
-    "gpt-4o-mini-transcribe-2025-03-20": {
-      "name": "gpt-4o-mini-transcribe-2025-03-20"
-    },
-    "gpt-5.4-pro-2026-03-05": {
-      "name": "gpt-5.4-pro-2026-03-05"
-    },
-    "gpt-5.5-pro-2026-04-23": {
-      "name": "gpt-5.5-pro-2026-04-23"
-    },
-    "gpt-5.2-pro-2025-12-11": {
-      "name": "gpt-5.2-pro-2025-12-11"
-    },
-    "gpt-5.6-sol": {
-      "name": "Gpt 5 6 Sol"
-    },
-    "gpt-6.2-astra": {
-      "name": "Gpt 6 2 Astra"
-    },
-    "gpt-6.2-astra-healthcare": {
-      "name": "Gpt 6 2 Astra Healthcare"
-    },
-    "gpt-realtime-mini": {
-      "name": "gpt-realtime-mini"
-    },
-    "gpt-4o-transcribe-diarize": {
-      "name": "gpt-4o-transcribe-diarize"
-    },
-    "gpt-5.4": {
-      "name": "GPT-5.4",
-      "description": "Latest flagship (Mar 2026) — native computer use, 1M context, best coding and reasoning",
-      "context_window": 1048576,
-      "max_output": 128000,
-      "inputs": {
-        "text": true,
-        "image": true,
-        "pdf": false,
-        "docx": false
-      },
-      "pricing": {
-        "input": 2.5,
-        "output": 10
-      }
-    },
-    "gpt-5.1-2025-11-13": {
-      "name": "gpt-5.1-2025-11-13"
-    },
-    "text-embedding-3-small": {
-      "name": "text-embedding-3-small"
-    },
-    "gpt-5.6-terra": {
-      "name": "Gpt 5 6 Terra"
-    },
-    "gpt-6-astra": {
-      "name": "Gpt 6 Astra"
-    },
-    "gpt-6.1-terra": {
-      "name": "Gpt 6 1 Terra"
-    },
-    "gpt-6.1-sol-healthcare": {
-      "name": "Gpt 6 1 Sol Healthcare"
-    },
-    "gpt-6.2-sol": {
-      "name": "Gpt 6 2 Sol"
-    },
-    "omni-moderation-2024-09-26": {
-      "name": "omni-moderation-2024-09-26"
-    },
-    "gpt-realtime-2.1-mini": {
-      "name": "Gpt Realtime 2 1 MINI"
-    },
-    "gpt-realtime-2025-08-28": {
-      "name": "gpt-realtime-2025-08-28"
-    },
-    "gpt-live-transcribe": {
-      "name": "Gpt Live Transcribe"
-    },
-    "gpt-5.4-2026-03-05": {
-      "name": "gpt-5.4-2026-03-05"
-    },
-    "gpt-5.6-luna": {
-      "name": "Gpt 5 6 Luna"
     },
     "gpt-5.4-mini-2026-03-17": {
       "name": "gpt-5.4-mini-2026-03-17"
@@ -270,11 +297,11 @@
         "output": 8
       }
     },
-    "text-embedding-3-large": {
-      "name": "text-embedding-3-large"
-    },
     "gpt-5.5": {
       "name": "gpt-5.5"
+    },
+    "text-embedding-3-large": {
+      "name": "text-embedding-3-large"
     },
     "gpt-6-sol": {
       "name": "Gpt 6 Sol"
@@ -284,33 +311,6 @@
     },
     "gpt-6.3-astra-healthcare": {
       "name": "Gpt 6 3 Astra Healthcare"
-    },
-    "gpt-4o-transcribe": {
-      "name": "gpt-4o-transcribe"
-    },
-    "gpt-5.2": {
-      "name": "gpt-5.2"
-    },
-    "gpt-4o-mini-2024-07-18": {
-      "name": "gpt-4o-mini-2024-07-18"
-    },
-    "gpt-4.1-2025-04-14": {
-      "name": "gpt-4.1-2025-04-14"
-    },
-    "gpt-4.1-mini-2025-04-14": {
-      "name": "gpt-4.1-mini-2025-04-14"
-    },
-    "gpt-5.4-nano-2026-03-17": {
-      "name": "gpt-5.4-nano-2026-03-17"
-    },
-    "gpt-6.1-sol": {
-      "name": "Gpt 6 1 Sol"
-    },
-    "gpt-6.2-sol-healthcare": {
-      "name": "Gpt 6 2 Sol Healthcare"
-    },
-    "gpt-6.3-astra": {
-      "name": "Gpt 6 3 Astra"
     },
     "gpt-5-mini": {
       "name": "gpt-5-mini"
@@ -497,5 +497,5 @@
       "name": "Ra Gpt 5 6 Sol"
     }
   },
-  "_syncedAt": "2026-12-17T13:59:39.127Z"
+  "_syncedAt": "2026-12-17T16:02:26.486Z"
 }

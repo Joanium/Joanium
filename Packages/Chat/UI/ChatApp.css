@@ -4653,10 +4653,22 @@ summary.chat-terminal-call__header::marker {
 
 /* ── What's New overlay ──────────────────────────────────────────────── */
 
-.whats-new-overlay {
+.whats-new-overlay::backdrop {
+  background: transparent;
+}
+
+.whats-new-overlay[open] {
   position: fixed;
   inset: 0;
-  z-index: 200;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -4665,7 +4677,7 @@ summary.chat-terminal-call__header::marker {
   -webkit-app-region: no-drag;
 }
 
-.whats-new-overlay--visible {
+.whats-new-overlay--visible[open] {
   opacity: 1;
 }
 

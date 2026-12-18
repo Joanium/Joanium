@@ -35,11 +35,11 @@
     "thinkingmachines/Inkling-2-Small": {
       "name": "Inkling 2 Small"
     },
-    "meta-llama/Llama-3.1-8B-Instruct": {
-      "name": "Llama 3 1 8B Instruct"
-    },
     "zai-org/GLM-5.3-Flash": {
       "name": "GLM 5 3 FLASH"
+    },
+    "meta-llama/Llama-3.1-8B-Instruct": {
+      "name": "Llama 3 1 8B Instruct"
     },
     "LiquidAI/LFM3-1.7B": {
       "name": "LFM3 1 7B"
@@ -63,11 +63,11 @@
         "docx": false
       }
     },
-    "meta-llama/Llama-3.2-3B-Instruct": {
-      "name": "Llama 3 2 3B Instruct"
-    },
     "tencent/Hy4-flash": {
       "name": "Hy4 FLASH"
+    },
+    "meta-llama/Llama-3.2-3B-Instruct": {
+      "name": "Llama 3 2 3B Instruct"
     },
     "openai/gpt-oss-20b": {
       "name": "Gpt OSS 20B"
@@ -96,17 +96,17 @@
     "dphn/Dolphin-Mistral-24B-Venice-Edition": {
       "name": "Dolphin Mistral 24B Venice Edition"
     },
-    "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
-      "name": "NVIDIA Nemotron 3 ULTRA 550B A55B BF16"
-    },
-    "tencent/Hy4": {
-      "name": "Hy4"
-    },
     "google/gemma-3-12b-it": {
       "name": "Gemma 3 12B It"
     },
     "Qwen/Qwen3-VL-8B-Instruct": {
       "name": "Qwen3 VL 8B Instruct"
+    },
+    "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
+      "name": "NVIDIA Nemotron 3 ULTRA 550B A55B BF16"
+    },
+    "tencent/Hy4": {
+      "name": "Hy4"
     },
     "Qwen/Qwen3-Coder-Next": {
       "name": "Qwen3 Coder Next"
@@ -114,8 +114,8 @@
     "Qwen/Qwen3.6-35B-A3B": {
       "name": "Qwen3 6 35B A3B"
     },
-    "mistralai/Mistral-Large-4-1T-A52B": {
-      "name": "Mistral Large 4 1T A52B"
+    "meta-models/Muse-Spark-Open-816B-A42B": {
+      "name": "Muse Spark Open 816B A42B"
     },
     "meta-llama/Llama-3.3-70B-Instruct": {
       "name": "Llama 3 3 70B Instruct"
@@ -123,11 +123,11 @@
     "deepseek-ai/DeepSeek-V3.2": {
       "name": "DeepSeek V3 2"
     },
-    "meta-models/Muse-Spark-Open-816B-A42B": {
-      "name": "Muse Spark Open 816B A42B"
-    },
     "thinkingmachines/Inkling": {
       "name": "Inkling"
+    },
+    "mistralai/Mistral-Large-4-1T-A52B": {
+      "name": "Mistral Large 4 1T A52B"
     },
     "reflection/Beam-1.0-501B-A23B": {
       "name": "Beam 1 0 501B A23B"
@@ -140,9 +140,6 @@
     },
     "thinkingmachines/Inkling-Small": {
       "name": "Inkling Small"
-    },
-    "deepseek-ai/DeepSeek-V4-Flash-0731": {
-      "name": "DeepSeek V4 FLASH 0731"
     },
     "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
       "name": "NVIDIA Nemotron 3 5 Lightning 30B A3B BF16"
@@ -160,8 +157,8 @@
         "docx": false
       }
     },
-    "deepseek-ai/DeepSeek-V4-Pro-0813": {
-      "name": "DeepSeek V4 PRO 0813"
+    "deepseek-ai/DeepSeek-V4-Flash-0731": {
+      "name": "DeepSeek V4 FLASH 0731"
     },
     "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
       "name": "DeepSeek V4 FLASH Vision Exp"
@@ -171,6 +168,12 @@
     },
     "Qwen/Qwen3.5-35B-A3B": {
       "name": "Qwen3 5 35B A3B"
+    },
+    "ibm-granite/granite-4.2-8b": {
+      "name": "Granite 4 2 8B"
+    },
+    "deepseek-ai/DeepSeek-V4-Pro-0813": {
+      "name": "DeepSeek V4 PRO 0813"
     },
     "XiaomiMiMo/MiMo-V2.6-Flash-RL": {
       "name": "MiMo V2 6 FLASH RL"
@@ -211,9 +214,6 @@
     "zai-org/GLM-5.2": {
       "name": "GLM 5 2"
     },
-    "ibm-granite/granite-4.2-8b": {
-      "name": "Granite 4 2 8B"
-    },
     "Qwen/Qwen3.8-2.4T-A95B": {
       "name": "Qwen3 8 2 4T A95B"
     },
@@ -226,9 +226,6 @@
     "Gryphe/MythoMax-L2-13b": {
       "name": "MythoMax L2 13B"
     },
-    "google/gemma-2-27b-it": {
-      "name": "Gemma 2 27B It"
-    },
     "microsoft/phi-4": {
       "name": "Phi 4"
     },
@@ -238,11 +235,17 @@
     "Qwen/Qwen2.5-VL-72B-Instruct": {
       "name": "Qwen2 5 VL 72B Instruct"
     },
+    "deepseek-ai/DeepSeek-V3-0324": {
+      "name": "DeepSeek V3 0324"
+    },
     "meta-llama/Llama-4-Maverick-17B-128E-Instruct": {
       "name": "Llama 4 Maverick 17B 128E Instruct"
     },
     "tngtech/DeepSeek-TNG-R1T2-Chimera": {
       "name": "DeepSeek TNG R1T2 Chimera"
+    },
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": {
+      "name": "Qwen3 30B A3B Instruct 2507"
     },
     "deepseek-ai/DeepSeek-V3.1": {
       "name": "DeepSeek V3 1"
@@ -262,11 +265,11 @@
     "Qwen/Qwen3.5-397B-A17B": {
       "name": "Qwen3 5 397B A17B"
     },
-    "MiniMaxAI/MiniMax-M2.7": {
-      "name": "MiniMax M2 7"
-    },
     "XiaomiMiMo/MiMo-V2.6-Flash-MOPD": {
       "name": "MiMo V2 6 FLASH MOPD"
+    },
+    "google/gemma-2-27b-it": {
+      "name": "Gemma 2 27B It"
     },
     "Sao10K/L3-8B-Lunaris-v1": {
       "name": "L3 8B Lunaris V1"
@@ -282,9 +285,6 @@
     },
     "CohereLabs/c4ai-command-a-03-2025": {
       "name": "C4ai Command A 03 2025"
-    },
-    "deepseek-ai/DeepSeek-V3-0324": {
-      "name": "DeepSeek V3 0324"
     },
     "deepseek-ai/DeepSeek-R1-0528": {
       "name": "DeepSeek R1 0528"
@@ -322,6 +322,9 @@
     "RekaAI/reka-edge-2603": {
       "name": "Reka Edge 2603"
     },
+    "MiniMaxAI/MiniMax-M2.7": {
+      "name": "MiniMax M2 7"
+    },
     "moonshotai/Kimi-K2.6": {
       "name": "Kimi K2 6"
     },
@@ -330,9 +333,6 @@
     },
     "CohereLabs/command-a-plus-05-2026-bf16": {
       "name": "Command A PLUS 05 2026 BF16"
-    },
-    "Qwen/Qwen3-30B-A3B-Instruct-2507": {
-      "name": "Qwen3 30B A3B Instruct 2507"
     },
     "Qwen/Qwen3.8-Flash-Next": {
       "name": "Qwen3 8 FLASH Next"
@@ -645,5 +645,5 @@
       "name": "Qwen3 Next 80B A3B Thinking"
     }
   },
-  "_syncedAt": "2026-12-17T13:59:47.502Z"
+  "_syncedAt": "2026-12-17T16:02:35.632Z"
 }
