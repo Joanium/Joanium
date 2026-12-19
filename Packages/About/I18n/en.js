@@ -7,7 +7,7 @@ const en = {
   lastUpdated: 'Last Updated',
   unknownValue: 'Not Available',
   otherProducts: 'Check out my other products',
-  otherProductsUrl: 'https://joeljolly.vercel.app/',
+  otherProductsUrl: 'https://joeljolly.vercel.app?source=joanium',
   system: 'System',
   os: 'OS',
   cpu: 'CPU',
