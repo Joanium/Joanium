@@ -6,6 +6,12 @@ Versions use `YYYY.MMDD.PATCH` (e.g. `2026.511.0`).
 
 ---
 
+## [2026.1219.0] - 2026-12-19
+
+* Update en.js
+
+---
+
 ## [2026.1218.0] - 2026-12-18
 
 * Update model synchronization timestamps and enhance Whats New overlay functionality
