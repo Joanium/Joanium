@@ -5,6 +5,9 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "tencent/Hy4.1-flash": {
+      "name": "Hy4 1 FLASH"
+    },
     "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
       "name": "DeepSeek V4 1 FLASH 1214"
     },
@@ -263,5 +266,5 @@
       "name": "Hy3 Preview"
     }
   },
-  "_syncedAt": "2026-12-17T16:02:36.210Z"
+  "_syncedAt": "2026-12-25T04:56:11.140Z"
 }

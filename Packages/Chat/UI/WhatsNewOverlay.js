@@ -1,4 +1,4 @@
-import { createElement } from '../../Shared/Utils/DomUtils.js';
+import { createElement, formatText } from '../../Shared/Utils/DomUtils.js';
 import { createIcon } from '../../Shared/Icons/Icons.js';
 import { attachCustomScrollbar } from '../../Shared/CustomScrollbar/CustomScrollbar.js';
 
@@ -13,8 +13,16 @@ import { attachCustomScrollbar } from '../../Shared/CustomScrollbar/CustomScroll
  * @param {Function} options.onDismiss  – () => void
  * @returns {HTMLDialogElement}
  */
-export function createWhatsNewOverlay({ strings, version, imagePath, entries, onDismiss }) {
+export function createWhatsNewOverlay({
+  strings,
+  version,
+  imagePath,
+  entries,
+  onDismiss,
+  greeting,
+}) {
   const overlay = createElement('dialog', 'whats-new-overlay');
+  if (greeting) overlay.classList.add('christmas-overlay');
 
   const backdrop = createElement('div', 'whats-new-overlay__backdrop');
   backdrop.addEventListener('click', dismiss);
@@ -24,6 +32,7 @@ export function createWhatsNewOverlay({ strings, version, imagePath, entries, on
   // ── Close button ──────────────────────────────────────────────────────
   const closeBtn = createElement('button', 'whats-new-overlay__close');
   closeBtn.type = 'button';
+  closeBtn.setAttribute('aria-label', strings.whatsNew.close);
   closeBtn.append(createIcon('close', 'whats-new-overlay__close-icon'));
   closeBtn.addEventListener('click', dismiss);
   card.append(closeBtn);
@@ -32,20 +41,28 @@ export function createWhatsNewOverlay({ strings, version, imagePath, entries, on
   const leftWrapper = createElement('div', 'whats-new-overlay__left-wrapper');
   const left = createElement('div', 'whats-new-overlay__left');
 
-  const badge = createElement('span', 'whats-new-overlay__badge', strings.whatsNew?.badge ?? 'New');
-  left.append(badge);
+  if (!greeting) {
+    left.append(createElement('span', 'whats-new-overlay__badge', strings.whatsNew.badge));
+  }
 
   const heading = createElement(
     'h2',
     'whats-new-overlay__heading',
-    strings.whatsNew?.heading ?? "What's New",
+    greeting?.heading ?? strings.whatsNew.heading,
   );
   heading.id = 'whats-new-heading';
   overlay.setAttribute('aria-labelledby', heading.id);
   left.append(heading);
 
-  const versionEl = createElement('p', 'whats-new-overlay__version', `v${version}`);
-  left.append(versionEl);
+  if (greeting) {
+    left.append(
+      createElement('p', 'christmas-overlay__message', greeting.message),
+      createElement('p', 'christmas-overlay__message', greeting.wish),
+      createElement('p', 'christmas-overlay__signature', greeting.signature),
+    );
+  } else {
+    left.append(createElement('p', 'whats-new-overlay__version', `v${version}`));
+  }
 
   // ── Changelog entries ─────────────────────────────────────────────────
   if (Array.isArray(entries) && entries.length > 0) {
@@ -114,4 +131,29 @@ export function createWhatsNewOverlay({ strings, version, imagePath, entries, on
   }
 
   return overlay;
+}
+
+export async function showChristmasGreeting(
+  strings,
+  { firstName, isBirthday },
+  today = new Date(),
+) {
+  const year = String(today.getFullYear());
+  const seenKey = 'joanium.christmasYear';
+  if (today.getMonth() === 11 && today.getDate() === 25 && localStorage.getItem(seenKey) !== year) {
+    const card = strings.christmas;
+    const greeting = createWhatsNewOverlay({
+      strings,
+      greeting: {
+        ...card,
+        heading: firstName ? formatText(card.namedHeading, { name: firstName }) : card.heading,
+        wish: isBirthday ? card.birthdayWish : card.wish,
+      },
+      imagePath: new URL('../../../Assets/App/ChristmasTree.webp', import.meta.url).href,
+    });
+    document.body.append(greeting);
+    greeting.showModal();
+    await new Promise((resolve) => greeting.addEventListener('close', resolve, { once: true }));
+    localStorage.setItem(seenKey, year);
+  }
 }

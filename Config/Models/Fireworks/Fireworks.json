@@ -44,6 +44,9 @@
     "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex": {
       "name": "Deepseek V4P1 FLASH 1214 Flex"
     },
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot": {
+      "name": "Deepseek V4P1 FLASH 1214 Flex Spot"
+    },
     "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot": {
       "name": "Deepseek V4P1 FLASH 1214 Spot"
     },
@@ -94,6 +97,12 @@
     },
     "accounts/fireworks/routers/glm-5p3-flash-us-spot": {
       "name": "Glm 5p3 FLASH Us Spot"
+    },
+    "accounts/fireworks/routers/glm-5p3-flash-ultrafast": {
+      "name": "Glm 5p3 FLASH Ultrafast"
+    },
+    "accounts/fireworks/models/glm-5p4": {
+      "name": "Glm 5p4"
     },
     "accounts/fireworks/models/gpt-oss-120b": {
       "name": "GPT OSS 120B",
@@ -207,6 +216,9 @@
     "accounts/fireworks/models/minimax-m4-1209": {
       "name": "Minimax M4 1209"
     },
+    "accounts/fireworks/models/drex": {
+      "name": "Drex"
+    },
     "accounts/fireworks/models/rune": {
       "name": "Rune"
     },
@@ -291,5 +303,5 @@
       "name": "Kimi K2p5"
     }
   },
-  "_syncedAt": "2026-12-17T16:02:33.154Z"
+  "_syncedAt": "2026-12-25T04:56:06.780Z"
 }

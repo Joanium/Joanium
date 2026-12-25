@@ -12,10 +12,10 @@
         "max_output_tokens": 128000
       }
     },
-    "gemini-4-hydrogen": {
-      "name": "Gemini 4 Hydrogen",
+    "claude-opus-5.6": {
+      "name": "Claude Opus 5 6",
       "context_window": {
-        "context_length": 1048576,
+        "context_length": 1000000,
         "max_output_tokens": null
       }
     },
@@ -40,10 +40,31 @@
         "max_output_tokens": null
       }
     },
-    "claude-sonnet-5.5": {
-      "name": "Claude Sonnet 5 5",
+    "mistral-5-flash": {
+      "name": "Mistral 5 FLASH",
+      "context_window": {
+        "context_length": 1048576,
+        "max_output_tokens": null
+      }
+    },
+    "mistral-5-nano": {
+      "name": "Mistral 5 Nano",
+      "context_window": {
+        "context_length": 1048576,
+        "max_output_tokens": null
+      }
+    },
+    "claude-sonnet-5.6": {
+      "name": "Claude Sonnet 5 6",
       "context_window": {
         "context_length": 1000000,
+        "max_output_tokens": null
+      }
+    },
+    "gemini-4-hydrogen": {
+      "name": "Gemini 4 Hydrogen",
+      "context_window": {
+        "context_length": 1048576,
         "max_output_tokens": null
       }
     },
@@ -79,6 +100,13 @@
       "context_window": {
         "context_length": 1048576,
         "max_output_tokens": 128000
+      }
+    },
+    "claude-sonnet-5.5": {
+      "name": "Claude Sonnet 5 5",
+      "context_window": {
+        "context_length": 1000000,
+        "max_output_tokens": null
       }
     },
     "gemini-3.7-flash": {
@@ -243,8 +271,8 @@
     "seedance-2-fast": {
       "name": "Seedance 2 FAST"
     },
-    "seedance-2.0": {
-      "name": "Seedance 2 0"
+    "seedance-2.6": {
+      "name": "Seedance 2 6"
     },
     "claude-opus-4.6": {
       "name": "Claude Opus 4 6",
@@ -310,6 +338,9 @@
         "context_length": 480,
         "max_output_tokens": null
       }
+    },
+    "seedance-2.0": {
+      "name": "Seedance 2 0"
     },
     "claude-sonnet-4.5": {
       "name": "Claude Sonnet 4 5",
@@ -2050,5 +2081,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-17T16:02:46.104Z"
+  "_syncedAt": "2026-12-25T04:56:21.419Z"
 }

@@ -5,9 +5,6 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
-    "qwen-3.8-27b": {
-      "name": "Qwen 3 8 27B"
-    },
     "inkling-2-small": {
       "name": "Inkling 2 Small"
     },
@@ -26,6 +23,9 @@
         "input": 0.6,
         "output": 0.6
       }
+    },
+    "qwen-3.8-27b": {
+      "name": "Qwen 3 8 27B"
     },
     "gemma-4-31b": {
       "name": "Gemma 4 31B"
@@ -47,5 +47,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-17T16:02:31.822Z"
+  "_syncedAt": "2026-12-25T04:56:05.107Z"
 }

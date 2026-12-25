@@ -639,6 +639,11 @@ App metadata, external links, and what's new.
 | `whats-new:get` | Get changelog data |
 | `whats-new:mark-seen` | Mark changelog as seen |
 
+On December 25 (local time), Chat shows a Christmas greeting before checking for
+updates to display. Dismissing the greeting stores the year in local storage under
+`joanium.christmasYear`. The greeting shares the update dialog layout and leaves
+the version's changelog status untouched.
+
 ---
 
 ## Projects

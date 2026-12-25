@@ -5,6 +5,160 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "tencent/hy4.1-flash": {
+      "name": "Tencent: Hy4.1 flash",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.04,
+        "output": 0.14
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-opus-5.6": {
+      "name": "Anthropic: Claude Opus 5.6",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+      "context_window": 1000000,
+      "pricing": {
+        "input": 4,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-opus-5.6:batch": {
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+      "context_window": 1000000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-sonnet-5.6": {
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+      "context_window": 1000000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-sonnet-5.6:batch": {
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+      "context_window": 1000000,
+      "pricing": {
+        "input": 1,
+        "output": 5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "subquadratic/subq-savant-1.5": {
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+      "context_window": 4194304,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "prime-intellect/intellect-4": {
+      "name": "Prime Intellect: INTELLECT-4",
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.4
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "prime-intellect/intellect-4:free": {
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "meta/muse-glimmer-1.5": {
+      "name": "Meta: Muse Glimmer 1.5",
+      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "~google/gemini-helium-latest": {
+      "name": "Google: Gemini Helium Latest",
+      "description": "This model always redirects to the latest model in the Gemini Helium family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-helium": {
+      "name": "Google: Gemini Helium",
+      "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-helium:batch": {
+      "name": "Google: Gemini Helium (batch)",
+      "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.75,
+        "output": 3.75
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "mistralai/mistral-5-flash": {
       "name": "Mistral: Mistral 5 Flash",
       "description": "Mistral 5 Flash is a mixture-of-experts reasoning model from Mistral AI, with 24B active parameters out of 422B total. It is the larger and more capable of the two Mistral...",
@@ -25,6 +179,19 @@
       "pricing": {
         "input": 0.05,
         "output": 0.15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "nex-agi/nex-ic": {
+      "name": "Nex AGI: Nex-IC",
+      "description": "Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.6,
+        "output": 2.4
       },
       "inputs": {
         "text": true,
@@ -56,12 +223,12 @@
         "image": true
       }
     },
-    "scaledown/toolcall-fast:free": {
-      "name": "ScaleDown: Toolcall Fast (free)",
+    "scaledown/toolcall-fast": {
+      "name": "ScaleDown: Toolcall Fast",
       "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
       "context_window": 100000,
       "pricing": {
-        "input": 0,
+        "input": 0.04,
         "output": 0
       },
       "inputs": {
@@ -88,6 +255,19 @@
       "pricing": {
         "input": 0.05,
         "output": 0.15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214:tee": {
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.21,
+        "output": 1.1
       },
       "inputs": {
         "text": true,
@@ -133,6 +313,19 @@
         "image": true
       }
     },
+    "google/gemini-nano-banana-3:batch": {
+      "name": "Google: Nano Banana 3 (batch)",
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.75,
+        "output": 3.75
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "meta/muse-ember-1.1": {
       "name": "Meta: Muse Ember 1.1",
       "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
@@ -153,6 +346,19 @@
       "pricing": {
         "input": 0.02,
         "output": 0.14
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "qwen/qwen4-35b-a3b:batch": {
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.18
       },
       "inputs": {
         "text": true,
@@ -234,6 +440,18 @@
         "text": true
       }
     },
+    "amazon/ergo-1.0:batch": {
+      "name": "Amazon Ergo (batch)",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.5,
+        "output": 1.37
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "amazon/ergo-1.0:tee": {
       "name": "Amazon Ergo (TEE)",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
@@ -256,19 +474,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "~google/gemini-hydrogen-latest": {
-      "name": "Google: Gemini Hydrogen Latest",
-      "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 1.5,
-        "output": 7.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "~google/gemini-carbon-latest": {
@@ -304,6 +509,19 @@
       "pricing": {
         "input": 0.24,
         "output": 8.15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "~moonshotai/kimi-pro-latest:tee": {
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 4,
+        "output": 20
       },
       "inputs": {
         "text": true,
@@ -684,6 +902,19 @@
         "image": true
       }
     },
+    "thinkingmachines/inkling-2-small:tee": {
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
+      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
+      "context_window": 524288,
+      "pricing": {
+        "input": 0.3,
+        "output": 1
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "anthropic/claude-fable-5.2": {
       "name": "Anthropic: Claude Fable 5.2",
       "description": "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it completed otherwise-infeasible...",
@@ -848,6 +1079,19 @@
         "image": true
       }
     },
+    "particle-ai/particle-1:free": {
+      "name": "Particle AI: Particle-1 (free)",
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "openai/gpt-6.1-terra-pro": {
       "name": "OpenAI: GPT-6.1 Terra Pro",
       "description": "GPT-6.1 Terra Pro is the same underlying model as [GPT-6.1 Terra](https://openrouter.ai/openai/gpt-6.1-terra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
@@ -920,6 +1164,19 @@
       "pricing": {
         "input": 0.37,
         "output": 5.58
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moonshotai/kimi-k3.1-pro:tee": {
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 4,
+        "output": 20
       },
       "inputs": {
         "text": true,
@@ -2069,6 +2326,18 @@
         "text": true
       }
     },
+    "~z-ai/glm-latest:tee": {
+      "name": "Z.ai: GLM Latest (TEE)",
+      "description": "This model always redirects to the latest GLM model from Z.ai.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1.8,
+        "output": 5.75
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "tencent/hy-mt2-7b": {
       "name": "Tencent: Hy-MT2-7B",
       "description": "Hy-MT2-7B is a 7B-parameter translation model from Tencent. It supports 33 language pairs and five Chinese dialect and minority-language pairs, with workflows for structured, delimiter-based, contextual, glossary-based, and style-guided translation.",
@@ -2112,6 +2381,18 @@
       "pricing": {
         "input": 0,
         "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "z-ai/glm-5.3:tee": {
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1.8,
+        "output": 5.75
       },
       "inputs": {
         "text": true
@@ -2356,19 +2637,6 @@
         "text": true
       }
     },
-    "thinkingmachines/inkling-small": {
-      "name": "Thinking Machines: Inkling Small",
-      "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
-      "context_window": 524288,
-      "pricing": {
-        "input": 0.5,
-        "output": 1.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "thinkingmachines/inkling-small:batch": {
       "name": "Thinking Machines: Inkling Small (batch)",
       "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
@@ -2419,18 +2687,6 @@
       "inputs": {
         "text": true,
         "image": true
-      }
-    },
-    "inclusionai/ling-3.0-flash": {
-      "name": "Ling-3.0-flash",
-      "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key priorities, enabling developers...",
-      "context_window": 131072,
-      "pricing": {
-        "input": 0.08,
-        "output": 0.22
-      },
-      "inputs": {
-        "text": true
       }
     },
     "google/gemini-3.6-flash": {
@@ -2518,6 +2774,19 @@
       "pricing": {
         "input": 3,
         "output": 15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moonshotai/kimi-k3:tee": {
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 2.3,
+        "output": 12
       },
       "inputs": {
         "text": true,
@@ -2776,18 +3045,6 @@
       "pricing": {
         "input": 1.4,
         "output": 4.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "z-ai/glm-5.2:batch": {
-      "name": "Z.ai: GLM 5.2 (batch)",
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "context_window": 512000,
-      "pricing": {
-        "input": 0.7,
-        "output": 2.2
       },
       "inputs": {
         "text": true
@@ -3135,6 +3392,19 @@
       "pricing": {
         "input": 0.73,
         "output": 3.49
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "~moonshotai/kimi-latest:tee": {
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "description": "This model always redirects to the latest model in the Kimi family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 2.3,
+        "output": 12
       },
       "inputs": {
         "text": true,
@@ -3581,18 +3851,6 @@
         "image": true
       }
     },
-    "z-ai/glm-5-turbo": {
-      "name": "Z.ai: GLM 5 Turbo",
-      "description": "GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows...",
-      "context_window": 202752,
-      "pricing": {
-        "input": 1.2,
-        "output": 4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "nvidia/nemotron-3-super-120b-a12b": {
       "name": "NVIDIA: Nemotron 3 Super",
       "description": "NVIDIA Nemotron 3 Super is a 120B-parameter open hybrid MoE model, activating just 12B parameters for maximum compute efficiency and accuracy in complex multi-agent applications. Built on a hybrid Mamba-Transformer...",
@@ -3992,18 +4250,6 @@
       "inputs": {
         "text": true,
         "image": true
-      }
-    },
-    "nvidia/nemotron-3-nano-30b-a3b": {
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is fully...",
-      "context_window": 262144,
-      "pricing": {
-        "input": 0.05,
-        "output": 0.2
-      },
-      "inputs": {
-        "text": true
       }
     },
     "openai/gpt-5.2-pro": {
@@ -4411,18 +4657,6 @@
         "text": true
       }
     },
-    "nousresearch/hermes-4-405b": {
-      "name": "Nous: Hermes 4 405B",
-      "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",
-      "context_window": 131072,
-      "pricing": {
-        "input": 1,
-        "output": 3
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "deepseek/deepseek-chat-v3.1": {
       "name": "DeepSeek: DeepSeek V3.1",
       "description": "DeepSeek-V3.1 is a large hybrid reasoning model (671B parameters, 37B active) that supports both thinking and non-thinking modes via prompt templates. It extends the DeepSeek-V3 base with a two-phase long-context...",
@@ -4433,19 +4667,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "z-ai/glm-4.5v": {
-      "name": "Z.ai: GLM 4.5V",
-      "description": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,...",
-      "context_window": 65536,
-      "pricing": {
-        "input": 0.6,
-        "output": 1.8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "openai/gpt-5": {
@@ -4591,18 +4812,6 @@
       "pricing": {
         "input": 0.09,
         "output": 0.3
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "z-ai/glm-4.5": {
-      "name": "Z.ai: GLM 4.5",
-      "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
-      "context_window": 131072,
-      "pricing": {
-        "input": 0.6,
-        "output": 2.2
       },
       "inputs": {
         "text": true
@@ -5501,6 +5710,129 @@
         "image": true
       }
     },
+    "scaledown/toolcall-fast:free": {
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+      "context_window": 100000,
+      "pricing": {
+        "input": 0,
+        "output": 0
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "~google/gemini-hydrogen-latest": {
+      "name": "Google: Gemini Hydrogen Latest",
+      "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "thinkingmachines/inkling-small": {
+      "name": "Thinking Machines: Inkling Small",
+      "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
+      "context_window": 524288,
+      "pricing": {
+        "input": 0.5,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "inclusionai/ling-3.0-flash": {
+      "name": "Ling-3.0-flash",
+      "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key priorities, enabling developers...",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.08,
+        "output": 0.22
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "z-ai/glm-5.2:batch": {
+      "name": "Z.ai: GLM 5.2 (batch)",
+      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+      "context_window": 512000,
+      "pricing": {
+        "input": 0.7,
+        "output": 2.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "z-ai/glm-5-turbo": {
+      "name": "Z.ai: GLM 5 Turbo",
+      "description": "GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows...",
+      "context_window": 202752,
+      "pricing": {
+        "input": 1.2,
+        "output": 4
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nvidia/nemotron-3-nano-30b-a3b": {
+      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
+      "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is fully...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nousresearch/hermes-4-405b": {
+      "name": "Nous: Hermes 4 405B",
+      "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",
+      "context_window": 131072,
+      "pricing": {
+        "input": 1,
+        "output": 3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "z-ai/glm-4.5v": {
+      "name": "Z.ai: GLM 4.5V",
+      "description": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,...",
+      "context_window": 65536,
+      "pricing": {
+        "input": 0.6,
+        "output": 1.8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "z-ai/glm-4.5": {
+      "name": "Z.ai: GLM 4.5",
+      "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.6,
+        "output": 2.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "upstage/solar-pro-4-contributor": {
       "name": "Upstage: Solar Pro 4 Contributor",
       "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
@@ -5583,19 +5915,6 @@
       "pricing": {
         "input": 0.12,
         "output": 0.4
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "particle-ai/particle-1:free": {
-      "name": "Particle AI: Particle-1 (free)",
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 0,
-        "output": 0
       },
       "inputs": {
         "text": true,
@@ -8719,5 +9038,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-17T16:02:21.852Z"
+  "_syncedAt": "2026-12-25T04:55:57.174Z"
 }

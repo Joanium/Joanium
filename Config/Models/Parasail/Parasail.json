@@ -95,33 +95,6 @@
     "openai/gpt-oss-20b": {
       "name": "Gpt OSS 20B"
     },
-    "parasail-deepseek-v4-pro-0813": {
-      "name": "Parasail Deepseek V4 PRO 0813"
-    },
-    "parasail-deepseek-v41-flash-1017": {
-      "name": "Parasail Deepseek V41 FLASH 1017"
-    },
-    "parasail-deepseek-v41-flash-1214": {
-      "name": "Parasail Deepseek V41 FLASH 1214"
-    },
-    "parasail-glm-53-flash": {
-      "name": "Parasail Glm 53 FLASH"
-    },
-    "parasail-kimi-k26": {
-      "name": "Parasail Kimi K26"
-    },
-    "parasail-kimi-k3": {
-      "name": "Parasail Kimi K3"
-    },
-    "parasail-kimi-k31-pro": {
-      "name": "Parasail Kimi K31 PRO"
-    },
-    "parasail-minimax-m31-flash": {
-      "name": "Parasail Minimax M31 FLASH"
-    },
-    "parasail-qwen3p6-35b-a3b": {
-      "name": "Parasail Qwen3p6 35B A3b"
-    },
     "Qwen/Qwen2.5-VL-72B-Instruct": {
       "name": "Qwen2 5 VL 72B Instruct"
     },
@@ -182,8 +155,38 @@
     "zai-org/GLM-5.3-Flash-fast": {
       "name": "GLM 5 3 FLASH FAST"
     },
+    "zai-org/GLM-5.4": {
+      "name": "GLM 5 4"
+    },
     "zentropi-ai/cope-b-s1": {
       "name": "Cope B S1"
+    },
+    "parasail-deepseek-v4-pro-0813": {
+      "name": "Parasail Deepseek V4 PRO 0813"
+    },
+    "parasail-deepseek-v41-flash-1017": {
+      "name": "Parasail Deepseek V41 FLASH 1017"
+    },
+    "parasail-deepseek-v41-flash-1214": {
+      "name": "Parasail Deepseek V41 FLASH 1214"
+    },
+    "parasail-glm-53-flash": {
+      "name": "Parasail Glm 53 FLASH"
+    },
+    "parasail-kimi-k26": {
+      "name": "Parasail Kimi K26"
+    },
+    "parasail-kimi-k3": {
+      "name": "Parasail Kimi K3"
+    },
+    "parasail-kimi-k31-pro": {
+      "name": "Parasail Kimi K31 PRO"
+    },
+    "parasail-minimax-m31-flash": {
+      "name": "Parasail Minimax M31 FLASH"
+    },
+    "parasail-qwen3p6-35b-a3b": {
+      "name": "Parasail Qwen3p6 35B A3b"
     },
     "parasail-llama-33-70b-fp8": {
       "name": "Parasail Llama 33 70B FP8"
@@ -441,5 +444,5 @@
       "name": "GLM 5 2 NVFP4"
     }
   },
-  "_syncedAt": "2026-12-17T16:02:48.322Z"
+  "_syncedAt": "2026-12-25T04:56:24.449Z"
 }

@@ -4,6 +4,12 @@
   "endpoint": "https://api.anthropic.com/v1/messages",
   "auth_header": "x-api-key",
   "models": {
+    "claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5.6"
+    },
+    "claude-opus-5-6": {
+      "name": "Claude Opus 5.6"
+    },
     "claude-fable-5-2": {
       "name": "Claude Fable 5.2"
     },
@@ -98,5 +104,5 @@
       "name": "Claude Opus 4.1"
     }
   },
-  "_syncedAt": "2026-12-17T16:02:49.141Z"
+  "_syncedAt": "2026-12-25T04:56:25.121Z"
 }

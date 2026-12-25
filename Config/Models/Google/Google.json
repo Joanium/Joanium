@@ -182,6 +182,16 @@
       "context_window": 1048576,
       "max_output": 65536
     },
+    "gemini-helium": {
+      "name": "Gemini Helium",
+      "context_window": 1048576,
+      "max_output": 65536
+    },
+    "gemini-4-helium": {
+      "name": "Gemini 4 Helium",
+      "context_window": 1048576,
+      "max_output": 65536
+    },
     "lyria-3-clip-preview": {
       "name": "Lyria 3 Clip Preview",
       "context_window": 1048576,
@@ -285,5 +295,5 @@
       "max_output": 65536
     }
   },
-  "_syncedAt": "2026-12-17T16:02:25.209Z"
+  "_syncedAt": "2026-12-25T04:55:59.187Z"
 }

@@ -5,6 +5,9 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "deepseek-v4.1-flash": {
+      "name": "Deepseek V4 1 FLASH"
+    },
     "dr-search-api": {
       "name": "Dr Search API"
     },
@@ -48,5 +51,5 @@
       "name": "Step 5 Preview"
     }
   },
-  "_syncedAt": "2026-12-17T16:02:47.612Z"
+  "_syncedAt": "2026-12-25T04:56:23.659Z"
 }

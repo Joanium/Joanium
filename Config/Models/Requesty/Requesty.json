@@ -5,6 +5,230 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5 6",
+      "description": "Claude Opus 5.6 improves on Opus 5.5 for complex engineering work and long-running agentic tasks, with particular strength in creating visualizations, simulations, and animated explainers.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5 6",
+      "description": "Claude Sonnet 5.6 improves on Sonnet 5.5 across coding, agentic, and professional tasks, well-suited for parallel subagent work such as codebase exploration, data gathering, and running tests.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-opus-5-6": {
+      "name": "Claude Opus 5 6",
+      "description": "Claude Sonnet 5.6 improves on Sonnet 5.5 across coding, agentic, and professional tasks, well-suited for parallel subagent work such as codebase exploration, data gathering, and running tests.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-opus-5-6@us-east-1": {
+      "name": "Claude Opus 5 6@us East 1",
+      "description": "Claude Sonnet 5.6 improves on Sonnet 5.5 across coding, agentic, and professional tasks, well-suited for parallel subagent work such as codebase exploration, data gathering, and running tests.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5 6",
+      "description": "Claude Sonnet 5.6 improves on Sonnet 5.5 across coding, agentic, and professional tasks, well-suited for parallel subagent work such as codebase exploration, data gathering, and running tests.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5-6@us-east-1": {
+      "name": "Claude Sonnet 5 6@us East 1",
+      "description": "Claude Sonnet 5.6 improves on Sonnet 5.5 across coding, agentic, and professional tasks, well-suited for parallel subagent work such as codebase exploration, data gathering, and running tests.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5-6@us-east-2": {
+      "name": "Claude Sonnet 5 6@us East 2",
+      "description": "Claude Sonnet 5.6 improves on Sonnet 5.5 across coding, agentic, and professional tasks, well-suited for parallel subagent work such as codebase exploration, data gathering, and running tests.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5-6@us-west-2": {
+      "name": "Claude Sonnet 5 6@us West 2",
+      "description": "Claude Sonnet 5.6 improves on Sonnet 5.5 across coding, agentic, and professional tasks, well-suited for parallel subagent work such as codebase exploration, data gathering, and running tests.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-opus-5-6": {
+      "name": "Claude Opus 5 6",
+      "description": "Claude Opus 5.6 improves on Opus 5.5 for complex engineering work and long-running agentic tasks, with particular strength in creating visualizations, simulations, and animated explainers.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-opus-5-6@eu": {
+      "name": "Claude Opus 5 6@eu",
+      "description": "Claude Opus 5.6 improves on Opus 5.5 for complex engineering work and long-running agentic tasks, with particular strength in creating visualizations, simulations, and animated explainers.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5 6",
+      "description": "Claude Sonnet 5.6 improves on Sonnet 5.5 across coding, agentic, and professional tasks, well-suited for parallel subagent work such as codebase exploration, data gathering, and running tests.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-sonnet-5-6@eu": {
+      "name": "Claude Sonnet 5 6@eu",
+      "description": "Claude Sonnet 5.6 improves on Sonnet 5.5 across coding, agentic, and professional tasks, well-suited for parallel subagent work such as codebase exploration, data gathering, and running tests.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-helium": {
+      "name": "Gemini Helium",
+      "description": "Gemini Helium is Google's successor to Gemini Hydrogen, featuring a unified 1M token context window, five configurable thinking levels, multimodal input (text, image, audio, PDF, video), function calling, JSON Schema outputs, and Google Search grounding.",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-helium@us": {
+      "name": "Gemini Helium@us",
+      "description": "Gemini Helium is Google's successor to Gemini Hydrogen, featuring a unified 1M token context window, five configurable thinking levels, multimodal input (text, image, audio, PDF, video), function calling, JSON Schema outputs, and Google Search grounding.",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "pricing": {
+        "input": 1.65,
+        "output": 8.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistral/mistral-5-flash": {
+      "name": "Mistral 5 FLASH",
+      "description": "Mistral 5 Flash is a 422B/24B mixture-of-experts model with a 1,048,576-token context window, text and image input, reasoning, and function calling.",
+      "context_window": 1048576,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.21,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistral/mistral-5-nano": {
+      "name": "Mistral 5 Nano",
+      "description": "Mistral 5 Nano is a 95B/7B mixture-of-experts model with a 1,048,576-token context window, text and image input, reasoning, and function calling.",
+      "context_window": 1048576,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.3
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "typesafe/jev-1.16.0": {
       "name": "Jev 1 16 0",
       "description": "Jev 1.16 is TypeSafe's first long-term-support System One model, with improved image and long-context handling.",
@@ -16,34 +240,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "doubleword/deepseek-v4.1-flash-1214": {
-      "name": "Deepseek V4 1 FLASH 1214",
-      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served by Doubleword.",
-      "context_window": 1048576,
-      "max_output": 0,
-      "pricing": {
-        "input": 0.15,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "melious/deepseek-v4.1-flash-1214": {
-      "name": "Deepseek V4 1 FLASH 1214",
-      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in the EU by Melious.",
-      "context_window": 1000000,
-      "max_output": 384000,
-      "pricing": {
-        "input": 0.23,
-        "output": 1.14
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "parasail/deepseek-v4.1-flash-1214": {
@@ -88,6 +284,20 @@
         "image": true
       }
     },
+    "doubleword/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served by Doubleword.",
+      "context_window": 1048576,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "lyceum/deepseek-v4.1-flash-1214": {
       "name": "Deepseek V4 1 FLASH 1214",
       "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in the EU by Lyceum.",
@@ -102,14 +312,14 @@
         "image": true
       }
     },
-    "tensorx/deepseek-v4.1-flash-1214": {
+    "melious/deepseek-v4.1-flash-1214": {
       "name": "Deepseek V4 1 FLASH 1214",
-      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update of DeepSeek V4.1 Flash, a 552B parameter Mixture-of-Experts model with native vision, 1M context window, 64K max output, thinking and non-thinking modes, tool calling, structured JSON output, and prompt caching. Served in the EU via TensorX with z",
-      "context_window": 1048576,
-      "max_output": 64000,
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in the EU by Melious.",
+      "context_window": 1000000,
+      "max_output": 384000,
       "pricing": {
-        "input": 0.33,
-        "output": 1.32
+        "input": 0.23,
+        "output": 1.14
       },
       "inputs": {
         "text": true,
@@ -158,6 +368,20 @@
         "image": true
       }
     },
+    "scaleway/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. 256K context on Scaleway (1M native). EU-hosted by Scaleway.",
+      "context_window": 256000,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.7,
+        "output": 2.09
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "sference/deepseek-v4.1-flash-1214": {
       "name": "Deepseek V4 1 FLASH 1214",
       "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update to DeepSeek V4.1 Flash, a multimodal Mixture of Experts model with native vision built for fast, long horizon coding and agent workflows. Served in the EU by Sference.",
@@ -165,6 +389,20 @@
       "max_output": 393216,
       "pricing": {
         "input": 0.35,
+        "output": 1.32
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "tensorx/deepseek-v4.1-flash-1214": {
+      "name": "Deepseek V4 1 FLASH 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is the December 2026 update of DeepSeek V4.1 Flash, a 552B parameter Mixture-of-Experts model with native vision, 1M context window, 64K max output, thinking and non-thinking modes, tool calling, structured JSON output, and prompt caching. Served in the EU via TensorX with z",
+      "context_window": 1048576,
+      "max_output": 64000,
+      "pricing": {
+        "input": 0.33,
         "output": 1.32
       },
       "inputs": {
@@ -186,8 +424,8 @@
         "image": true
       }
     },
-    "bedrock/gpt-6.3-astra@us-west-2": {
-      "name": "Gpt 6 3 Astra@us West 2",
+    "bedrock/gpt-6.3-astra@us-east-1": {
+      "name": "Gpt 6 3 Astra@us East 1",
       "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
       "context_window": 1050000,
       "max_output": 128000,
@@ -214,28 +452,14 @@
         "image": true
       }
     },
-    "bedrock/gpt-6.3-astra@us-east-1": {
-      "name": "Gpt 6 3 Astra@us East 1",
+    "bedrock/gpt-6.3-astra@us-west-2": {
+      "name": "Gpt 6 3 Astra@us West 2",
       "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
       "context_window": 1050000,
       "max_output": 128000,
       "pricing": {
         "input": 8.8,
         "output": 44
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-6.3-astra": {
-      "name": "Gpt 6 3 Astra",
-      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 8,
-        "output": 40
       },
       "inputs": {
         "text": true,
@@ -250,6 +474,20 @@
       "pricing": {
         "input": 2.16,
         "output": 10.82
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6.3-astra": {
+      "name": "Gpt 6 3 Astra",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and professional work.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8,
+        "output": 40
       },
       "inputs": {
         "text": true,
@@ -320,6 +558,34 @@
       "pricing": {
         "input": 8.8,
         "output": 44
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6.3-astra": {
+      "name": "Gpt 6 3 Astra",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8,
+        "output": 40
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6.3-astra": {
+      "name": "Gpt 6 3 Astra",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8,
+        "output": 40
       },
       "inputs": {
         "text": true,
@@ -642,6 +908,20 @@
         "image": true
       }
     },
+    "tensorx/glm-5.4": {
+      "name": "Glm 5 4",
+      "description": "GLM-5.4 is Z.ai's 754B flagship Loop Transformer model for coding, long-running agent tasks, and image understanding. TensorX serves it in the EU with a 1M-token context window.",
+      "context_window": 1048576,
+      "max_output": 64000,
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "vertex/gemini-4-neon": {
       "name": "Gemini 4 Neon",
       "description": "Gemini 4 Neon is Google's balanced Gemini 4 model for complex coding, multi step reasoning and agentic enterprise workflows, with frontier level reasoning at lower latency and cost than Carbon over a unified 1M token context.",
@@ -712,6 +992,48 @@
         "image": true
       }
     },
+    "azure/gpt-6.2-astra@polandcentral": {
+      "name": "Gpt 6 2 Astra@polandcentral",
+      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 9.6,
+        "output": 48
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6.2-sol@polandcentral": {
+      "name": "Gpt 6 2 Sol@polandcentral",
+      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.4,
+        "output": 12
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6.2-astra": {
+      "name": "Gpt 6 2 Astra",
+      "description": "GPT-6.2 Astra is OpenAI's most capable model, built for the hardest end-to-end work. It is suited for complex reasoning, coding, computer use, research, and document creation, with reasoning effort levels from low up to xhigh and max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8,
+        "output": 40
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "azure/gpt-6.2-astra@francecentral": {
       "name": "Gpt 6 2 Astra@francecentral",
       "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
@@ -728,20 +1050,6 @@
     },
     "azure/gpt-6.2-astra@germanywestcentral": {
       "name": "Gpt 6 2 Astra@germanywestcentral",
-      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 9.6,
-        "output": 48
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-6.2-astra@polandcentral": {
-      "name": "Gpt 6 2 Astra@polandcentral",
       "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
       "context_window": 1050000,
       "max_output": 128000,
@@ -782,6 +1090,20 @@
         "image": true
       }
     },
+    "azure/gpt-6.2-sol": {
+      "name": "Gpt 6 2 Sol",
+      "description": "GPT-6.2 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6.1 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "azure/gpt-6.2-sol@francecentral": {
       "name": "Gpt 6 2 Sol@francecentral",
       "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
@@ -798,20 +1120,6 @@
     },
     "azure/gpt-6.2-sol@germanywestcentral": {
       "name": "Gpt 6 2 Sol@germanywestcentral",
-      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.4,
-        "output": 12
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-6.2-sol@polandcentral": {
-      "name": "Gpt 6 2 Sol@polandcentral",
       "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
       "context_window": 1050000,
       "max_output": 128000,
@@ -852,21 +1160,7 @@
         "image": true
       }
     },
-    "openai/gpt-6.2-sol": {
-      "name": "Gpt 6 2 Sol",
-      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2,
-        "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-6.2-astra": {
+    "bedrock/gpt-6.2-astra": {
       "name": "Gpt 6 2 Astra",
       "description": "GPT-6.2 Astra is OpenAI's flagship reasoning model for complex coding, computer use and professional work. It beats GPT-6 Astra at a fraction of the cost per task, with 20% cheaper tokens, 60% cheaper cached input, 1M context, 128K output and reasoning effort from low to max.",
       "context_window": 1050000,
@@ -922,6 +1216,20 @@
         "image": true
       }
     },
+    "bedrock/gpt-6.2-sol": {
+      "name": "Gpt 6 2 Sol",
+      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "bedrock/gpt-6.2-sol@us-east-1": {
       "name": "Gpt 6 2 Sol@us East 1",
       "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
@@ -964,6 +1272,34 @@
         "image": true
       }
     },
+    "openai/gpt-6.2-astra": {
+      "name": "Gpt 6 2 Astra",
+      "description": "GPT-6.2 Astra is OpenAI's flagship reasoning model for complex coding, computer use and professional work. It beats GPT-6 Astra at a fraction of the cost per task, with 20% cheaper tokens, 60% cheaper cached input, 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 8,
+        "output": 40
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6.2-sol": {
+      "name": "Gpt 6 2 Sol",
+      "description": "GPT-6.2 Sol balances intelligence and cost for coding agents, tool use and everyday complex work. It succeeds GPT-6.1 Sol at the same token prices with 1M context, 128K output and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "tencent/hy4-flash": {
       "name": "Hy4 FLASH",
       "description": "Hy4 flash is a faster, cheaper variant of Tencent's Hy4 with roughly a quarter of the flagship's active parameters and the same 1M token context window. It supports image input, optional reasoning, tool calling and structured outputs, and suits high volume workloads such as coding assistance, agent ",
@@ -992,48 +1328,6 @@
         "image": true
       }
     },
-    "vertex/gemini-4-hydrogen@eu": {
-      "name": "Gemini 4 Hydrogen@eu",
-      "description": "Gemini 4 Hydrogen is the high efficiency workhorse of Google's Gemini 4 family, built for high throughput agentic workflows, coding and routing at lower cost and latency, with a unified 1M token context window.",
-      "context_window": 1048576,
-      "max_output": 65536,
-      "pricing": {
-        "input": 1.65,
-        "output": 8.25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-4-hydrogen": {
-      "name": "Gemini 4 Hydrogen",
-      "description": "Gemini 4 Hydrogen is the high efficiency workhorse of Google's Gemini 4 family, built for high throughput agentic workflows, coding and routing at lower cost and latency, with a unified 1M token context window.",
-      "context_window": 1048576,
-      "max_output": 65536,
-      "pricing": {
-        "input": 1.5,
-        "output": 7.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-4-hydrogen@us": {
-      "name": "Gemini 4 Hydrogen@us",
-      "description": "Gemini 4 Hydrogen is the high efficiency workhorse of Google's Gemini 4 family, built for high throughput agentic workflows, coding and routing at lower cost and latency, with a unified 1M token context window.",
-      "context_window": 1048576,
-      "max_output": 65536,
-      "pricing": {
-        "input": 1.65,
-        "output": 8.25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "google/gemini-4-hydrogen": {
       "name": "Gemini 4 Hydrogen",
       "description": "Gemini 4 Hydrogen is the high efficiency workhorse of Google's Gemini 4 family, built for high throughput agentic workflows, coding and routing at lower cost and latency, with a unified 1M token context window.",
@@ -1056,6 +1350,48 @@
       "pricing": {
         "input": 0.75,
         "output": 3.75
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-4-hydrogen": {
+      "name": "Gemini 4 Hydrogen",
+      "description": "Gemini 4 Hydrogen is the high efficiency workhorse of Google's Gemini 4 family, built for high throughput agentic workflows, coding and routing at lower cost and latency, with a unified 1M token context window.",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-4-hydrogen@eu": {
+      "name": "Gemini 4 Hydrogen@eu",
+      "description": "Gemini 4 Hydrogen is the high efficiency workhorse of Google's Gemini 4 family, built for high throughput agentic workflows, coding and routing at lower cost and latency, with a unified 1M token context window.",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "pricing": {
+        "input": 1.65,
+        "output": 8.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-4-hydrogen@us": {
+      "name": "Gemini 4 Hydrogen@us",
+      "description": "Gemini 4 Hydrogen is the high efficiency workhorse of Google's Gemini 4 family, built for high throughput agentic workflows, coding and routing at lower cost and latency, with a unified 1M token context window.",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "pricing": {
+        "input": 1.65,
+        "output": 8.25
       },
       "inputs": {
         "text": true,
@@ -1216,36 +1552,36 @@
         "image": true
       }
     },
-    "openai/gpt-6.1-sol-healthcare": {
-      "name": "Gpt 6 1 Sol Healthcare",
-      "description": "GPT-6.1 Sol Healthcare pairs GPT-6.1 Sol with OpenAI's harness for clinical questions; its web search uses a dedicated index of medical sources. 1M context, 128K output, reasoning effort from low to max.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2,
-        "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-6.1-terra:flex": {
-      "name": "Gpt 6 1 Terra:flex",
+    "azure/gpt-6.1-terra@eastus": {
+      "name": "Gpt 6 1 Terra@eastus",
       "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
       "context_window": 1050000,
       "max_output": 128000,
       "pricing": {
-        "input": 0.5,
-        "output": 2.5
+        "input": 1,
+        "output": 5
       },
       "inputs": {
         "text": true,
         "image": true
       }
     },
-    "azure/gpt-6.1-terra@eastus": {
-      "name": "Gpt 6 1 Terra@eastus",
+    "azure/gpt-6.1-terra@polandcentral": {
+      "name": "Gpt 6 1 Terra@polandcentral",
+      "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.2,
+        "output": 6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6.1-terra": {
+      "name": "Gpt 6 1 Terra",
       "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
       "context_window": 1050000,
       "max_output": 128000,
@@ -1286,20 +1622,6 @@
         "image": true
       }
     },
-    "azure/gpt-6.1-terra@polandcentral": {
-      "name": "Gpt 6 1 Terra@polandcentral",
-      "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 1.2,
-        "output": 6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-6.1-terra@swedencentral": {
       "name": "Gpt 6 1 Terra@swedencentral",
       "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
@@ -1328,7 +1650,7 @@
         "image": true
       }
     },
-    "openai/gpt-6.1-terra": {
+    "bedrock/gpt-6.1-terra": {
       "name": "Gpt 6 1 Terra",
       "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
       "context_window": 1050000,
@@ -1378,6 +1700,48 @@
       "pricing": {
         "input": 1.1,
         "output": 5.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6.1-sol-healthcare": {
+      "name": "Gpt 6 1 Sol Healthcare",
+      "description": "GPT-6.1 Sol Healthcare pairs GPT-6.1 Sol with OpenAI's harness for clinical questions; its web search uses a dedicated index of medical sources. 1M context, 128K output, reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6.1-terra": {
+      "name": "Gpt 6 1 Terra",
+      "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1,
+        "output": 5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6.1-terra:flex": {
+      "name": "Gpt 6 1 Terra:flex",
+      "description": "GPT-6.1 Terra, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interp",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.5,
+        "output": 2.5
       },
       "inputs": {
         "text": true,
@@ -1604,20 +1968,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "tensorx/minimax-m3.1-flash": {
-      "name": "Minimax M3 1 FLASH",
-      "description": "MiniMax M3.1 Flash is a fast multimodal model in the MiniMax M3 family, built for agentic cowork automation, coding and visual tasks. It scores 72.5% on AutomationBench AA (best among open models), 73.67% on DeepSWE, 91.0 on BabyVision with tools, 82.5 on CharXiv RQ, 56% on AA Omniscience and 48% on",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "pricing": {
-        "input": 0.3,
-        "output": 1.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "fireworks/minimax-m3.1-flash": {
@@ -1869,6 +2219,19 @@
         "image": true
       }
     },
+    "nebius/beam-1.0-501b-a23b": {
+      "name": "Beam 1 0 501B A23b",
+      "description": "Beam is Reflection’s open-weight, instruction-tuned text model for coding, reasoning and agentic tool use. Its mixture-of-experts architecture has 501.3B total parameters and 23.4B active parameters. It supports a 1M-token context window, was developed predominantly for English, and has a knowledge ",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.25,
+        "output": 1
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "openai/gpt-6-astra-healthcare": {
       "name": "Gpt 6 Astra Healthcare",
       "description": "GPT-6 Astra Healthcare pairs GPT-6 Astra with OpenAI's harness for clinical questions; its web search uses a dedicated index of medical sources. 1M context, 128K output, reasoning effort from low to max.",
@@ -1881,19 +2244,6 @@
       "inputs": {
         "text": true,
         "image": true
-      }
-    },
-    "nebius/beam-1.0-501b-a23b": {
-      "name": "Beam 1 0 501B A23b",
-      "description": "Beam is Reflection’s open-weight, instruction-tuned text model for coding, reasoning and agentic tool use. Its mixture-of-experts architecture has 501.3B total parameters and 23.4B active parameters. It supports a 1M-token context window, was developed predominantly for English, and has a knowledge ",
-      "context_window": 1048576,
-      "max_output": 131072,
-      "pricing": {
-        "input": 0.25,
-        "output": 1
-      },
-      "inputs": {
-        "text": true
       }
     },
     "nebius/muse-spark-open": {
@@ -2323,7 +2673,7 @@
         "text": true
       }
     },
-    "openai/gpt-6.1-sol": {
+    "azure/gpt-6.1-sol": {
       "name": "Gpt 6 1 Sol",
       "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
       "context_window": 1050000,
@@ -2331,20 +2681,6 @@
       "pricing": {
         "input": 2,
         "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-6.1-sol:flex": {
-      "name": "Gpt 6 1 Sol:flex",
-      "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 1,
-        "output": 5
       },
       "inputs": {
         "text": true,
@@ -2435,6 +2771,20 @@
         "image": true
       }
     },
+    "bedrock/gpt-6.1-sol": {
+      "name": "Gpt 6 1 Sol",
+      "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "bedrock/gpt-6.1-sol@us-east-1": {
       "name": "Gpt 6 1 Sol@us East 1",
       "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
@@ -2471,6 +2821,34 @@
       "pricing": {
         "input": 2.2,
         "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6.1-sol": {
+      "name": "Gpt 6 1 Sol",
+      "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6.1-sol:flex": {
+      "name": "Gpt 6 1 Sol:flex",
+      "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding, computer use, and professional work. It succeeds GPT-6 Sol with the same 1M context and 128K output, cheaper cached input, and reasoning effort from low to max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1,
+        "output": 5
       },
       "inputs": {
         "text": true,
@@ -2673,6 +3051,20 @@
         "image": true
       }
     },
+    "azure/gpt-6-luna": {
+      "name": "Gpt 6 Luna",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "azure/gpt-6-luna@eastus2": {
       "name": "Gpt 6 Luna@eastus2",
       "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
@@ -2681,6 +3073,20 @@
       "pricing": {
         "input": 0.1,
         "output": 0.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6-sol": {
+      "name": "Gpt 6 Sol",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
       },
       "inputs": {
         "text": true,
@@ -2701,34 +3107,6 @@
         "image": true
       }
     },
-    "azure/gpt-6-luna@francecentral": {
-      "name": "Gpt 6 Luna@francecentral",
-      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.12,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-6-luna@germanywestcentral": {
-      "name": "Gpt 6 Luna@germanywestcentral",
-      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.12,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-6-luna@polandcentral": {
       "name": "Gpt 6 Luna@polandcentral",
       "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
@@ -2743,62 +3121,6 @@
         "image": true
       }
     },
-    "azure/gpt-6-luna@swedencentral": {
-      "name": "Gpt 6 Luna@swedencentral",
-      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.12,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-6-luna@westeurope": {
-      "name": "Gpt 6 Luna@westeurope",
-      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.12,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-6-sol@francecentral": {
-      "name": "Gpt 6 Sol@francecentral",
-      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.4,
-        "output": 12
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-6-sol@germanywestcentral": {
-      "name": "Gpt 6 Sol@germanywestcentral",
-      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.4,
-        "output": 12
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-6-sol@polandcentral": {
       "name": "Gpt 6 Sol@polandcentral",
       "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
@@ -2807,146 +3129,6 @@
       "pricing": {
         "input": 2.4,
         "output": 12
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-6-sol@swedencentral": {
-      "name": "Gpt 6 Sol@swedencentral",
-      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.4,
-        "output": 12
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-6-sol@westeurope": {
-      "name": "Gpt 6 Sol@westeurope",
-      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.4,
-        "output": 12
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-6-luna:flex": {
-      "name": "Gpt 6 Luna:flex",
-      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.05,
-        "output": 0.25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-6-luna": {
-      "name": "Gpt 6 Luna",
-      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.1,
-        "output": 0.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-6-sol:flex": {
-      "name": "Gpt 6 Sol:flex",
-      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 1,
-        "output": 5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-6-sol": {
-      "name": "Gpt 6 Sol",
-      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2,
-        "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "anthropic/claude-opus-5-5": {
-      "name": "Claude Opus 5 5",
-      "description": "Claude Opus 5.5 is a step-change improvement over Opus 5, with the biggest gains in agentic coding, long-running agentic tasks, and knowledge work. It is also a much better collaborator on long-running work. It reports back in plain language on what it did, what it found, and what it needs next.",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 4,
-        "output": 20
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/claude-opus-5-5": {
-      "name": "Claude Opus 5 5",
-      "description": "Claude Opus 5.5 is the first model in Anthropic's Claude 5.5 family and the most capable Opus to date, built for long running autonomous agents, large scale coding, and frontier knowledge work. It improves on Opus 5 in planning, sustained multi step execution, and judgment across extended sessions, ",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 4,
-        "output": 20
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/claude-opus-5-5@eu": {
-      "name": "Claude Opus 5 5@eu",
-      "description": "Claude Opus 5.5 is the first model in Anthropic's Claude 5.5 family and the most capable Opus to date, built for long running autonomous agents, large scale coding, and frontier knowledge work. It improves on Opus 5 in planning, sustained multi step execution, and judgment across extended sessions, ",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 4.4,
-        "output": 22
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/claude-opus-5-5@us": {
-      "name": "Claude Opus 5 5@us",
-      "description": "Claude Opus 5.5 is the first model in Anthropic's Claude 5.5 family and the most capable Opus to date, built for long running autonomous agents, large scale coding, and frontier knowledge work. It improves on Opus 5 in planning, sustained multi step execution, and judgment across extended sessions, ",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 4.4,
-        "output": 22
       },
       "inputs": {
         "text": true,
@@ -3065,6 +3247,132 @@
         "image": true
       }
     },
+    "anthropic/claude-opus-5-5": {
+      "name": "Claude Opus 5 5",
+      "description": "Claude Opus 5.5 is a step-change improvement over Opus 5, with the biggest gains in agentic coding, long-running agentic tasks, and knowledge work. It is also a much better collaborator on long-running work. It reports back in plain language on what it did, what it found, and what it needs next.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6-luna@francecentral": {
+      "name": "Gpt 6 Luna@francecentral",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.12,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6-luna@germanywestcentral": {
+      "name": "Gpt 6 Luna@germanywestcentral",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.12,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6-luna@swedencentral": {
+      "name": "Gpt 6 Luna@swedencentral",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.12,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6-luna@westeurope": {
+      "name": "Gpt 6 Luna@westeurope",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.12,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6-sol@francecentral": {
+      "name": "Gpt 6 Sol@francecentral",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.4,
+        "output": 12
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6-sol@germanywestcentral": {
+      "name": "Gpt 6 Sol@germanywestcentral",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.4,
+        "output": 12
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6-sol@swedencentral": {
+      "name": "Gpt 6 Sol@swedencentral",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.4,
+        "output": 12
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-6-sol@westeurope": {
+      "name": "Gpt 6 Sol@westeurope",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.4,
+        "output": 12
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "bedrock/claude-opus-5-5@ap-northeast-1": {
       "name": "Claude Opus 5 5@ap Northeast 1",
       "description": "Claude Opus 5.5 is a step-change improvement over Opus 5, with the biggest gains in agentic coding, long-running agentic tasks, and knowledge work. It is also a much better collaborator on long-running work. It reports back in plain language on what it did, what it found, and what it needs next.",
@@ -3149,6 +3457,20 @@
         "image": true
       }
     },
+    "bedrock/gpt-6-luna": {
+      "name": "Gpt 6 Luna",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "bedrock/gpt-6-luna@us-east-1": {
       "name": "Gpt 6 Luna@us East 1",
       "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
@@ -3185,6 +3507,20 @@
       "pricing": {
         "input": 0.11,
         "output": 0.55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-6-sol": {
+      "name": "Gpt 6 Sol",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
       },
       "inputs": {
         "text": true,
@@ -3233,6 +3569,62 @@
         "image": true
       }
     },
+    "openai/gpt-6-luna": {
+      "name": "Gpt 6 Luna",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6-luna:flex": {
+      "name": "Gpt 6 Luna:flex",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic tasks, and at higher reasoning effort it can take on complex software engineering and ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6-sol": {
+      "name": "Gpt 6 Sol",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6-sol:flex": {
+      "name": "Gpt 6 Sol:flex",
+      "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier. It is suited for demanding professional work, agentic coding, business workflow automation, and computer use, and is particularly strong at long-hori",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1,
+        "output": 5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "tencent/mimo-v2.6-flash": {
       "name": "Mimo V2 6 FLASH",
       "description": "MiMo-V2.6-Flash is Xiaomi's fast, cost-efficient multimodal model with a 1M token context window, supporting text, image and video input, deep thinking, function calling and structured output.",
@@ -3255,6 +3647,48 @@
       "pricing": {
         "input": 0.44,
         "output": 0.87
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-opus-5-5": {
+      "name": "Claude Opus 5 5",
+      "description": "Claude Opus 5.5 is the first model in Anthropic's Claude 5.5 family and the most capable Opus to date, built for long running autonomous agents, large scale coding, and frontier knowledge work. It improves on Opus 5 in planning, sustained multi step execution, and judgment across extended sessions, ",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-opus-5-5@eu": {
+      "name": "Claude Opus 5 5@eu",
+      "description": "Claude Opus 5.5 is the first model in Anthropic's Claude 5.5 family and the most capable Opus to date, built for long running autonomous agents, large scale coding, and frontier knowledge work. It improves on Opus 5 in planning, sustained multi step execution, and judgment across extended sessions, ",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/claude-opus-5-5@us": {
+      "name": "Claude Opus 5 5@us",
+      "description": "Claude Opus 5.5 is the first model in Anthropic's Claude 5.5 family and the most capable Opus to date, built for long running autonomous agents, large scale coding, and frontier knowledge work. It improves on Opus 5 in planning, sustained multi step execution, and judgment across extended sessions, ",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
       },
       "inputs": {
         "text": true,
@@ -3468,14 +3902,14 @@
         "image": true
       }
     },
-    "openai/gpt-6-astra:flex": {
-      "name": "Gpt 6 Astra:flex",
+    "azure/gpt-6-astra": {
+      "name": "Gpt 6 Astra",
       "description": "GPT-6 Astra is OpenAI's most capable model, built for the hardest end-to-end work. It is suited for complex reasoning, coding, computer use, research, and document creation, with reasoning effort levels from low up to xhigh and max.",
       "context_window": 1050000,
       "max_output": 128000,
       "pricing": {
-        "input": 5,
-        "output": 25
+        "input": 10,
+        "output": 50
       },
       "inputs": {
         "text": true,
@@ -3496,14 +3930,14 @@
         "image": true
       }
     },
-    "openai/gpt-6-astra": {
+    "bedrock/gpt-6-astra": {
       "name": "Gpt 6 Astra",
       "description": "GPT-6 Astra is OpenAI's most capable model, built for the hardest end-to-end work. It is suited for complex reasoning, coding, computer use, research, and document creation, with reasoning effort levels from low up to xhigh and max.",
       "context_window": 1050000,
       "max_output": 128000,
       "pricing": {
-        "input": 5,
-        "output": 25
+        "input": 10,
+        "output": 50
       },
       "inputs": {
         "text": true,
@@ -3546,6 +3980,34 @@
       "pricing": {
         "input": 11,
         "output": 55
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6-astra": {
+      "name": "Gpt 6 Astra",
+      "description": "GPT-6 Astra is OpenAI's most capable model, built for the hardest end-to-end work. It is suited for complex reasoning, coding, computer use, research, and document creation, with reasoning effort levels from low up to xhigh and max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5,
+        "output": 25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-6-astra:flex": {
+      "name": "Gpt 6 Astra:flex",
+      "description": "GPT-6 Astra is OpenAI's most capable model, built for the hardest end-to-end work. It is suited for complex reasoning, coding, computer use, research, and document creation, with reasoning effort levels from low up to xhigh and max.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5,
+        "output": 25
       },
       "inputs": {
         "text": true,
@@ -4135,6 +4597,19 @@
         "image": true
       }
     },
+    "deepinfra/deepseek-v4-pro-0813": {
+      "name": "Deepseek V4 PRO 0813",
+      "description": "DeepSeek-V4-Pro-0813 is the official release of DeepSeek-V4-Pro, superseding the preview version, with greatly enhanced agentic capabilities and performance improvements that are especially pronounced in production environments. It is built on the DeepSeek-V4-Pro (Preview) model structure, with a DS",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 1.17,
+        "output": 2.34
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "vertex/gemini-3.7-flash": {
       "name": "Gemini 3 7 FLASH",
       "description": "Gemini 3.7 Flash is the high efficiency agentic workhorse of the Gemini 3 family. It delivers Pro level agentic capabilities with major leaps in code generation and terminal execution, bridging deep reasoning Pro models and high throughput Flash Lite models.",
@@ -4163,32 +4638,6 @@
         "image": true
       }
     },
-    "deepinfra/deepseek-v4-pro-0813": {
-      "name": "Deepseek V4 PRO 0813",
-      "description": "DeepSeek-V4-Pro-0813 is the official release of DeepSeek-V4-Pro, superseding the preview version, with greatly enhanced agentic capabilities and performance improvements that are especially pronounced in production environments. It is built on the DeepSeek-V4-Pro (Preview) model structure, with a DS",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "pricing": {
-        "input": 1.17,
-        "output": 2.34
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "tensorx/deepseek-v4-pro-0813": {
-      "name": "Deepseek V4 PRO 0813",
-      "description": "DeepSeek V4 Pro (0813) is DeepSeek's flagship model for advanced reasoning, coding, and agentic workflows. This snapshot brings a 1M token context window with strong function calling and tool choice support, designed for long horizon tasks over large codebases and complex multi step tool use.",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "pricing": {
-        "input": 1.75,
-        "output": 3.5
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "deepinfra/qwen3.8": {
       "name": "Qwen3 8",
       "description": "Qwen3.8 2.4T A95B is an open-weight sparse mixture-of-experts model from Qwen and the open-weight variant of Qwen3.8 Max, with 95 billion active parameters out of 2.4 trillion total. It is suited for coding, research, complex reasoning, and agentic workflows.",
@@ -4197,33 +4646,6 @@
       "pricing": {
         "input": 1.8,
         "output": 5.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "tensorx/qwen3.8": {
-      "name": "Qwen3 8",
-      "description": "Qwen3.8 2.4T A95B is an open-weight sparse mixture-of-experts model from Qwen and the open-weight variant of Qwen3.8 Max, with 95 billion active parameters out of 2.4 trillion total. It is suited for coding, research, complex reasoning, and agentic workflows.",
-      "context_window": 1000000,
-      "max_output": 262144,
-      "pricing": {
-        "input": 2.5,
-        "output": 6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "deepseek/deepseek-v4-pro-0813": {
-      "name": "Deepseek V4 PRO 0813",
-      "description": "DeepSeek v4 Pro - 1.6T total / 49B active params. Performance rivaling the world's top closed-source models.",
-      "context_window": 1000000,
-      "max_output": 384000,
-      "pricing": {
-        "input": 0.44,
-        "output": 0.87
       },
       "inputs": {
         "text": true
@@ -4249,6 +4671,19 @@
       "pricing": {
         "input": 0.5,
         "output": 2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "name": "Deepseek V4 PRO 0813",
+      "description": "DeepSeek v4 Pro - 1.6T total / 49B active params. Performance rivaling the world's top closed-source models.",
+      "context_window": 1000000,
+      "max_output": 384000,
+      "pricing": {
+        "input": 0.44,
+        "output": 0.87
       },
       "inputs": {
         "text": true
@@ -4425,62 +4860,6 @@
         "text": true
       }
     },
-    "anthropic/claude-opus-5": {
-      "name": "Claude Opus 5",
-      "description": "Opus 5 is a workhorse model for agentic coding. It is strongest on difficult tasks, including\nmulti-file features, larger refactors, and end-to-end feature work. It also performs well on\neasier tasks like single-turn edits, though the difference from prior models is smaller. Opus\n5 completes full ta",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 5,
-        "output": 25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/claude-opus-5": {
-      "name": "Claude Opus 5",
-      "description": "Opus 5 is the most capable model in Anthropic's Opus family, built for long running, asynchronous agents operating with full autonomy. It advances the coding and agentic strengths of Opus 4.8 with stronger planning, more reliable execution across extended multi step workflows, and better judgment on",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 5,
-        "output": 25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/claude-opus-5@eu": {
-      "name": "Claude Opus 5@eu",
-      "description": "Opus 5 is the most capable model in Anthropic's Opus family, built for long running, asynchronous agents operating with full autonomy. It advances the coding and agentic strengths of Opus 4.8 with stronger planning, more reliable execution across extended multi step workflows, and better judgment on",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 5.5,
-        "output": 27.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/claude-opus-5@us": {
-      "name": "Claude Opus 5@us",
-      "description": "Opus 5 is the most capable model in Anthropic's Opus family, built for long running, asynchronous agents operating with full autonomy. It advances the coding and agentic strengths of Opus 4.8 with stronger planning, more reliable execution across extended multi step workflows, and better judgment on",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 5.5,
-        "output": 27.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "bedrock/claude-opus-5": {
       "name": "Claude Opus 5",
       "description": "Opus 5 is the most capable model in Anthropic's Opus family, built for long running, asynchronous agents operating with full autonomy. It advances the coding and agentic strengths of Opus 4.8 with stronger planning, more reliable execution across extended multi step workflows, and better judgment on",
@@ -4551,6 +4930,20 @@
         "image": true
       }
     },
+    "anthropic/claude-opus-5": {
+      "name": "Claude Opus 5",
+      "description": "Opus 5 is a workhorse model for agentic coding. It is strongest on difficult tasks, including\nmulti-file features, larger refactors, and end-to-end feature work. It also performs well on\neasier tasks like single-turn edits, though the difference from prior models is smaller. Opus\n5 completes full ta",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5,
+        "output": 25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "bedrock/claude-opus-5@ap-south-1": {
       "name": "Claude Opus 5@ap South 1",
       "description": "Opus 5 is the most capable model in Anthropic's Opus family, built for long running, asynchronous agents operating with full autonomy. It advances the coding and agentic strengths of Opus 4.8 with stronger planning, more reliable execution across extended multi step workflows, and better judgment on",
@@ -4579,56 +4972,42 @@
         "image": true
       }
     },
-    "google/gemini-3.6-flash": {
-      "name": "Gemini 3 6 FLASH",
-      "description": "Gemini 3.6 Flash is the latest Flash model in the Gemini series, delivering frontier level intelligence at high speed and low cost. Built for the agentic era, it excels at sub agent deployment, multi step workflows, and long horizon tasks at scale.",
-      "context_window": 1048576,
-      "max_output": 65535,
+    "vertex/claude-opus-5": {
+      "name": "Claude Opus 5",
+      "description": "Opus 5 is the most capable model in Anthropic's Opus family, built for long running, asynchronous agents operating with full autonomy. It advances the coding and agentic strengths of Opus 4.8 with stronger planning, more reliable execution across extended multi step workflows, and better judgment on",
+      "context_window": 1000000,
+      "max_output": 128000,
       "pricing": {
-        "input": 1.5,
-        "output": 7
+        "input": 5,
+        "output": 25
       },
       "inputs": {
         "text": true,
         "image": true
       }
     },
-    "google/gemini-3.6-flash:flex": {
-      "name": "Gemini 3 6 Flash:flex",
-      "description": "Gemini 3.6 Flash is the latest Flash model in the Gemini series, delivering frontier level intelligence at high speed and low cost. Built for the agentic era, it excels at sub agent deployment, multi step workflows, and long horizon tasks at scale.",
-      "context_window": 1048576,
-      "max_output": 65535,
+    "vertex/claude-opus-5@eu": {
+      "name": "Claude Opus 5@eu",
+      "description": "Opus 5 is the most capable model in Anthropic's Opus family, built for long running, asynchronous agents operating with full autonomy. It advances the coding and agentic strengths of Opus 4.8 with stronger planning, more reliable execution across extended multi step workflows, and better judgment on",
+      "context_window": 1000000,
+      "max_output": 128000,
       "pricing": {
-        "input": 0.38,
-        "output": 1.88
+        "input": 5.5,
+        "output": 27.5
       },
       "inputs": {
         "text": true,
         "image": true
       }
     },
-    "vertex/gemini-3.6-flash": {
-      "name": "Gemini 3 6 FLASH",
-      "description": "Gemini 3.6 Flash is the latest Flash model in the Gemini series, delivering frontier level intelligence at high speed and low cost. Built for the agentic era, it excels at sub agent deployment, multi step workflows, and long horizon tasks at scale.",
-      "context_window": 1048576,
-      "max_output": 65535,
+    "vertex/claude-opus-5@us": {
+      "name": "Claude Opus 5@us",
+      "description": "Opus 5 is the most capable model in Anthropic's Opus family, built for long running, asynchronous agents operating with full autonomy. It advances the coding and agentic strengths of Opus 4.8 with stronger planning, more reliable execution across extended multi step workflows, and better judgment on",
+      "context_window": 1000000,
+      "max_output": 128000,
       "pricing": {
-        "input": 1.5,
-        "output": 7
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-3.6-flash:flex": {
-      "name": "Gemini 3 6 Flash:flex",
-      "description": "Gemini 3.6 Flash is the latest Flash model in the Gemini series, delivering frontier level intelligence at high speed and low cost. Built for the agentic era, it excels at sub agent deployment, multi step workflows, and long horizon tasks at scale.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.38,
-        "output": 1.88
+        "input": 5.5,
+        "output": 27.5
       },
       "inputs": {
         "text": true,
@@ -4657,6 +5036,34 @@
       "pricing": {
         "input": 0.15,
         "output": 1.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-3.6-flash": {
+      "name": "Gemini 3 6 FLASH",
+      "description": "Gemini 3.6 Flash is the latest Flash model in the Gemini series, delivering frontier level intelligence at high speed and low cost. Built for the agentic era, it excels at sub agent deployment, multi step workflows, and long horizon tasks at scale.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 1.5,
+        "output": 7
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-3.6-flash:flex": {
+      "name": "Gemini 3 6 Flash:flex",
+      "description": "Gemini 3.6 Flash is the latest Flash model in the Gemini series, delivering frontier level intelligence at high speed and low cost. Built for the agentic era, it excels at sub agent deployment, multi step workflows, and long horizon tasks at scale.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.38,
+        "output": 1.88
       },
       "inputs": {
         "text": true,
@@ -4699,6 +5106,34 @@
       "pricing": {
         "input": 0.3,
         "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-3.6-flash": {
+      "name": "Gemini 3 6 FLASH",
+      "description": "Gemini 3.6 Flash is the latest Flash model in the Gemini series, delivering frontier level intelligence at high speed and low cost. Built for the agentic era, it excels at sub agent deployment, multi step workflows, and long horizon tasks at scale.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 1.5,
+        "output": 7
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-3.6-flash:flex": {
+      "name": "Gemini 3 6 Flash:flex",
+      "description": "Gemini 3.6 Flash is the latest Flash model in the Gemini series, delivering frontier level intelligence at high speed and low cost. Built for the agentic era, it excels at sub agent deployment, multi step workflows, and long horizon tasks at scale.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.38,
+        "output": 1.88
       },
       "inputs": {
         "text": true,
@@ -4816,6 +5251,48 @@
         "image": true
       }
     },
+    "azure/gpt-5.6-luna@polandcentral": {
+      "name": "Gpt 5 6 Luna@polandcentral",
+      "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.22,
+        "output": 1.32
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5.6-terra@polandcentral": {
+      "name": "Gpt 5 6 Terra@polandcentral",
+      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 13.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5.6-sol@polandcentral": {
+      "name": "Gpt 5 6 Sol@polandcentral",
+      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4.4,
+        "output": 22
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "azure/gpt-5.6-luna@eastus2": {
       "name": "Gpt 5 6 Luna@eastus2",
       "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.",
@@ -4858,20 +5335,6 @@
         "image": true
       }
     },
-    "azure/gpt-5.6-luna@polandcentral": {
-      "name": "Gpt 5 6 Luna@polandcentral",
-      "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.22,
-        "output": 1.32
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-5.6-luna@swedencentral": {
       "name": "Gpt 5 6 Luna@swedencentral",
       "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.",
@@ -4894,146 +5357,6 @@
       "pricing": {
         "input": 0.22,
         "output": 1.32
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5.6-luna": {
-      "name": "Gpt 5 6 Luna",
-      "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 1,
-        "output": 6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5.6-luna:flex": {
-      "name": "Gpt 5 6 Luna:flex",
-      "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.1,
-        "output": 0.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5.6-terra@eastus2": {
-      "name": "Gpt 5 6 Terra@eastus2",
-      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.5,
-        "output": 15
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5.6-terra@francecentral": {
-      "name": "Gpt 5 6 Terra@francecentral",
-      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.2,
-        "output": 13.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5.6-terra@germanywestcentral": {
-      "name": "Gpt 5 6 Terra@germanywestcentral",
-      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.2,
-        "output": 13.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5.6-terra@polandcentral": {
-      "name": "Gpt 5 6 Terra@polandcentral",
-      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.2,
-        "output": 13.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5.6-terra@swedencentral": {
-      "name": "Gpt 5 6 Terra@swedencentral",
-      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.5,
-        "output": 15
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5.6-terra@westeurope": {
-      "name": "Gpt 5 6 Terra@westeurope",
-      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.2,
-        "output": 13.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5.6-terra": {
-      "name": "Gpt 5 6 Terra",
-      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.5,
-        "output": 15
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5.6-terra:flex": {
-      "name": "Gpt 5 6 Terra:flex",
-      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 1,
-        "output": 6
       },
       "inputs": {
         "text": true,
@@ -5110,20 +5433,6 @@
         "image": true
       }
     },
-    "azure/gpt-5.6-sol@polandcentral": {
-      "name": "Gpt 5 6 Sol@polandcentral",
-      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 4.4,
-        "output": 22
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-5.6-sol@swedencentral": {
       "name": "Gpt 5 6 Sol@swedencentral",
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.",
@@ -5152,28 +5461,70 @@
         "image": true
       }
     },
-    "openai/gpt-5.6-sol": {
-      "name": "Gpt 5 6 Sol",
-      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.",
+    "azure/gpt-5.6-terra@eastus2": {
+      "name": "Gpt 5 6 Terra@eastus2",
+      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
       "context_window": 1050000,
       "max_output": 128000,
       "pricing": {
-        "input": 5,
-        "output": 30
+        "input": 2.5,
+        "output": 15
       },
       "inputs": {
         "text": true,
         "image": true
       }
     },
-    "openai/gpt-5.6-sol:flex": {
-      "name": "Gpt 5 6 Sol:flex",
-      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.",
+    "azure/gpt-5.6-terra@francecentral": {
+      "name": "Gpt 5 6 Terra@francecentral",
+      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 13.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5.6-terra@germanywestcentral": {
+      "name": "Gpt 5 6 Terra@germanywestcentral",
+      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 13.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5.6-terra@swedencentral": {
+      "name": "Gpt 5 6 Terra@swedencentral",
+      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
       "context_window": 1050000,
       "max_output": 128000,
       "pricing": {
         "input": 2.5,
         "output": 15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5.6-terra@westeurope": {
+      "name": "Gpt 5 6 Terra@westeurope",
+      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 13.2
       },
       "inputs": {
         "text": true,
@@ -5292,6 +5643,90 @@
         "image": true
       }
     },
+    "openai/gpt-5.6-luna": {
+      "name": "Gpt 5 6 Luna",
+      "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1,
+        "output": 6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.6-luna:flex": {
+      "name": "Gpt 5 6 Luna:flex",
+      "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.6-sol": {
+      "name": "Gpt 5 6 Sol",
+      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5,
+        "output": 30
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.6-sol:flex": {
+      "name": "Gpt 5 6 Sol:flex",
+      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.5,
+        "output": 15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.6-terra": {
+      "name": "Gpt 5 6 Terra",
+      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.5,
+        "output": 15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.6-terra:flex": {
+      "name": "Gpt 5 6 Terra:flex",
+      "description": "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1,
+        "output": 6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "xai/grok-4.5": {
       "name": "Grok 4 5",
       "description": "Grok 4.5 is xAI's frontier multimodal model for advanced coding, knowledge work, STEM reasoning, and agentic workflows. It supports text and image inputs with text output, tool calling, structured outputs, web search, and extended reasoning. Pricing is tiered: requests exceeding 200k total tokens ar",
@@ -5317,20 +5752,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "anthropic/claude-sonnet-5": {
-      "name": "Claude Sonnet 5",
-      "description": "Claude Sonnet 5 is the latest model in the Sonnet family and an upgrade to Sonnet 4.6, with gains in agentic coding and professional work. It delivers top-tier intelligence at Sonnet pricing, well suited to production agents, high-volume pipelines, and everyday professional work like document drafti",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2,
-        "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "bedrock/claude-sonnet-5": {
@@ -5459,6 +5880,34 @@
         "image": true
       }
     },
+    "anthropic/claude-sonnet-5": {
+      "name": "Claude Sonnet 5",
+      "description": "Claude Sonnet 5 is the latest model in the Sonnet family and an upgrade to Sonnet 4.6, with gains in agentic coding and professional work. It delivers top-tier intelligence at Sonnet pricing, well suited to production agents, high-volume pipelines, and everyday professional work like document drafti",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/claude-sonnet-5@ap-south-1": {
+      "name": "Claude Sonnet 5@ap South 1",
+      "description": "Claude Sonnet 5 is the latest model in the Sonnet family and an upgrade to Sonnet 4.6, with gains in agentic coding and professional work. It delivers top-tier intelligence at Sonnet pricing, well suited to production agents, high-volume pipelines, and everyday professional work like document drafti",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.2,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "vertex/claude-sonnet-5": {
       "name": "Claude Sonnet 5",
       "description": "Claude Sonnet 5 is the latest model in the Sonnet family and an upgrade to Sonnet 4.6, with gains in agentic coding and professional work. It delivers top-tier intelligence at Sonnet pricing, well suited to production agents, high-volume pipelines, and everyday professional work like document drafti",
@@ -5489,20 +5938,6 @@
     },
     "vertex/claude-sonnet-5@us": {
       "name": "Claude Sonnet 5@us",
-      "description": "Claude Sonnet 5 is the latest model in the Sonnet family and an upgrade to Sonnet 4.6, with gains in agentic coding and professional work. It delivers top-tier intelligence at Sonnet pricing, well suited to production agents, high-volume pipelines, and everyday professional work like document drafti",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.2,
-        "output": 11
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "bedrock/claude-sonnet-5@ap-south-1": {
-      "name": "Claude Sonnet 5@ap South 1",
       "description": "Claude Sonnet 5 is the latest model in the Sonnet family and an upgrade to Sonnet 4.6, with gains in agentic coding and professional work. It delivers top-tier intelligence at Sonnet pricing, well suited to production agents, high-volume pipelines, and everyday professional work like document drafti",
       "context_window": 1000000,
       "max_output": 128000,
@@ -5580,19 +6015,6 @@
         "text": true
       }
     },
-    "nebius/glm-5.2": {
-      "name": "Glm 5 2",
-      "description": "GLM-5.2 is Zhipu AI's latest flagship model with strong bilingual (Chinese-English) reasoning, long-context understanding, advanced tool use, and agent-oriented capabilities. The latest model in the GLM series, designed to plan, execute, and iterate autonomously on extended, engineering-grade tasks.",
-      "context_window": 1000000,
-      "max_output": 131072,
-      "pricing": {
-        "input": 1.4,
-        "output": 4.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "sference/glm-5.2": {
       "name": "Glm 5 2",
       "description": "GLM-5.2 is the latest model in the GLM series from Z.ai, continuing its focus on coding and long horizon agentic work. Building on GLM-5.1, it plans, executes, and iterates autonomously on extended engineering grade tasks. Served via Sference.",
@@ -5601,32 +6023,6 @@
       "pricing": {
         "input": 1.4,
         "output": 4.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "tencent/glm-5.2": {
-      "name": "Glm 5 2",
-      "description": "GLM-5.2 is Zhipu's latest flagship model, excelling in coding and agent tasks.",
-      "context_window": 1048576,
-      "max_output": 131072,
-      "pricing": {
-        "input": 1.4,
-        "output": 4.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "tensorx/glm-5.2": {
-      "name": "Glm 5 2",
-      "description": "GLM 5.2 is the latest Z.ai flagship model for long horizon coding, reasoning, and agentic workflows. It improves on GLM 5.1 with a 1M token context window, stronger engineering task performance, multiple thinking effort levels, and architectural changes that reduce long context inference cost while ",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "pricing": {
-        "input": 1.5,
-        "output": 4.5
       },
       "inputs": {
         "text": true
@@ -5667,6 +6063,19 @@
       "pricing": {
         "input": 2.09,
         "output": 6.38
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "tencent/glm-5.2": {
+      "name": "Glm 5 2",
+      "description": "GLM-5.2 is Zhipu's latest flagship model, excelling in coding and agent tasks.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4
       },
       "inputs": {
         "text": true
@@ -5811,45 +6220,6 @@
         "image": true
       }
     },
-    "doubleword/nvidia-nemotron-3-ultra": {
-      "name": "Nvidia Nemotron 3 ULTRA",
-      "description": "NVIDIA Nemotron 3 Ultra is NVIDIA's strongest open-weights reasoning model, positioned near GPT-5.4 Mini (xhigh) and ahead of DeepSeek V4-Flash and Qwen3.5-397B-A17B.",
-      "context_window": 262144,
-      "max_output": 131072,
-      "pricing": {
-        "input": 0.5,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "doubleword/nvidia-nemotron-3-ultra:flex": {
-      "name": "Nvidia Nemotron 3 Ultra:flex",
-      "description": "NVIDIA Nemotron 3 Ultra is NVIDIA's strongest open-weights reasoning model, positioned near GPT-5.4 Mini (xhigh) and ahead of DeepSeek V4-Flash and Qwen3.5-397B-A17B.",
-      "context_window": 262144,
-      "max_output": 131072,
-      "pricing": {
-        "input": 0.37,
-        "output": 1.87
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "nebius/nvidia/nemotron-3-ultra-550b-a55b": {
-      "name": "Nemotron 3 ULTRA 550B A55b",
-      "description": "Nemotron 3 Ultra is a 550B hybrid MoE model from NVIDIA, optimized for the most demanding multi-agent AI and complex reasoning tasks.",
-      "context_window": 128000,
-      "max_output": 0,
-      "pricing": {
-        "input": 1,
-        "output": 3
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "name": "Nemotron 3 ULTRA 550B A55b",
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier reasoning and orchestration model with 55B active parameters out of 550B total (hybrid Transformer-Mamba MoE). Text input/output with up to 1M context, built for long-running agentic workflows: agent orchestration, coding agents, deep research, and complex",
@@ -5871,20 +6241,6 @@
       "pricing": {
         "input": 0.32,
         "output": 1.28
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "fireworks/minimax-m3": {
-      "name": "Minimax M3",
-      "description": "MiniMax-M3 is a native multimodal model with 512K context running ~428B parameters and ~23B activated parameters. It brings native multimodality, enabling deeper semantic fusion across text, image, and video. M3 also introduces MiniMax Sparse Attention (MSA) to improve long context efficiency, achie",
-      "context_window": 512000,
-      "max_output": 512000,
-      "pricing": {
-        "input": 0.3,
-        "output": 1.2
       },
       "inputs": {
         "text": true,
@@ -5919,14 +6275,14 @@
         "image": true
       }
     },
-    "anthropic/claude-opus-4-8": {
-      "name": "Claude Opus 4 8",
-      "description": "Opus 4.8 is the next generation of Anthropic's Opus family, built for long-running, asynchronous agents. Building on the coding and agentic strengths of Opus 4.7, it delivers stronger performance on complex, multi-step tasks and more reliable agentic execution across extended workflows. It is especi",
-      "context_window": 1000000,
-      "max_output": 128000,
+    "fireworks/minimax-m3": {
+      "name": "Minimax M3",
+      "description": "MiniMax-M3 is a native multimodal model with 512K context running ~428B parameters and ~23B activated parameters. It brings native multimodality, enabling deeper semantic fusion across text, image, and video. M3 also introduces MiniMax Sparse Attention (MSA) to improve long context efficiency, achie",
+      "context_window": 512000,
+      "max_output": 512000,
       "pricing": {
-        "input": 5,
-        "output": 25
+        "input": 0.3,
+        "output": 1.2
       },
       "inputs": {
         "text": true,
@@ -6045,6 +6401,33 @@
         "image": true
       }
     },
+    "anthropic/claude-opus-4-8": {
+      "name": "Claude Opus 4 8",
+      "description": "Opus 4.8 is the next generation of Anthropic's Opus family, built for long-running, asynchronous agents. Building on the coding and agentic strengths of Opus 4.7, it delivers stronger performance on complex, multi-step tasks and more reliable agentic execution across extended workflows. It is especi",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5,
+        "output": 25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistral/devstral-latest": {
+      "name": "Devstral Latest",
+      "description": "An enterprise grade text model, that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
+      "context_window": 256000,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.4,
+        "output": 2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "vertex/claude-opus-4-8": {
       "name": "Claude Opus 4 8",
       "description": "Opus 4.8 is the next generation of Anthropic's Opus family, built for long-running, asynchronous agents. Building on the coding and agentic strengths of Opus 4.7, it delivers stronger performance on complex, multi-step tasks and more reliable agentic execution across extended workflows. It is especi",
@@ -6085,19 +6468,6 @@
       "inputs": {
         "text": true,
         "image": true
-      }
-    },
-    "mistral/devstral-latest": {
-      "name": "Devstral Latest",
-      "description": "An enterprise grade text model, that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
-      "context_window": 256000,
-      "max_output": 0,
-      "pricing": {
-        "input": 0.4,
-        "output": 2
-      },
-      "inputs": {
-        "text": true
       }
     },
     "alibaba/qwen3.7-max": {
@@ -6295,6 +6665,19 @@
         "image": true
       }
     },
+    "mistral/mistral-medium-latest": {
+      "name": "Mistral Medium Latest",
+      "description": "mistral-large-latest is the routing tag used by Mistral AI to point to their most advanced flagship medium language model",
+      "context_window": 131072,
+      "max_output": 0,
+      "pricing": {
+        "input": 0.4,
+        "output": 2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "xai/grok-4.3": {
       "name": "Grok 4 3",
       "description": "Grok 4.3 is a reasoning model from xAI. It accepts text and image inputs with text output, and is suited for agentic workflows, instruction-following tasks, and applications requiring high factual accuracy. Reasoning is always active and cannot be disabled or configured by effort level. It supports ",
@@ -6309,19 +6692,6 @@
         "image": true
       }
     },
-    "mistral/mistral-medium-latest": {
-      "name": "Mistral Medium Latest",
-      "description": "mistral-large-latest is the routing tag used by Mistral AI to point to their most advanced flagship medium language model",
-      "context_window": 131072,
-      "max_output": 0,
-      "pricing": {
-        "input": 0.4,
-        "output": 2
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
       "name": "Nemotron 3 Nano Omni 30B A3b Reasoning",
       "description": "NVIDIA Nemotron 3 Nano Omni 30B-A3B (reasoning) is a multimodal MoE model unifying video, audio, image, and text understanding for enterprise Q&A, summarization, transcription, OCR, GUI automation, and document intelligence. Supports chain-of-thought reasoning, tool calling, and up to 256k context.",
@@ -6330,104 +6700,6 @@
       "pricing": {
         "input": 0,
         "output": 0
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5.5-pro": {
-      "name": "Gpt 5 5 PRO",
-      "description": "GPT-5.5 Pro is OpenAI's high-capability model optimized for deep reasoning and accuracy on complex, high-stakes workloads. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, and is designed for long-horizon problem solving, agentic coding, and pr",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 30,
-        "output": 180
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5.5@eastus2": {
-      "name": "Gpt 5 5@eastus2",
-      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 5,
-        "output": 30
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5.5@swedencentral": {
-      "name": "Gpt 5 5@swedencentral",
-      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 5,
-        "output": 30
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "bedrock/gpt-5.5@us-east-1": {
-      "name": "Gpt 5 5@us East 1",
-      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 5.5,
-        "output": 33
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "bedrock/gpt-5.5@us-east-2": {
-      "name": "Gpt 5 5@us East 2",
-      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 5.5,
-        "output": 33
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5.5": {
-      "name": "Gpt 5 5",
-      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 5,
-        "output": 30
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5.5:flex": {
-      "name": "Gpt 5 5:flex",
-      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 2.5,
-        "output": 15
       },
       "inputs": {
         "text": true,
@@ -6522,6 +6794,104 @@
       },
       "inputs": {
         "text": true
+      }
+    },
+    "azure/gpt-5.5@eastus2": {
+      "name": "Gpt 5 5@eastus2",
+      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5,
+        "output": 30
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5.5@swedencentral": {
+      "name": "Gpt 5 5@swedencentral",
+      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5,
+        "output": 30
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-5.5@us-east-1": {
+      "name": "Gpt 5 5@us East 1",
+      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5.5,
+        "output": 33
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "bedrock/gpt-5.5@us-east-2": {
+      "name": "Gpt 5 5@us East 2",
+      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5.5,
+        "output": 33
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.5": {
+      "name": "Gpt 5 5",
+      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 5,
+        "output": 30
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.5-pro": {
+      "name": "Gpt 5 5 PRO",
+      "description": "GPT-5.5 Pro is OpenAI's high-capability model optimized for deep reasoning and accuracy on complex, high-stakes workloads. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, and is designed for long-horizon problem solving, agentic coding, and pr",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 30,
+        "output": 180
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.5:flex": {
+      "name": "Gpt 5 5:flex",
+      "description": "GPT-5.5 is OpenAI's frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs, enabl",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2.5,
+        "output": 15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
       }
     },
     "deepinfra/XiaomiMiMo/MiMo-V2.5-Pro": {
@@ -6967,34 +7337,6 @@
         "image": true
       }
     },
-    "openai/gpt-5.4-nano": {
-      "name": "Gpt 5 4 Nano",
-      "description": "GPT-5.4 mini brings the core capabilities of GPT-5.4 to a faster, more efficient model optimized for high-throughput workloads. It supports text and image inputs with strong performance across reasoning, coding, and tool use, while reducing latency and cost for large-scale deployments.\n\nThe model is",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.2,
-        "output": 1.25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5.4-nano:flex": {
-      "name": "Gpt 5 4 Nano:flex",
-      "description": "GPT-5.4 mini brings the core capabilities of GPT-5.4 to a faster, more efficient model optimized for high-throughput workloads. It supports text and image inputs with strong performance across reasoning, coding, and tool use, while reducing latency and cost for large-scale deployments.\n\nThe model is",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 0.1,
-        "output": 0.63
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-5.4-mini": {
       "name": "Gpt 5 4 MINI",
       "description": "GPT-5.4 mini brings the core capabilities of GPT-5.4 to a faster, more efficient model optimized for high-throughput workloads. It supports text and image inputs with strong performance across reasoning, coding, and tool use, while reducing latency and cost for large-scale deployments.",
@@ -7043,6 +7385,34 @@
       "pricing": {
         "input": 0.38,
         "output": 2.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.4-nano": {
+      "name": "Gpt 5 4 Nano",
+      "description": "GPT-5.4 mini brings the core capabilities of GPT-5.4 to a faster, more efficient model optimized for high-throughput workloads. It supports text and image inputs with strong performance across reasoning, coding, and tool use, while reducing latency and cost for large-scale deployments.\n\nThe model is",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.2,
+        "output": 1.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.4-nano:flex": {
+      "name": "Gpt 5 4 Nano:flex",
+      "description": "GPT-5.4 mini brings the core capabilities of GPT-5.4 to a faster, more efficient model optimized for high-throughput workloads. It supports text and image inputs with strong performance across reasoning, coding, and tool use, while reducing latency and cost for large-scale deployments.\n\nThe model is",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.63
       },
       "inputs": {
         "text": true,
@@ -7125,20 +7495,6 @@
       "pricing": {
         "input": 0.02,
         "output": 0.1
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-5.4-pro": {
-      "name": "Gpt 5 4 PRO",
-      "description": "GPT-5.4 Pro is OpenAI's most advanced model, building on GPT-5.4's unified architecture with enhanced reasoning capabilities for complex, high-stakes tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs. Optimized for step-by-step reasoning, ",
-      "context_window": 1050000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 30,
-        "output": 180
       },
       "inputs": {
         "text": true,
@@ -7279,6 +7635,20 @@
       "pricing": {
         "input": 2.5,
         "output": 15
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-5.4-pro": {
+      "name": "Gpt 5 4 PRO",
+      "description": "GPT-5.4 Pro is OpenAI's most advanced model, building on GPT-5.4's unified architecture with enhanced reasoning capabilities for complex, high-stakes tasks. It features a 1M+ token context window (922K input, 128K output) with support for text and image inputs. Optimized for step-by-step reasoning, ",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 30,
+        "output": 180
       },
       "inputs": {
         "text": true,
@@ -7439,20 +7809,6 @@
         "image": true
       }
     },
-    "anthropic/claude-sonnet-4-6": {
-      "name": "Claude Sonnet 4 6",
-      "description": "Claude Sonnet 4.6 is Anthropic's best coding model in the world, leading on SWE-bench Verified (77.2%) and OSWorld (61.4%). It delivers sustained autonomous performance on complex tasks for over 30 hours—up from seven hours for Opus 4—maintaining focus and reliability throughout the entire software ",
-      "context_window": 1000000,
-      "max_output": 64000,
-      "pricing": {
-        "input": 3,
-        "output": 15
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "bedrock/claude-sonnet-4-6": {
       "name": "Claude Sonnet 4 6",
       "description": "Claude Sonnet 4.6 is Anthropic's best coding model in the world, leading on SWE-bench Verified (77.2%) and OSWorld (61.4%). It delivers sustained autonomous performance on complex tasks for over 30 hours—up from seven hours for Opus 4—maintaining focus and reliability throughout the entire software ",
@@ -7573,6 +7929,20 @@
       "pricing": {
         "input": 3.3,
         "output": 16.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-sonnet-4-6": {
+      "name": "Claude Sonnet 4 6",
+      "description": "Claude Sonnet 4.6 is Anthropic's best coding model in the world, leading on SWE-bench Verified (77.2%) and OSWorld (61.4%). It delivers sustained autonomous performance on complex tasks for over 30 hours—up from seven hours for Opus 4—maintaining focus and reliability throughout the entire software ",
+      "context_window": 1000000,
+      "max_output": 64000,
+      "pricing": {
+        "input": 3,
+        "output": 15
       },
       "inputs": {
         "text": true,
@@ -8185,6 +8555,20 @@
         "image": true
       }
     },
+    "anthropic/claude-opus-4-5": {
+      "name": "Claude Opus 4 5",
+      "description": "Claude Opus 4.5 is Anthropic's flagship AI model, celebrated as an industry leader for complex coding, autonomous agent tasks, and deep analysis. It combines extreme reasoning capabilities with high token efficiency, making multi-day engineering projects and routine office tasks drastically faster a",
+      "context_window": 200000,
+      "max_output": 64000,
+      "pricing": {
+        "input": 5,
+        "output": 25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "vertex/claude-opus-4-5": {
       "name": "Claude Opus 4 5",
       "description": "Claude Opus 4.5 is Anthropic's flagship AI model, celebrated as an industry leader for complex coding, autonomous agent tasks, and deep analysis. It combines extreme reasoning capabilities with high token efficiency, making multi-day engineering projects and routine office tasks drastically faster a",
@@ -8430,20 +8814,6 @@
         "text": true
       }
     },
-    "anthropic/claude-haiku-4-5": {
-      "name": "Claude Haiku 4 5",
-      "description": "Claude Haiku 4.5 is Anthropic's fastest and most cost-effective AI model, offering near-frontier intelligence. It matches the coding and computer-use performance of older flagship models like Sonnet 4, but runs at a fraction of the price.",
-      "context_window": 200000,
-      "max_output": 64000,
-      "pricing": {
-        "input": 1,
-        "output": 5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "bedrock/claude-haiku-4-5": {
       "name": "Claude Haiku 4 5",
       "description": "Claude Haiku 4.5 is Anthropic's fastest and most cost-effective AI model, offering near-frontier intelligence. It matches the coding and computer-use performance of older flagship models like Sonnet 4, but runs at a fraction of the price.",
@@ -8564,6 +8934,20 @@
       "pricing": {
         "input": 1.1,
         "output": 5.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-haiku-4-5": {
+      "name": "Claude Haiku 4 5",
+      "description": "Claude Haiku 4.5 is Anthropic's fastest and most cost-effective AI model, offering near-frontier intelligence. It matches the coding and computer-use performance of older flagship models like Sonnet 4, but runs at a fraction of the price.",
+      "context_window": 200000,
+      "max_output": 64000,
+      "pricing": {
+        "input": 1,
+        "output": 5
       },
       "inputs": {
         "text": true,
@@ -8790,19 +9174,6 @@
         "image": true
       }
     },
-    "nebius/nousresearch/hermes-4-405b": {
-      "name": "Hermes 4 405B",
-      "description": "Hybrid reasoning model trained on verified CoT traces for strong math, coding, and step by step reliability.",
-      "context_window": 128000,
-      "max_output": 0,
-      "pricing": {
-        "input": 1,
-        "output": 3
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "deepinfra/deepseek-ai/DeepSeek-V3.1": {
       "name": "DeepSeek V3 1",
       "description": "DeepSeek-V3.1 by DeepSeek-AI is a state-of-the-art, hybrid-inference artificial intelligence model that allows users to toggle between fast conversational responses and deep logical reasoning modes within a single architecture.",
@@ -8843,76 +9214,6 @@
         "image": true
       }
     },
-    "azure/gpt-5@eastus2": {
-      "name": "Gpt 5@eastus2",
-      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.25,
-        "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5@francecentral": {
-      "name": "Gpt 5@francecentral",
-      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.25,
-        "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5@germanywestcentral": {
-      "name": "Gpt 5@germanywestcentral",
-      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 1.38,
-        "output": 11
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5@swedencentral": {
-      "name": "Gpt 5@swedencentral",
-      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.25,
-        "output": 10
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-5@westeurope": {
-      "name": "Gpt 5@westeurope",
-      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
-      "context_window": 400000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 1.38,
-        "output": 11
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-5-mini": {
       "name": "Gpt 5 MINI",
       "description": "GPT-5 mini is a faster, more cost-efficient version of GPT-5. It's great for well-defined tasks and precise prompts.",
@@ -8921,6 +9222,19 @@
       "pricing": {
         "input": 0.25,
         "output": 2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "azure/gpt-5-nano": {
+      "name": "Gpt 5 Nano",
+      "description": "GPT-5 Nano is our fastest, cheapest version of GPT-5. It's great for summarization and classification tasks.",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.4
       },
       "inputs": {
         "text": true
@@ -8991,19 +9305,6 @@
         "text": true
       }
     },
-    "azure/gpt-5-nano": {
-      "name": "Gpt 5 Nano",
-      "description": "GPT-5 Nano is our fastest, cheapest version of GPT-5. It's great for summarization and classification tasks.",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 0.05,
-        "output": 0.4
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "azure/gpt-5-nano@eastus2": {
       "name": "Gpt 5 Nano@eastus2",
       "description": "GPT-5 Nano is our fastest, cheapest version of GPT-5. It's great for summarization and classification tasks.",
@@ -9067,6 +9368,76 @@
       },
       "inputs": {
         "text": true
+      }
+    },
+    "azure/gpt-5@eastus2": {
+      "name": "Gpt 5@eastus2",
+      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.25,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5@francecentral": {
+      "name": "Gpt 5@francecentral",
+      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.25,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5@germanywestcentral": {
+      "name": "Gpt 5@germanywestcentral",
+      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.38,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5@swedencentral": {
+      "name": "Gpt 5@swedencentral",
+      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.25,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-5@westeurope": {
+      "name": "Gpt 5@westeurope",
+      "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced",
+      "context_window": 400000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.38,
+        "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
       }
     },
     "groq/openai/gpt-oss-120b": {
@@ -9613,190 +9984,6 @@
         "image": true
       }
     },
-    "google/gemini-2.5-flash": {
-      "name": "Gemini 2.5 Flash",
-      "description": "Fast Gemini model routed through Requesty with a large context window and vision support",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "inputs": {
-        "text": true,
-        "image": true,
-        "pdf": false,
-        "docx": false
-      },
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      }
-    },
-    "google/gemini-2.5-flash:flex": {
-      "name": "Gemini 2 5 Flash:flex",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.15,
-        "output": 1.25
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash": {
-      "name": "Gemini 2 5 FLASH",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@europe-central2": {
-      "name": "Gemini 2 5 Flash@europe Central2",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@europe-north1": {
-      "name": "Gemini 2 5 Flash@europe North1",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@europe-west1": {
-      "name": "Gemini 2 5 Flash@europe West1",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@europe-west4": {
-      "name": "Gemini 2 5 Flash@europe West4",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@europe-west8": {
-      "name": "Gemini 2 5 Flash@europe West8",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@us-central1": {
-      "name": "Gemini 2 5 Flash@us Central1",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@us-east1": {
-      "name": "Gemini 2 5 Flash@us East1",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@us-east5": {
-      "name": "Gemini 2 5 Flash@us East5",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@us-south1": {
-      "name": "Gemini 2 5 Flash@us South1",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "vertex/gemini-2.5-flash@us-west1": {
-      "name": "Gemini 2 5 Flash@us West1",
-      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
-      "context_window": 1048576,
-      "max_output": 65535,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "coding/gemini-2.5-pro": {
       "name": "Gemini 2 5 PRO",
       "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy and nuanced context handling. Gemini 2.5 Pro achieves top-tier performan",
@@ -9951,6 +10138,36 @@
         "image": true
       }
     },
+    "google/gemini-2.5-flash": {
+      "name": "Gemini 2.5 Flash",
+      "description": "Fast Gemini model routed through Requesty with a large context window and vision support",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "inputs": {
+        "text": true,
+        "image": true,
+        "pdf": false,
+        "docx": false
+      },
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      }
+    },
+    "google/gemini-2.5-flash:flex": {
+      "name": "Gemini 2 5 Flash:flex",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.15,
+        "output": 1.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "google/gemini-2.5-pro": {
       "name": "Gemini 2 5 PRO",
       "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy and nuanced context handling. Gemini 2.5 Pro achieves top-tier performan",
@@ -9973,6 +10190,160 @@
       "pricing": {
         "input": 0.63,
         "output": 5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash": {
+      "name": "Gemini 2 5 FLASH",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@europe-central2": {
+      "name": "Gemini 2 5 Flash@europe Central2",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@europe-north1": {
+      "name": "Gemini 2 5 Flash@europe North1",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@europe-west1": {
+      "name": "Gemini 2 5 Flash@europe West1",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@europe-west4": {
+      "name": "Gemini 2 5 Flash@europe West4",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@europe-west8": {
+      "name": "Gemini 2 5 Flash@europe West8",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@us-central1": {
+      "name": "Gemini 2 5 Flash@us Central1",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@us-east1": {
+      "name": "Gemini 2 5 Flash@us East1",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@us-east5": {
+      "name": "Gemini 2 5 Flash@us East5",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@us-south1": {
+      "name": "Gemini 2 5 Flash@us South1",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vertex/gemini-2.5-flash@us-west1": {
+      "name": "Gemini 2 5 Flash@us West1",
+      "description": "Google's first hybrid reasoning model which supports a 1M token context window and has thinking budgets. Most balanced Gemini model, optimized for low latency use cases.",
+      "context_window": 1048576,
+      "max_output": 65535,
+      "pricing": {
+        "input": 0.3,
+        "output": 2.5
       },
       "inputs": {
         "text": true,
@@ -10172,34 +10543,6 @@
         "text": true
       }
     },
-    "openai/gpt-4.1": {
-      "name": "Gpt 4 1",
-      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
-      "context_window": 1047576,
-      "max_output": 32768,
-      "pricing": {
-        "input": 2,
-        "output": 8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "openai/gpt-4.1-mini": {
-      "name": "Gpt 4 1 MINI",
-      "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard instruction evals, 35.8% on MultiChallenge, and 84.1% on IFEval. Mini also shows strong coding ability (e.g.,",
-      "context_window": 1047576,
-      "max_output": 32768,
-      "pricing": {
-        "input": 0.4,
-        "output": 1.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-4.1": {
       "name": "Gpt 4 1",
       "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
@@ -10214,76 +10557,6 @@
         "image": true
       }
     },
-    "azure/gpt-4.1@eastus2": {
-      "name": "Gpt 4 1@eastus2",
-      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
-      "context_window": 1047576,
-      "max_output": 32768,
-      "pricing": {
-        "input": 2,
-        "output": 8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-4.1@francecentral": {
-      "name": "Gpt 4 1@francecentral",
-      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
-      "context_window": 1047576,
-      "max_output": 32768,
-      "pricing": {
-        "input": 2,
-        "output": 8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-4.1@germanywestcentral": {
-      "name": "Gpt 4 1@germanywestcentral",
-      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
-      "context_window": 1047576,
-      "max_output": 32768,
-      "pricing": {
-        "input": 2.2,
-        "output": 8.8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-4.1@swedencentral": {
-      "name": "Gpt 4 1@swedencentral",
-      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
-      "context_window": 1047576,
-      "max_output": 32768,
-      "pricing": {
-        "input": 2,
-        "output": 8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-4.1@westeurope": {
-      "name": "Gpt 4 1@westeurope",
-      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
-      "context_window": 1047576,
-      "max_output": 32768,
-      "pricing": {
-        "input": 2.2,
-        "output": 8.8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "azure/gpt-4.1@westus3": {
       "name": "Gpt 4 1@westus3",
       "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
@@ -10292,34 +10565,6 @@
       "pricing": {
         "input": 2,
         "output": 8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-4.1-mini@eastus2": {
-      "name": "Gpt 4 1 Mini@eastus2",
-      "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard instruction evals, 35.8% on MultiChallenge, and 84.1% on IFEval. Mini also shows strong coding ability (e.g.,",
-      "context_window": 1047576,
-      "max_output": 32768,
-      "pricing": {
-        "input": 0.4,
-        "output": 1.6
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "azure/gpt-4.1-mini@francecentral": {
-      "name": "Gpt 4 1 Mini@francecentral",
-      "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard instruction evals, 35.8% on MultiChallenge, and 84.1% on IFEval. Mini also shows strong coding ability (e.g.,",
-      "context_window": 1047576,
-      "max_output": 32768,
-      "pricing": {
-        "input": 0.4,
-        "output": 1.6
       },
       "inputs": {
         "text": true,
@@ -10348,6 +10593,48 @@
       "pricing": {
         "input": 0.1,
         "output": 0.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-4.1-nano@westus3": {
+      "name": "Gpt 4 1 Nano@westus3",
+      "description": "For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million token context window, and scores 80.1% on MMLU, 50.3% on GPQA, and 9.8% on Aider polyglot coding – even higher than GPT‑4o m",
+      "context_window": 1047576,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-4.1-mini@eastus2": {
+      "name": "Gpt 4 1 Mini@eastus2",
+      "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard instruction evals, 35.8% on MultiChallenge, and 84.1% on IFEval. Mini also shows strong coding ability (e.g.,",
+      "context_window": 1047576,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.4,
+        "output": 1.6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-4.1-mini@francecentral": {
+      "name": "Gpt 4 1 Mini@francecentral",
+      "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard instruction evals, 35.8% on MultiChallenge, and 84.1% on IFEval. Mini also shows strong coding ability (e.g.,",
+      "context_window": 1047576,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.4,
+        "output": 1.6
       },
       "inputs": {
         "text": true,
@@ -10424,14 +10711,98 @@
         "image": true
       }
     },
-    "azure/gpt-4.1-nano@westus3": {
-      "name": "Gpt 4 1 Nano@westus3",
-      "description": "For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million token context window, and scores 80.1% on MMLU, 50.3% on GPQA, and 9.8% on Aider polyglot coding – even higher than GPT‑4o m",
+    "azure/gpt-4.1@eastus2": {
+      "name": "Gpt 4 1@eastus2",
+      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
       "context_window": 1047576,
       "max_output": 32768,
       "pricing": {
-        "input": 0.1,
-        "output": 0.4
+        "input": 2,
+        "output": 8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-4.1@francecentral": {
+      "name": "Gpt 4 1@francecentral",
+      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
+      "context_window": 1047576,
+      "max_output": 32768,
+      "pricing": {
+        "input": 2,
+        "output": 8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-4.1@germanywestcentral": {
+      "name": "Gpt 4 1@germanywestcentral",
+      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
+      "context_window": 1047576,
+      "max_output": 32768,
+      "pricing": {
+        "input": 2.2,
+        "output": 8.8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-4.1@swedencentral": {
+      "name": "Gpt 4 1@swedencentral",
+      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
+      "context_window": 1047576,
+      "max_output": 32768,
+      "pricing": {
+        "input": 2,
+        "output": 8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "azure/gpt-4.1@westeurope": {
+      "name": "Gpt 4 1@westeurope",
+      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
+      "context_window": 1047576,
+      "max_output": 32768,
+      "pricing": {
+        "input": 2.2,
+        "output": 8.8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-4.1": {
+      "name": "Gpt 4 1",
+      "description": "GPT-4.1 is a flagship large language model optimized for advanced instruction following, real-world software engineering, and long-context reasoning. It supports a 1 million token context window and outperforms GPT-4o and GPT-4.5 across coding (54.6% SWE-bench Verified), instruction compliance (87.4",
+      "context_window": 1047576,
+      "max_output": 32768,
+      "pricing": {
+        "input": 2,
+        "output": 8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/gpt-4.1-mini": {
+      "name": "Gpt 4 1 MINI",
+      "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard instruction evals, 35.8% on MultiChallenge, and 84.1% on IFEval. Mini also shows strong coding ability (e.g.,",
+      "context_window": 1047576,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.4,
+        "output": 1.6
       },
       "inputs": {
         "text": true,
@@ -10443,19 +10814,6 @@
       "description": "Mistral Small 3.1 (2503) is a powerful 24-billion parameter multimodal AI model developed by Mistral AI that processes both text and image inputs. Designed for enterprise efficiency and fast-response agents, it is highly sought after for its exceptional long-context processing, function calling, and",
       "context_window": 32768,
       "max_output": 0,
-      "pricing": {
-        "input": 0.1,
-        "output": 0.3
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "nebius/google/gemma-3-27b-it": {
-      "name": "Gemma 3 27B It",
-      "description": "Google mid-size model optimized for high-quality instruction following, coding, and multilingual performance.",
-      "context_window": 128000,
-      "max_output": 8192,
       "pricing": {
         "input": 0.1,
         "output": 0.3
@@ -10477,19 +10835,6 @@
         "text": true
       }
     },
-    "perplexity/sonar-reasoning-pro": {
-      "name": "Sonar Reasoning PRO",
-      "description": "Premier reasoning offering powered by DeepSeek R1 with Chain of Thought (CoT).",
-      "context_window": 131072,
-      "max_output": 8192,
-      "pricing": {
-        "input": 2,
-        "output": 8
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "perplexity/sonar-pro": {
       "name": "Sonar PRO",
       "description": "Premier search offering with search grounding, supporting advanced queries and follow-ups.",
@@ -10498,6 +10843,19 @@
       "pricing": {
         "input": 3,
         "output": 15
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "perplexity/sonar-reasoning-pro": {
+      "name": "Sonar Reasoning PRO",
+      "description": "Premier reasoning offering powered by DeepSeek R1 with Chain of Thought (CoT).",
+      "context_window": 131072,
+      "max_output": 8192,
+      "pricing": {
+        "input": 2,
+        "output": 8
       },
       "inputs": {
         "text": true
@@ -10860,22 +11218,6 @@
         "text": true
       }
     },
-    "openai/gpt-4o-mini": {
-      "name": "GPT-4o Mini",
-      "description": "Cost-efficient OpenAI multimodal model routed through Requesty for everyday assistant work",
-      "context_window": 128000,
-      "max_output": 16384,
-      "inputs": {
-        "text": true,
-        "image": true,
-        "pdf": false,
-        "docx": false
-      },
-      "pricing": {
-        "input": 0.15,
-        "output": 0.6
-      }
-    },
     "azure/gpt-4o-mini@eastus2": {
       "name": "Gpt 4o Mini@eastus2",
       "description": "GPT-4o mini is a fast, affordable small model for lightweight tasks. Supports vision, tools, and caching.",
@@ -10904,6 +11246,22 @@
         "image": true
       }
     },
+    "openai/gpt-4o-mini": {
+      "name": "GPT-4o Mini",
+      "description": "Cost-efficient OpenAI multimodal model routed through Requesty for everyday assistant work",
+      "context_window": 128000,
+      "max_output": 16384,
+      "inputs": {
+        "text": true,
+        "image": true,
+        "pdf": false,
+        "docx": false
+      },
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      }
+    },
     "mistral/open-mistral-7b": {
       "name": "Open Mistral 7B",
       "description": "OpenMistral-7B (officially Mistral 7B) is a highly efficient, 7.3-billion parameter open-weight language model released by Mistral AI. Praised for its excellent performance-to-size ratio, it frequently outperforms much larger proprietary and open-source models while being light enough to run on stan",
@@ -10912,6 +11270,138 @@
       "pricing": {
         "input": 0.25,
         "output": 0.25
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "tensorx/minimax-m3.1-flash": {
+      "name": "Minimax M3 1 FLASH",
+      "description": "MiniMax M3.1 Flash is a fast multimodal model in the MiniMax M3 family, built for agentic cowork automation, coding and visual tasks. It scores 72.5% on AutomationBench AA (best among open models), 73.67% on DeepSWE, 91.0 on BabyVision with tools, 82.5 on CharXiv RQ, 56% on AA Omniscience and 48% on",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "tensorx/deepseek-v4-pro-0813": {
+      "name": "Deepseek V4 PRO 0813",
+      "description": "DeepSeek V4 Pro (0813) is DeepSeek's flagship model for advanced reasoning, coding, and agentic workflows. This snapshot brings a 1M token context window with strong function calling and tool choice support, designed for long horizon tasks over large codebases and complex multi step tool use.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 1.75,
+        "output": 3.5
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "tensorx/qwen3.8": {
+      "name": "Qwen3 8",
+      "description": "Qwen3.8 2.4T A95B is an open-weight sparse mixture-of-experts model from Qwen and the open-weight variant of Qwen3.8 Max, with 95 billion active parameters out of 2.4 trillion total. It is suited for coding, research, complex reasoning, and agentic workflows.",
+      "context_window": 1000000,
+      "max_output": 262144,
+      "pricing": {
+        "input": 2.5,
+        "output": 6
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "nebius/glm-5.2": {
+      "name": "Glm 5 2",
+      "description": "GLM-5.2 is Zhipu AI's latest flagship model with strong bilingual (Chinese-English) reasoning, long-context understanding, advanced tool use, and agent-oriented capabilities. The latest model in the GLM series, designed to plan, execute, and iterate autonomously on extended, engineering-grade tasks.",
+      "context_window": 1000000,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "tensorx/glm-5.2": {
+      "name": "Glm 5 2",
+      "description": "GLM 5.2 is the latest Z.ai flagship model for long horizon coding, reasoning, and agentic workflows. It improves on GLM 5.1 with a 1M token context window, stronger engineering task performance, multiple thinking effort levels, and architectural changes that reduce long context inference cost while ",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 1.5,
+        "output": 4.5
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "doubleword/nvidia-nemotron-3-ultra": {
+      "name": "Nvidia Nemotron 3 ULTRA",
+      "description": "NVIDIA Nemotron 3 Ultra is NVIDIA's strongest open-weights reasoning model, positioned near GPT-5.4 Mini (xhigh) and ahead of DeepSeek V4-Flash and Qwen3.5-397B-A17B.",
+      "context_window": 262144,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.5,
+        "output": 2.5
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "doubleword/nvidia-nemotron-3-ultra:flex": {
+      "name": "Nvidia Nemotron 3 Ultra:flex",
+      "description": "NVIDIA Nemotron 3 Ultra is NVIDIA's strongest open-weights reasoning model, positioned near GPT-5.4 Mini (xhigh) and ahead of DeepSeek V4-Flash and Qwen3.5-397B-A17B.",
+      "context_window": 262144,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.37,
+        "output": 1.87
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nebius/nvidia/nemotron-3-ultra-550b-a55b": {
+      "name": "Nemotron 3 ULTRA 550B A55b",
+      "description": "Nemotron 3 Ultra is a 550B hybrid MoE model from NVIDIA, optimized for the most demanding multi-agent AI and complex reasoning tasks.",
+      "context_window": 128000,
+      "max_output": 0,
+      "pricing": {
+        "input": 1,
+        "output": 3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nebius/nousresearch/hermes-4-405b": {
+      "name": "Hermes 4 405B",
+      "description": "Hybrid reasoning model trained on verified CoT traces for strong math, coding, and step by step reliability.",
+      "context_window": 128000,
+      "max_output": 0,
+      "pricing": {
+        "input": 1,
+        "output": 3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "nebius/google/gemma-3-27b-it": {
+      "name": "Gemma 3 27B It",
+      "description": "Google mid-size model optimized for high-quality instruction following, coding, and multilingual performance.",
+      "context_window": 128000,
+      "max_output": 8192,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.3
       },
       "inputs": {
         "text": true
@@ -12098,20 +12588,6 @@
       "pricing": {
         "input": 0.56,
         "output": 1.68
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "anthropic/claude-opus-4-5": {
-      "name": "Claude Opus 4 5",
-      "description": "Claude Opus 4.5 is Anthropic's flagship AI model, celebrated as an industry leader for complex coding, autonomous agent tasks, and deep analysis. It combines extreme reasoning capabilities with high token efficiency, making multi-day engineering projects and routine office tasks drastically faster a",
-      "context_window": 200000,
-      "max_output": 64000,
-      "pricing": {
-        "input": 5,
-        "output": 25
       },
       "inputs": {
         "text": true,
@@ -15285,5 +15761,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-17T16:02:42.261Z"
+  "_syncedAt": "2026-12-25T04:56:16.112Z"
 }

@@ -764,6 +764,34 @@
         "image": true
       }
     },
+    "anthropic/claude-opus-5.6": {
+      "name": "Claude Opus 5.6",
+      "description": "Claude Opus 5.6 is Anthropic's Opus model for agentic coding, long-running agentic tasks and knowledge work, with a 1M-token context window, adaptive thinking with adjustable effort, tool use, structured outputs, and image and PDF input.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 4,
+        "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-opus-5.6-batch": {
+      "name": "Claude Opus 5.6 (Batch)",
+      "description": "Claude Opus 5.6 is Anthropic's Opus model for agentic coding, long-running agentic tasks and knowledge work, with a 1M-token context window, adaptive thinking with adjustable effort, tool use, structured outputs, and image and PDF input.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "anthropic/claude-sonnet-4.5": {
       "name": "Claude Sonnet 4.5",
       "description": "Claude Sonnet 4.5 is the newest model in the Sonnet series, offering improvements and updates over Sonnet 4.",
@@ -853,6 +881,34 @@
     "anthropic/claude-sonnet-5.5-batch": {
       "name": "Claude Sonnet 5.5 (Batch)",
       "description": "Claude Sonnet 5.5 is a step-change improvement over Sonnet 5 for well-scoped everyday work like building features, fixing bugs, and creating polished documents, slides, and spreadsheets. It also writes more clearly than Sonnet 5.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1,
+        "output": 5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-sonnet-5.6": {
+      "name": "Claude Sonnet 5.6",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet model for everyday coding and knowledge work, with a 1M-token context window, adaptive thinking with adjustable effort, tool use, structured outputs, and image and PDF input.",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 2,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "anthropic/claude-sonnet-5.6-batch": {
+      "name": "Claude Sonnet 5.6 (Batch)",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet model for everyday coding and knowledge work, with a 1M-token context window, adaptive thinking with adjustable effort, tool use, structured outputs, and image and PDF input.",
       "context_window": 1000000,
       "max_output": 128000,
       "pricing": {
@@ -1086,6 +1142,34 @@
       "pricing": {
         "input": 0.3,
         "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214-fast": {
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "description": "Higher-throughput variant of DeepSeek V4.1 Flash 1214, running the same weights on an endpoint tuned for sustained high-speed output in long agentic coding and computer-use sessions.",
+      "context_window": 1048576,
+      "max_output": 262144,
+      "pricing": {
+        "input": 0.5,
+        "output": 2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214-ultrafast": {
+      "name": "DeepSeek V4.1 Flash 1214 Ultrafast",
+      "description": "DeepSeek V4.1 Flash 1214 Ultrafast serves the December 14, 2026 update of DeepSeek V4.1 Flash on an accelerated serverless endpoint. It supports text and image input, configurable reasoning, tool calling, structured outputs, and automatic prefix caching. Available in public preview.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.38,
+        "output": 1.5
       },
       "inputs": {
         "text": true,
@@ -1437,6 +1521,20 @@
       "pricing": {
         "input": 5.4,
         "output": 27
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-helium": {
+      "name": "Gemini Helium",
+      "description": "Gemini Helium is Google's fast multimodal model for reasoning, coding, and agentic workflows, succeeding Gemini 4 Hydrogen. It supports understanding text, images, video, and documents, with tool calling, structured outputs, and grounding with Google Search.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5
       },
       "inputs": {
         "text": true,
@@ -1821,6 +1919,20 @@
         "image": true
       }
     },
+    "meta/muse-glimmer-1.5": {
+      "name": "Muse Glimmer 1.5",
+      "description": "Muse Glimmer 1.5 is Meta's 30-billion-parameter open-weight multimodal model for agentic coding and tool use, served by DeepInfra. It accepts text, image, video and PDF input, reasons by default with low, medium, high or xhigh effort, and supports tool calling, structured outputs and implicit prompt",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "meta/muse-glimmer-30b": {
       "name": "Muse Glimmer 30B",
       "context_window": 131072,
@@ -1928,20 +2040,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "minimax/minimax-m2.7": {
-      "name": "MiniMax M2.7",
-      "description": "M2.7 delivers outstanding performance in real-world software engineering, including end-to-end full project delivery, log analysis and bug troubleshooting, code security, machine learning, and more.",
-      "context_window": 204800,
-      "max_output": 131000,
-      "pricing": {
-        "input": 0.3,
-        "output": 1.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "minimax/minimax-m3": {
@@ -2143,19 +2241,6 @@
       "pricing": {
         "input": 0.3,
         "output": 0.72
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "moonshotai/kimi-k2": {
-      "name": "Kimi K2 Instruct",
-      "description": "Kimi K2 is a state-of-the-art mixture-of-experts (MoE) language model with 32 billion activated parameters and 1 trillion total parameters. Trained with the Muon optimizer, Kimi K2 achieves exceptional performance across frontier knowledge, reasoning, and coding tasks while being meticulously optimi",
-      "context_window": 131072,
-      "max_output": 131072,
-      "pricing": {
-        "input": 0.57,
-        "output": 2.3
       },
       "inputs": {
         "text": true
@@ -3453,20 +3538,6 @@
         "text": true
       }
     },
-    "openai/o1": {
-      "name": "o1",
-      "description": "o1 is OpenAI's flagship reasoning model, designed for complex problems that require deep thinking. It provides strong reasoning capabilities with improved accuracy for complex multi-step tasks.",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 15,
-        "output": 60
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "openai/o3-mini": {
       "name": "o3-mini",
       "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini.",
@@ -3478,20 +3549,6 @@
       },
       "inputs": {
         "text": true
-      }
-    },
-    "openai/o4-mini": {
-      "name": "o4-mini",
-      "description": "OpenAI's o4-mini delivers fast, cost-efficient reasoning with exceptional performance for its size, particularly excelling in math (best-performing on AIME benchmarks), coding, and visual tasks.",
-      "context_window": 200000,
-      "max_output": 100000,
-      "pricing": {
-        "input": 1.1,
-        "output": 4.4
-      },
-      "inputs": {
-        "text": true,
-        "image": true
       }
     },
     "paperinstruments/ultramarine-1-flash": {
@@ -3791,6 +3848,20 @@
         "image": true
       }
     },
+    "subquadratic/subq-savant-1.5": {
+      "name": "SubQ Savant 1.5",
+      "description": "SubQ Savant 1.5 is Subquadratic's long-context reasoning model. It reads up to 4,194,304 tokens in one request, always reasons before it answers, and supports tool calling, JSON schema structured outputs, and image input.",
+      "context_window": 4194304,
+      "max_output": 4194304,
+      "pricing": {
+        "input": 0.05,
+        "output": 0.25
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "tencent/hy-mt2-lite": {
       "name": "Tencent Hy-MT2-Lite",
       "description": "Hy-MT2-Lite is Tencent Cloud Hunyuan’s lightweight 1.8B translation model, combining efficient performance with an 8K-token context window and broad multilingual coverage. It supports translation across 33 languages and five ethnic Chinese and dialect variants, delivering strong results on benchmark",
@@ -3884,14 +3955,14 @@
         "text": true
       }
     },
-    "thinkingmachines/inkling": {
-      "name": "Inkling",
-      "description": "Inkling is a multimodal MoE model (975B total, 41B active, 256k context) reasoning over text, image, and audio inputs.",
-      "context_window": 256000,
-      "max_output": 256000,
+    "tencent/hy4.1-flash": {
+      "name": "Tencent Hy4.1 Flash",
+      "description": "Tencent Hy4.1 Flash is the upgraded Hy4 Flash: scaled-up post-training brings major gains in knowledge work, frontend development and computer use. With roughly a quarter of the active parameters of the flagship Hy4, it runs faster and costs less while performing on par with flagship open-source mod",
+      "context_window": 1024000,
+      "max_output": 64000,
       "pricing": {
-        "input": 1,
-        "output": 4.05
+        "input": 0.07,
+        "output": 0.28
       },
       "inputs": {
         "text": true,
@@ -3938,6 +4009,32 @@
       "inputs": {
         "text": true,
         "image": true
+      }
+    },
+    "upstage/solar-mini-4.5": {
+      "name": "Solar Mini 4.5",
+      "description": "Solar Mini 4.5 is Upstage's compact, cost-efficient model for agentic work at scale, with 34B total and 3B active parameters. It reads up to 524,288 tokens, can reason before it answers at a selectable effort, and supports tool calling and JSON schema structured outputs in English, Korean, and Japan",
+      "context_window": 524288,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.12
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "upstage/solar-pro-4": {
+      "name": "Solar Pro 4",
+      "description": "Solar Pro 4 is Upstage's flagship model for agentic work. It reads up to 524,288 tokens, can reason before it answers at a selectable effort, and calls tools, with particular strength in document-based work, coding, and business tasks across English, Korean, and Japanese.",
+      "context_window": 524288,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "inputs": {
+        "text": true
       }
     },
     "spacexai/grok-4.20-multi-agent": {
@@ -4425,6 +4522,85 @@
       "pricing": {
         "input": 1.2,
         "output": 4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "vercel/auto": {
+      "name": "Auto",
+      "description": "Vercel's auto router. A decision model rates each request, and the router picks the member that fits it best.",
+      "context_window": 872000,
+      "max_output": 128000,
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "minimax/minimax-m2.7": {
+      "name": "MiniMax M2.7",
+      "description": "M2.7 delivers outstanding performance in real-world software engineering, including end-to-end full project delivery, log analysis and bug troubleshooting, code security, machine learning, and more.",
+      "context_window": 204800,
+      "max_output": 131000,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moonshotai/kimi-k2": {
+      "name": "Kimi K2 Instruct",
+      "description": "Kimi K2 is a state-of-the-art mixture-of-experts (MoE) language model with 32 billion activated parameters and 1 trillion total parameters. Trained with the Muon optimizer, Kimi K2 achieves exceptional performance across frontier knowledge, reasoning, and coding tasks while being meticulously optimi",
+      "context_window": 131072,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.57,
+        "output": 2.3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "openai/o1": {
+      "name": "o1",
+      "description": "o1 is OpenAI's flagship reasoning model, designed for complex problems that require deep thinking. It provides strong reasoning capabilities with improved accuracy for complex multi-step tasks.",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 15,
+        "output": 60
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "openai/o4-mini": {
+      "name": "o4-mini",
+      "description": "OpenAI's o4-mini delivers fast, cost-efficient reasoning with exceptional performance for its size, particularly excelling in math (best-performing on AIME benchmarks), coding, and visual tasks.",
+      "context_window": 200000,
+      "max_output": 100000,
+      "pricing": {
+        "input": 1.1,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "thinkingmachines/inkling": {
+      "name": "Inkling",
+      "description": "Inkling is a multimodal MoE model (975B total, 41B active, 256k context) reasoning over text, image, and audio inputs.",
+      "context_window": 256000,
+      "max_output": 256000,
+      "pricing": {
+        "input": 1,
+        "output": 4.05
       },
       "inputs": {
         "text": true,
@@ -6076,5 +6252,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-17T16:02:45.186Z"
+  "_syncedAt": "2026-12-25T04:56:18.787Z"
 }

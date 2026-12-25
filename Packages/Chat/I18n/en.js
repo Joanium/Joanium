@@ -314,7 +314,18 @@ const en = {
       agent: 'Agent',
     },
   },
+  christmas: {
+    heading: 'Merry Christmas',
+    namedHeading: 'Merry Christmas, {name}',
+    birthdayWish:
+      'And today, we celebrate the day you came into the world, too. Happy birthday! May you feel as deeply loved as the child in that manger.',
+    message:
+      'On a quiet night in Bethlehem, the greatest gift the world would ever know was small enough to fit in a mother’s arms.',
+    wish: 'Whether your home is full of laughter or you’re missing someone at the table, may the love born that night hold you just as close.',
+    signature: 'With love, Joanium',
+  },
   whatsNew: {
+    close: 'Close',
     badge: 'New',
     heading: "What's New",
   },
