@@ -6,6 +6,18 @@ Versions use `YYYY.MMDD.PATCH` (e.g. `2026.511.0`).
 
 ---
 
+## [2026.1225.0] - 2026-12-25
+
+* Added Christmas and New Year Greetings 🎄
+* Merry Christmas 🌲
+* Chore(deps-dev): Bump lint-staged from 17.7.0 to 17.7.1
+* Chore(deps-dev): Bump fast-check from 4.11.0 to 5.0.1
+* Removed duplicate information from various agents file
+* Chore(deps-dev): Bump electron from 45.7.0 to 45.8.2
+* Chore(deps-dev): Bump jscpd from 5.4.3 to 5.4.4
+
+---
+
 ## [2026.1219.0] - 2026-12-19
 
 * Update en.js
