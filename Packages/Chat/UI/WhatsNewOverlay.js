@@ -22,7 +22,7 @@ export function createWhatsNewOverlay({
   greeting,
 }) {
   const overlay = createElement('dialog', 'whats-new-overlay');
-  if (greeting) overlay.classList.add('christmas-overlay');
+  if (greeting) overlay.classList.add('holiday-overlay');
 
   const backdrop = createElement('div', 'whats-new-overlay__backdrop');
   backdrop.addEventListener('click', dismiss);
@@ -56,9 +56,9 @@ export function createWhatsNewOverlay({
 
   if (greeting) {
     left.append(
-      createElement('p', 'christmas-overlay__message', greeting.message),
-      createElement('p', 'christmas-overlay__message', greeting.wish),
-      createElement('p', 'christmas-overlay__signature', greeting.signature),
+      createElement('p', 'holiday-overlay__message', greeting.message),
+      createElement('p', 'holiday-overlay__message', greeting.wish),
+      createElement('p', 'holiday-overlay__signature', greeting.signature),
     );
   } else {
     left.append(createElement('p', 'whats-new-overlay__version', `v${version}`));
@@ -133,27 +133,29 @@ export function createWhatsNewOverlay({
   return overlay;
 }
 
-export async function showChristmasGreeting(
-  strings,
-  { firstName, isBirthday },
-  today = new Date(),
-) {
+export async function showHolidayGreeting(strings, { firstName, isBirthday }, today = new Date()) {
   const year = String(today.getFullYear());
-  const seenKey = 'joanium.christmasYear';
-  if (today.getMonth() === 11 && today.getDate() === 25 && localStorage.getItem(seenKey) !== year) {
-    const card = strings.christmas;
-    const greeting = createWhatsNewOverlay({
-      strings,
-      greeting: {
-        ...card,
-        heading: firstName ? formatText(card.namedHeading, { name: firstName }) : card.heading,
-        wish: isBirthday ? card.birthdayWish : card.wish,
-      },
-      imagePath: new URL('../../../Assets/App/ChristmasTree.webp', import.meta.url).href,
-    });
-    document.body.append(greeting);
-    greeting.showModal();
-    await new Promise((resolve) => greeting.addEventListener('close', resolve, { once: true }));
-    localStorage.setItem(seenKey, year);
-  }
+  const isNewYear = today.getMonth() === 0 && today.getDate() === 1;
+  const isChristmas = today.getMonth() === 11 && today.getDate() === 25;
+  if (!isNewYear && !isChristmas) return;
+
+  const seenKey = isNewYear ? 'joanium.newYearSeen' : 'joanium.christmasYear';
+  if (localStorage.getItem(seenKey) === year) return;
+
+  const card = isNewYear ? strings.newYear : strings.christmas;
+  const image = isNewYear ? 'NewYear' : 'ChristmasTree';
+  const greeting = createWhatsNewOverlay({
+    strings,
+    greeting: {
+      ...card,
+      message: formatText(card.message, { year }),
+      heading: firstName ? formatText(card.namedHeading, { name: firstName }) : card.heading,
+      wish: isBirthday ? card.birthdayWish : card.wish,
+    },
+    imagePath: new URL(`../../../Assets/App/${image}.webp`, import.meta.url).href,
+  });
+  document.body.append(greeting);
+  greeting.showModal();
+  await new Promise((resolve) => greeting.addEventListener('close', resolve, { once: true }));
+  localStorage.setItem(seenKey, year);
 }

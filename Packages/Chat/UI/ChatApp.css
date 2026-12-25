@@ -4800,26 +4800,26 @@ summary.chat-terminal-call__header::marker {
   color: var(--color-chat-text-title, #1a1a1a);
 }
 
-.christmas-overlay .whats-new-overlay__card {
+.holiday-overlay .whats-new-overlay__card {
   min-height: 0;
   height: min(416px, 85vh);
 }
 
-.christmas-overlay .whats-new-overlay__left {
+.holiday-overlay .whats-new-overlay__left {
   justify-content: safe center;
   padding: clamp(24px, 4vw, 44px);
   gap: 18px;
 }
 
-.christmas-overlay .whats-new-overlay__heading {
+.holiday-overlay .whats-new-overlay__heading {
   font-weight: 440;
   font-size: clamp(30px, 4.4vw, 42px);
   overflow-wrap: anywhere;
   text-wrap: balance;
 }
 
-.christmas-overlay__message,
-.christmas-overlay__signature {
+.holiday-overlay__message,
+.holiday-overlay__signature {
   margin: 0;
   font-size: 16px;
   line-height: 1.55;
@@ -4827,45 +4827,45 @@ summary.chat-terminal-call__header::marker {
   color: var(--color-chat-text-title);
 }
 
-.christmas-overlay__signature {
+.holiday-overlay__signature {
   font-weight: 550;
   color: var(--color-accent-ink);
 }
 
-.christmas-overlay .whats-new-overlay__image {
+.holiday-overlay .whats-new-overlay__image {
   position: absolute;
   inset: 0;
   object-fit: cover;
   object-position: center;
 }
 
-.christmas-overlay[open] .whats-new-overlay__close {
+.holiday-overlay[open] .whats-new-overlay__close {
   background: rgb(20 16 44 / 58%);
   color: white;
 }
 
-.christmas-overlay[open] .whats-new-overlay__close:hover {
+.holiday-overlay[open] .whats-new-overlay__close:hover {
   background: rgb(20 16 44 / 84%);
 }
 
 @media (max-width: 680px) {
-  .christmas-overlay .whats-new-overlay__card {
+  .holiday-overlay .whats-new-overlay__card {
     flex-direction: column-reverse;
     width: min(400px, 92vw);
     height: min(730px, 85vh);
   }
 
-  .christmas-overlay .whats-new-overlay__right {
+  .holiday-overlay .whats-new-overlay__right {
     display: block;
     flex-basis: min(42%, 80vw);
     background: #302550;
   }
 
-  .christmas-overlay .whats-new-overlay__image {
+  .holiday-overlay .whats-new-overlay__image {
     object-fit: contain;
   }
 
-  .christmas-overlay .whats-new-overlay__left-wrapper {
+  .holiday-overlay .whats-new-overlay__left-wrapper {
     min-height: 0;
   }
 }

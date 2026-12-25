@@ -639,10 +639,12 @@ App metadata, external links, and what's new.
 | `whats-new:get` | Get changelog data |
 | `whats-new:mark-seen` | Mark changelog as seen |
 
-On December 25 (local time), Chat shows a Christmas greeting before checking for
-updates to display. Dismissing the greeting stores the year in local storage under
-`joanium.christmasYear`. The greeting shares the update dialog layout and leaves
-the version's changelog status untouched.
+On January 1 and December 25 (local time), Chat shows a personalized greeting
+before checking for update notes. Each card uses the profile's first name when
+available and includes a birthday wish if the dates coincide. Dismissal saves
+the year in local storage under `joanium.newYearSeen` or `joanium.christmasYear`,
+respectively. The cards share the update dialog layout and leave the version's
+changelog status untouched.
 
 ---
 

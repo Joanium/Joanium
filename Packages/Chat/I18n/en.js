@@ -314,6 +314,16 @@ const en = {
       agent: 'Agent',
     },
   },
+  newYear: {
+    heading: 'Happy New Year',
+    namedHeading: 'Happy New Year, {name}',
+    message:
+      'A year from now, I hope you look back on {year} and smile at something wonderful you have no idea is coming.',
+    wish: 'Until then, I hope you get more calls with good news, more hugs that linger, and more ordinary days you wish you could live twice.',
+    birthdayWish:
+      'And happy birthday! Once the fireworks fade, I hope someone lights a few candles just for you and sings your name a little louder.',
+    signature: 'With love, Joanium',
+  },
   christmas: {
     heading: 'Merry Christmas',
     namedHeading: 'Merry Christmas, {name}',

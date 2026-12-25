@@ -41,7 +41,7 @@ import { createTechFeedPanel } from './TechFeedPanel.js';
 import { createDiagnosticPanel, measureFetch, resolveProviderBaseUrl } from './DiagnosticPanel.js';
 import { createDropZoneOverlay } from './DropZoneOverlay.js';
 import { createVoiceInput } from './VoiceInput.js';
-import { createWhatsNewOverlay, showChristmasGreeting } from './WhatsNewOverlay.js';
+import { createWhatsNewOverlay, showHolidayGreeting } from './WhatsNewOverlay.js';
 import { createFileDiffTracker } from './FileDiffTracker.js';
 import { createGitBranchPickerPanel, orderGitBranches } from './GitBranchPickerPanel.js';
 import {
@@ -4714,7 +4714,7 @@ export async function createChatView(
 
   // ── What's New overlay (shown once after update) ───────────────────────
   void (async () => {
-    await showChristmasGreeting(strings, {
+    await showHolidayGreeting(strings, {
       firstName: firstName === strings.appName ? '' : firstName,
       isBirthday,
     }).catch(() => {});
