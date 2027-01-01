@@ -6,6 +6,16 @@ Versions use `YYYY.MMDD.PATCH` (e.g. `2026.511.0`).
 
 ---
 
+## [2027.101.0] - 2027-01-01
+
+* Added new AI models
+* Chore(deps): Bump glob
+* Chore(deps): Bump katex from 0.19.2 to 0.19.4
+* Chore(deps): Bump katex from 0.19.1 to 0.19.2
+* Updated dependencies
+
+---
+
 ## [2026.1225.0] - 2026-12-25
 
 * Added Christmas and New Year Greetings 🎄
