@@ -101,6 +101,10 @@
       "name": "DeepSeek V4.1 Flash 1214 Fast",
       "context_window": 1048576
     },
+    "moonshotai/Kimi-K3.1-Pro-spot": {
+      "name": "Kimi K3.1 Pro Spot",
+      "context_window": 1048576
+    },
     "mistralai/Mistral-7B-Instruct-v0.1": {
       "name": "Mistral (7B) Instruct v0.1",
       "context_window": 32768
@@ -924,5 +928,5 @@
       "context_window": 262144
     }
   },
-  "_syncedAt": "2026-12-25T04:56:02.495Z"
+  "_syncedAt": "2027-01-01T05:24:55.972Z"
 }

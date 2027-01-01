@@ -5,6 +5,61 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "tencent/hy4.1-flash": {
+      "name": "Hy4 1 FLASH",
+      "description": "Hy4.1 Flash is Tencent’s open-weight reasoning model for coding, agent workflows, and document and chart understanding. It accepts text and images, generates text, and uses about 12 billion active parameters per token.",
+      "context_window": 1024000,
+      "max_output": 64000,
+      "pricing": {
+        "input": 0.07,
+        "output": 0.28
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "sference/glm-5.4": {
+      "name": "Glm 5 4",
+      "description": "Z.ai's GLM 5.4 for reasoning, coding and agentic workflows, served as a text-only model on Sference's European infrastructure.",
+      "context_window": 1048576,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.2,
+        "output": 4.2
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "fireworks/kimi-k3.2-flash": {
+      "name": "Kimi K3 2 FLASH",
+      "description": "Kimi K3.2 Flash is Moonshot AI’s first Flash model, a 335B MoE multimodal reasoning model with a 1M token context window and native vision, built for fast, cost-efficient coding, tool use, and agentic workloads. Served on Fireworks Serverless.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moonshot/kimi-k3.2-flash": {
+      "name": "Kimi K3 2 FLASH",
+      "description": "Kimi K3.2 Flash is Moonshot AI’s first Flash model, built for fast, cost-efficient everyday work, with a 1M token context window and native image and video input. It suits coding, reasoning, agentic tasks and high-volume, latency-sensitive workloads.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "anthropic/claude-opus-5-6": {
       "name": "Claude Opus 5 6",
       "description": "Claude Opus 5.6 improves on Opus 5.5 for complex engineering work and long-running agentic tasks, with particular strength in creating visualizations, simulations, and animated explainers.",
@@ -167,6 +222,20 @@
       "pricing": {
         "input": 2.2,
         "output": 11
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "deepinfra/muse-glimmer-1.5": {
+      "name": "Muse Glimmer 1 5",
+      "description": "Muse Glimmer 1.5 is Meta's 30B open-weight multimodal model for agentic coding and tool use. It accepts text, images and video, returns text, and has adjustable reasoning effort and a 1M token context.",
+      "context_window": 1048576,
+      "max_output": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
       },
       "inputs": {
         "text": true,
@@ -620,7 +689,7 @@
         "image": true
       }
     },
-    "vertex/gemini-nano-banana-3": {
+    "google/gemini-nano-banana-3": {
       "name": "Gemini Nano Banana 3",
       "description": "Google's Gemini model for image generation and editing with text and image inputs.",
       "context_window": 131072,
@@ -634,7 +703,7 @@
         "image": true
       }
     },
-    "google/gemini-nano-banana-3": {
+    "vertex/gemini-nano-banana-3": {
       "name": "Gemini Nano Banana 3",
       "description": "Google's Gemini model for image generation and editing with text and image inputs.",
       "context_window": 131072,
@@ -786,20 +855,6 @@
         "image": true
       }
     },
-    "mistral/glm-5-4": {
-      "name": "Glm 5 4",
-      "description": "GLM 5.4 by Z.ai served by Mistral on EU infrastructure with no Mistral modifications, the first built on Z.ai's Loop Transformer architecture. 1M token context window, 128K max output. Takes text and images. Supports reasoning, function calling, structured outputs, predicted outputs and prefix. Buil",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 1.54,
-        "output": 4.84
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "zai/glm-5.4": {
       "name": "Glm 5 4",
       "description": "GLM-5.4 is Z.ai's flagship Loop Transformer model with native vision capabilities, designed for deeper reasoning and generalized coding across software engineering, games, 3D modeling, and video workflows.",
@@ -822,6 +877,34 @@
       "pricing": {
         "input": 0.1,
         "output": 0
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "melious/glm-5.4": {
+      "name": "Glm 5 4",
+      "description": "GLM-5.4 is Z.ai's flagship Mixture-of-Experts reasoning model for coding and long-running agent tasks, with text and image input and a 1M token context. Served from the EU by Melious.",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "pricing": {
+        "input": 1.39,
+        "output": 3.74
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistral/glm-5-4": {
+      "name": "Glm 5 4",
+      "description": "GLM 5.4 by Z.ai served by Mistral on EU infrastructure with no Mistral modifications, the first built on Z.ai's Loop Transformer architecture. 1M token context window, 128K max output. Takes text and images. Supports reasoning, function calling, structured outputs, predicted outputs and prefix. Buil",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 1.54,
+        "output": 4.84
       },
       "inputs": {
         "text": true,
@@ -8045,19 +8128,6 @@
         "text": true
       }
     },
-    "bedrock/minimax-m2.5@eu-south-1": {
-      "name": "Minimax M2 5@eu South 1",
-      "description": "MiniMax M2.5 is MiniMax's latest large language model, delivering strong performance across reasoning, coding, and tool use with improved efficiency for production workloads.",
-      "context_window": 128000,
-      "max_output": 16000,
-      "pricing": {
-        "input": 0.36,
-        "output": 1.44
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "bedrock/minimax-m2.5@eu-west-1": {
       "name": "Minimax M2 5@eu West 1",
       "description": "MiniMax M2.5 is MiniMax's latest large language model, delivering strong performance across reasoning, coding, and tool use with improved efficiency for production workloads.",
@@ -11270,6 +11340,19 @@
       "pricing": {
         "input": 0.25,
         "output": 0.25
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "bedrock/minimax-m2.5@eu-south-1": {
+      "name": "Minimax M2 5@eu South 1",
+      "description": "MiniMax M2.5 is MiniMax's latest large language model, delivering strong performance across reasoning, coding, and tool use with improved efficiency for production workloads.",
+      "context_window": 128000,
+      "max_output": 16000,
+      "pricing": {
+        "input": 0.36,
+        "output": 1.44
       },
       "inputs": {
         "text": true
@@ -15761,5 +15844,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-25T04:56:16.112Z"
+  "_syncedAt": "2027-01-01T05:25:07.223Z"
 }

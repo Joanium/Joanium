@@ -5,6 +5,9 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "zai-org/GLM-5.4": {
+      "name": "GLM 5 4"
+    },
     "tencent/Hy4.1-flash": {
       "name": "Hy4 1 FLASH"
     },
@@ -22,9 +25,6 @@
     },
     "MiniMaxAI/MiniMax-M3.1-Flash": {
       "name": "MiniMax M3 1 FLASH"
-    },
-    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-      "name": "DeepSeek V4 1 FLASH 1017"
     },
     "Qwen/Qwen3.8-27B": {
       "name": "Qwen3 8 27B"
@@ -229,6 +229,9 @@
     "Qwen/Qwen2.5-7B-Instruct": {
       "name": "Qwen2 5 7B Instruct"
     },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "name": "DeepSeek V4 1 FLASH 1017"
+    },
     "tencent/Hy4-preview": {
       "name": "Hy4 Preview"
     },
@@ -266,5 +269,5 @@
       "name": "Hy3 Preview"
     }
   },
-  "_syncedAt": "2026-12-25T04:56:11.140Z"
+  "_syncedAt": "2027-01-01T05:25:01.617Z"
 }

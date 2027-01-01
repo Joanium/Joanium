@@ -5,6 +5,19 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "tencent/hy4.1-flash": {
       "name": "Tencent: Hy4.1 flash",
       "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
@@ -12,6 +25,19 @@
       "pricing": {
         "input": 0.04,
         "output": 0.14
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "tencent/hy4.1-flash:tee": {
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.6,
+        "output": 2.4
       },
       "inputs": {
         "text": true,
@@ -109,6 +135,19 @@
     },
     "meta/muse-glimmer-1.5": {
       "name": "Meta: Muse Glimmer 1.5",
+      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "meta/muse-glimmer-1.5:tee": {
+      "name": "Meta: Muse Glimmer 1.5 (TEE)",
       "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
       "context_window": 1048576,
       "pricing": {
@@ -419,6 +458,19 @@
       "name": "Z.ai: GLM 5.4",
       "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
       "context_window": 1048576,
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "z-ai/glm-5.4:tee": {
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "context_window": 262144,
       "pricing": {
         "input": 1.4,
         "output": 4.4
@@ -2780,19 +2832,6 @@
         "image": true
       }
     },
-    "moonshotai/kimi-k3:tee": {
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 2.3,
-        "output": 12
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "meta/muse-spark-1.1": {
       "name": "Meta: Muse Spark 1.1",
       "description": "Muse Spark 1.1 is a multimodal reasoning model from Meta, built for agentic tasks. It accepts text, images, video, audio, and PDF documents and returns text, with a 1M-token context...",
@@ -3398,19 +3437,6 @@
         "image": true
       }
     },
-    "~moonshotai/kimi-latest:tee": {
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "description": "This model always redirects to the latest model in the Kimi family.",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 2.3,
-        "output": 12
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "~google/gemini-flash-latest": {
       "name": "Google Gemini Flash Latest",
       "description": "This model always redirects to the latest model in the Google Gemini Flash family.",
@@ -3918,19 +3944,6 @@
         "output": 10
       }
     },
-    "google/gemini-3.1-flash-lite-preview": {
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 0.25,
-        "output": 1.5
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "bytedance-seed/seed-2.0-mini": {
       "name": "ByteDance Seed: Seed-2.0-Mini",
       "description": "Seed-2.0-mini targets latency-sensitive, high-concurrency, and cost-sensitive scenarios, emphasizing fast response and flexible inference deployment. It delivers performance comparable to ByteDance-Seed-1.6, supports 256k context, four reasoning effort modes (minimal/low/medium/high), multimodal und",
@@ -4154,6 +4167,18 @@
     },
     "qwen/qwen3-coder-next": {
       "name": "Qwen: Qwen3 Coder Next",
+      "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.11,
+        "output": 0.8
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "qwen/qwen3-coder-next:tee": {
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
       "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
       "context_window": 262144,
       "pricing": {
@@ -4419,6 +4444,18 @@
         "text": true
       }
     },
+    "deepseek/deepseek-v3.2:tee": {
+      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
+      "context_window": 163840,
+      "pricing": {
+        "input": 1.42,
+        "output": 4.7
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "anthropic/claude-opus-4.5": {
       "name": "Anthropic: Claude Opus 4.5",
       "description": "Claude Opus 4.5 is Anthropic’s frontier reasoning model optimized for complex software engineering, agentic workflows, and long-horizon computer use. It offers strong multimodal capabilities, competitive performance across real-world coding and...",
@@ -4541,6 +4578,19 @@
       "pricing": {
         "input": 0.13,
         "output": 0.52
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "qwen/qwen3-vl-30b-a3b-instruct:tee": {
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.17,
+        "output": 0.65
       },
       "inputs": {
         "text": true,
@@ -4732,6 +4782,18 @@
         "text": true
       }
     },
+    "openai/gpt-oss-120b:tee": {
+      "name": "OpenAI: gpt-oss-120b (TEE)",
+      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.12,
+        "output": 0.5
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "openai/gpt-oss-20b": {
       "name": "OpenAI: gpt-oss-20b",
       "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
@@ -4769,30 +4831,6 @@
         "image": true
       }
     },
-    "mistralai/codestral-2508": {
-      "name": "Mistral: Codestral 2508",
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-      "context_window": 256000,
-      "pricing": {
-        "input": 0.3,
-        "output": 0.9
-      },
-      "inputs": {
-        "text": true
-      }
-    },
-    "mistralai/codestral-2508:batch": {
-      "name": "Mistral: Codestral 2508 (batch)",
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-      "context_window": 256000,
-      "pricing": {
-        "input": 0.15,
-        "output": 0.45
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "qwen/qwen3-coder-30b-a3b-instruct": {
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
@@ -4812,6 +4850,18 @@
       "pricing": {
         "input": 0.09,
         "output": 0.3
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "qwen/qwen3-30b-a3b-instruct-2507:tee": {
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
+      "context_window": 262144,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.32
       },
       "inputs": {
         "text": true
@@ -4946,19 +4996,6 @@
       "pricing": {
         "input": 0.08,
         "output": 0.2
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "google/gemini-2.5-pro-preview": {
-      "name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-      "context_window": 1048576,
-      "pricing": {
-        "input": 1.25,
-        "output": 10
       },
       "inputs": {
         "text": true,
@@ -5297,18 +5334,6 @@
         "image": true
       }
     },
-    "microsoft/phi-4": {
-      "name": "Microsoft: Phi 4",
-      "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
-      "context_window": 16384,
-      "pricing": {
-        "input": 0.07,
-        "output": 0.14
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "deepseek/deepseek-chat": {
       "name": "DeepSeek: DeepSeek V3",
       "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
@@ -5533,6 +5558,18 @@
         "text": true
       }
     },
+    "mistralai/mistral-nemo:tee": {
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+      "context_window": 131072,
+      "pricing": {
+        "input": 0.03,
+        "output": 0.03
+      },
+      "inputs": {
+        "text": true
+      }
+    },
     "openai/gpt-4o-mini": {
       "name": "OpenAI: GPT-4o-mini",
       "description": "GPT-4o mini is OpenAI's newest model after [GPT-4 Omni](/models/openai/gpt-4o), supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
@@ -5708,6 +5745,94 @@
       "inputs": {
         "text": true,
         "image": true
+      }
+    },
+    "moonshotai/kimi-k3:tee": {
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 2.3,
+        "output": 12
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "~moonshotai/kimi-latest:tee": {
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "description": "This model always redirects to the latest model in the Kimi family.",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 2.3,
+        "output": 12
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "google/gemini-3.1-flash-lite-preview": {
+      "name": "Google: Gemini 3.1 Flash Lite Preview",
+      "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 0.25,
+        "output": 1.5
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "mistralai/codestral-2508": {
+      "name": "Mistral: Codestral 2508",
+      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
+      "context_window": 256000,
+      "pricing": {
+        "input": 0.3,
+        "output": 0.9
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "mistralai/codestral-2508:batch": {
+      "name": "Mistral: Codestral 2508 (batch)",
+      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
+      "context_window": 256000,
+      "pricing": {
+        "input": 0.15,
+        "output": 0.45
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "google/gemini-2.5-pro-preview": {
+      "name": "Google: Gemini 2.5 Pro Preview 06-05",
+      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
+      "context_window": 1048576,
+      "pricing": {
+        "input": 1.25,
+        "output": 10
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "microsoft/phi-4": {
+      "name": "Microsoft: Phi 4",
+      "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
+      "context_window": 16384,
+      "pricing": {
+        "input": 0.07,
+        "output": 0.14
+      },
+      "inputs": {
+        "text": true
       }
     },
     "scaledown/toolcall-fast:free": {
@@ -9038,5 +9163,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-25T04:55:57.174Z"
+  "_syncedAt": "2027-01-01T05:24:48.953Z"
 }

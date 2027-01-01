@@ -1003,9 +1003,6 @@
     "minimax-m2.5": {
       "name": "Minimax M2 5"
     },
-    "kimi-k2.6": {
-      "name": "Kimi K2 6"
-    },
     "glm-4.6": {
       "name": "Glm 4 6"
     },
@@ -1128,13 +1125,6 @@
         "max_output_tokens": null
       }
     },
-    "mercury-3-vercel": {
-      "name": "Mercury 3 Vercel",
-      "context_window": {
-        "context_length": 1000000,
-        "max_output_tokens": null
-      }
-    },
     "qwen4-max-el": {
       "name": "Qwen4 MAX El",
       "context_window": {
@@ -1167,6 +1157,16 @@
       "name": "Pixverse V6 MAX",
       "context_window": {
         "context_length": 32768,
+        "max_output_tokens": null
+      }
+    },
+    "kimi-k2.6": {
+      "name": "Kimi K2 6"
+    },
+    "mercury-3-vercel": {
+      "name": "Mercury 3 Vercel",
+      "context_window": {
+        "context_length": 1000000,
         "max_output_tokens": null
       }
     },
@@ -2081,5 +2081,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-25T04:56:21.419Z"
+  "_syncedAt": "2027-01-01T05:25:13.003Z"
 }

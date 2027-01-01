@@ -5,9 +5,6 @@
   "auth_header": "Authorization",
   "auth_prefix": "Bearer ",
   "models": {
-    "inkling-2-small": {
-      "name": "Inkling 2 Small"
-    },
     "gpt-oss-120b": {
       "name": "GPT OSS 120B",
       "description": "Cerebras' flagship open-source model — MoE architecture optimised for agentic and reasoning tasks at wafer-scale speed",
@@ -23,6 +20,9 @@
         "input": 0.6,
         "output": 0.6
       }
+    },
+    "inkling-2-small": {
+      "name": "Inkling 2 Small"
     },
     "qwen-3.8-27b": {
       "name": "Qwen 3 8 27B"
@@ -47,5 +47,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-25T04:56:05.107Z"
+  "_syncedAt": "2027-01-01T05:24:57.968Z"
 }

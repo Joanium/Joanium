@@ -160,15 +160,6 @@
         "image": true
       }
     },
-    "tencent/hy3": {
-      "name": "Hy3",
-      "description": "Built for real-world business scenarios, Hy3 features a 295B/21B active MoE architecture, native 256K context support, and three reasoning modes. It enhances coding, long-form comprehension, multi-turn dialogue, and agentic task execution, balancing reliability, efficiency, and cost across both high",
-      "context_window": 262144,
-      "max_output": 262144,
-      "inputs": {
-        "text": true
-      }
-    },
     "zai-org/glm-5.2": {
       "name": "GLM 5.2",
       "description": "GLM-5.2 is Z.AI's latest flagship model, meticulously engineered for long-horizon autonomous tasks. Capable of working continuously on a single assignment for up to 8 hours, it autonomously manages the entire workflow—from initial planning and execution to iterative optimization and the delivery of ",
@@ -206,16 +197,14 @@
         "text": true
       }
     },
-    "deepseek/deepseek-v4-pro": {
-      "name": "DeepSeek V4 Pro",
-      "description": "Novita-hosted DeepSeek flagship model for agentic coding, reasoning, and long-context professional work",
-      "context_window": 1048576,
-      "max_output": 393216,
+    "inclusionai/ling-3.3-flash": {
+      "name": "Ling 3.3 Flash",
+      "description": "Ling-3.3-flash is a native multimodal model developed by Baile, featuring a hybrid linear MoE architecture with approximately 560B total parameters and about 25B activations per token. The model supports 1M context length and is designed for complex agent tasks requiring visual comprehension, progra",
+      "context_window": 1000000,
+      "max_output": 262144,
       "inputs": {
         "text": true,
-        "image": false,
-        "pdf": false,
-        "docx": false
+        "image": true
       }
     },
     "qwen/qwen4-35b-a3b": {
@@ -253,16 +242,6 @@
       "description": "Qwen4‑max is the new‑generation MoE flagship model of the Qwen4 family, with 2.4T total parameters and 71B activated parameters. Boasting million‑token context window and native vision capability, it delivers major improvements in coding and office productivity. It can autonomously drive long‑cycle ",
       "context_window": 1000000,
       "max_output": 262144,
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "stepfun/step-5-preview": {
-      "name": "Step 5 Preview",
-      "description": "Step 5 Preview is StepFun's flagship model for coding, software engineering, and professional knowledge work. Its sparse MoE architecture uses 600B total and 27B active parameters, with a 1M-token context window and up to 64K output tokens. It accepts text, images, and video and supports tool callin",
-      "context_window": 1000000,
-      "max_output": 64000,
       "inputs": {
         "text": true,
         "image": true
@@ -314,26 +293,6 @@
         "text": true
       }
     },
-    "stepfun/step-3.7-flash": {
-      "name": "Step-3.7-Flash",
-      "description": "Step-3.7-Flash is StepFun's fast reasoning model with 256K context window, three-level reasoning  effort control (low/medium/high), strong multi-step  tool calling and agent capabilities.",
-      "context_window": 262144,
-      "max_output": 256,
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "moonshotai/kimi-k2.6": {
-      "name": "Kimi K2.6",
-      "description": "Kimi K2.6 is an open-source, native multimodal agentic model that significantly advances practical capabilities in long-horizon coding, coding-driven design, and swarm-based task orchestration. It robustly executes complex, end-to-end development tasks across multiple programming languages and domai",
-      "context_window": 262144,
-      "max_output": 262144,
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "zai-org/glm-5.1": {
       "name": "GLM-5.1",
       "description": "GLM-5.1 is Z.AI's latest flagship model, meticulously engineered for long-horizon autonomous tasks. Capable of working continuously on a single assignment for up to 8 hours, it autonomously manages the entire workflow—from initial planning and execution to iterative optimization and the delivery of ",
@@ -369,6 +328,57 @@
       "max_output": 131072,
       "inputs": {
         "text": true
+      }
+    },
+    "tencent/hy3": {
+      "name": "Hy3",
+      "description": "Built for real-world business scenarios, Hy3 features a 295B/21B active MoE architecture, native 256K context support, and three reasoning modes. It enhances coding, long-form comprehension, multi-turn dialogue, and agentic task execution, balancing reliability, efficiency, and cost across both high",
+      "context_window": 262144,
+      "max_output": 262144,
+      "inputs": {
+        "text": true
+      }
+    },
+    "deepseek/deepseek-v4-pro": {
+      "name": "DeepSeek V4 Pro",
+      "description": "Novita-hosted DeepSeek flagship model for agentic coding, reasoning, and long-context professional work",
+      "context_window": 1048576,
+      "max_output": 393216,
+      "inputs": {
+        "text": true,
+        "image": false,
+        "pdf": false,
+        "docx": false
+      }
+    },
+    "stepfun/step-5-preview": {
+      "name": "Step 5 Preview",
+      "description": "Step 5 Preview is StepFun's flagship model for coding, software engineering, and professional knowledge work. Its sparse MoE architecture uses 600B total and 27B active parameters, with a 1M-token context window and up to 64K output tokens. It accepts text, images, and video and supports tool callin",
+      "context_window": 1000000,
+      "max_output": 64000,
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "stepfun/step-3.7-flash": {
+      "name": "Step-3.7-Flash",
+      "description": "Step-3.7-Flash is StepFun's fast reasoning model with 256K context window, three-level reasoning  effort control (low/medium/high), strong multi-step  tool calling and agent capabilities.",
+      "context_window": 262144,
+      "max_output": 256,
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moonshotai/kimi-k2.6": {
+      "name": "Kimi K2.6",
+      "description": "Kimi K2.6 is an open-source, native multimodal agentic model that significantly advances practical capabilities in long-horizon coding, coding-driven design, and swarm-based task orchestration. It robustly executes complex, end-to-end development tasks across multiple programming languages and domai",
+      "context_window": 262144,
+      "max_output": 262144,
+      "inputs": {
+        "text": true,
+        "image": true
       }
     },
     "zai-org/glm-4.6": {
@@ -1756,5 +1766,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-25T04:56:14.524Z"
+  "_syncedAt": "2027-01-01T05:25:05.388Z"
 }

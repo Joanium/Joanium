@@ -652,20 +652,6 @@
         "image": true
       }
     },
-    "anthropic/claude-opus-4.8-fast": {
-      "name": "Claude Opus 4.8 (Fast)",
-      "description": "Opus 4.8 is a focused upgrade to Opus 4.7 and is Anthropic's best generally available model for coding, agentic tasks, and enterprise workflows. It builds on the strengths of previous Opus models with stronger performance on complex, multi-step coding tasks. Anthropic recommends using it on long-hor",
-      "context_window": 1000000,
-      "max_output": 128000,
-      "pricing": {
-        "input": 10,
-        "output": 50
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "anthropic/claude-opus-4.8-batch": {
       "name": "Claude Opus 4.8 (Batch)",
       "description": "Opus 4.8 is a focused upgrade to Opus 4.7 and is Anthropic's best generally available model for coding, agentic tasks, and enterprise workflows. It builds on the strengths of previous Opus models with stronger performance on complex, multi-step coding tasks. Anthropic recommends using it on long-hor",
@@ -1638,19 +1624,6 @@
         "text": true
       }
     },
-    "inception/mercury-3": {
-      "name": "Mercury 3",
-      "description": "Mercury 3 is Inception’s most capable model for agentic workflows and real-time applications. It is one of the world’s fastest models, powered by diffusion.",
-      "context_window": 1000000,
-      "max_output": 131072,
-      "pricing": {
-        "input": 0.1,
-        "output": 0.35
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "inclusionai/ling-3.0-flash": {
       "name": "Ling 3.0 Flash",
       "description": "Ling 3.0 Flash is designed with token efficiency and production-scale agentic inference as key priorities, enabling developers to complete more useful work within constrained token, latency, and serving-cost budgets.",
@@ -2084,19 +2057,6 @@
         "image": true
       }
     },
-    "mistral/codestral": {
-      "name": "Mistral Codestral",
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025, Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.",
-      "context_window": 128000,
-      "max_output": 4000,
-      "pricing": {
-        "input": 0.3,
-        "output": 0.9
-      },
-      "inputs": {
-        "text": true
-      }
-    },
     "mistral/ministral-14b": {
       "name": "Ministral 14B",
       "description": "Ministral 3 14B is the largest model in the Ministral 3 family, offering state-of-the-art capabilities and performance comparable to its larger Mistral Small 3.2 24B counterpart. Optimized for local deployment, it delivers high performance across diverse hardware, including local setups.",
@@ -2274,34 +2234,6 @@
         "image": true
       }
     },
-    "moonshotai/kimi-k2.7-code": {
-      "name": "Kimi K2.7 Code",
-      "description": "Kimi-K2.7-Code is a coding model from Moonshot AI. It has  improved coding & agent performance over K2.6, more reasoning efficiency with less overthinking, and improved instruction following for long-horizon coding.",
-      "context_window": 256000,
-      "max_output": 32768,
-      "pricing": {
-        "input": 0.95,
-        "output": 4
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
-    "moonshotai/kimi-k2.7-code-highspeed": {
-      "name": "Kimi K2.7 Code High Speed",
-      "description": "Kimi K2.7 Code HighSpeed is the high-speed version of Kimi K2.7 Code, the same model as Kimi K2.7 Code, but with an output speed of approximately 180 Tokens/s and up to 260 Tokens/s in short context scenarios, delivering a more extreme coding experience.",
-      "context_window": 262144,
-      "max_output": 0,
-      "pricing": {
-        "input": 1.9,
-        "output": 8
-      },
-      "inputs": {
-        "text": true,
-        "image": true
-      }
-    },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
       "description": "Kimi’s flagship model for long-horizon coding and end-to-end knowledge work, with a 1M-token context window.",
@@ -2352,6 +2284,20 @@
       "pricing": {
         "input": 4,
         "output": 20
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "description": "Kimi K3.2 Flash is a fast, low-cost reasoning model from Moonshot AI in the Kimi K3 series, with a 1,048,576-token context window, image input, configurable reasoning effort, tool calling, structured outputs, and implicit prompt caching.",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2
       },
       "inputs": {
         "text": true,
@@ -4538,6 +4484,74 @@
         "image": true
       }
     },
+    "anthropic/claude-opus-4.8-fast": {
+      "name": "Claude Opus 4.8 (Fast)",
+      "description": "Opus 4.8 is a focused upgrade to Opus 4.7 and is Anthropic's best generally available model for coding, agentic tasks, and enterprise workflows. It builds on the strengths of previous Opus models with stronger performance on complex, multi-step coding tasks. Anthropic recommends using it on long-hor",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "pricing": {
+        "input": 10,
+        "output": 50
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "inception/mercury-3": {
+      "name": "Mercury 3",
+      "description": "Mercury 3 is Inception’s most capable model for agentic workflows and real-time applications. It is one of the world’s fastest models, powered by diffusion.",
+      "context_window": 1000000,
+      "max_output": 131072,
+      "pricing": {
+        "input": 0.1,
+        "output": 0.35
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "mistral/codestral": {
+      "name": "Mistral Codestral",
+      "description": "Mistral's cutting-edge language model for coding released end of July 2025, Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.",
+      "context_window": 128000,
+      "max_output": 4000,
+      "pricing": {
+        "input": 0.3,
+        "output": 0.9
+      },
+      "inputs": {
+        "text": true
+      }
+    },
+    "moonshotai/kimi-k2.7-code": {
+      "name": "Kimi K2.7 Code",
+      "description": "Kimi-K2.7-Code is a coding model from Moonshot AI. It has  improved coding & agent performance over K2.6, more reasoning efficiency with less overthinking, and improved instruction following for long-horizon coding.",
+      "context_window": 256000,
+      "max_output": 32768,
+      "pricing": {
+        "input": 0.95,
+        "output": 4
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
+    "moonshotai/kimi-k2.7-code-highspeed": {
+      "name": "Kimi K2.7 Code High Speed",
+      "description": "Kimi K2.7 Code HighSpeed is the high-speed version of Kimi K2.7 Code, the same model as Kimi K2.7 Code, but with an output speed of approximately 180 Tokens/s and up to 260 Tokens/s in short context scenarios, delivering a more extreme coding experience.",
+      "context_window": 262144,
+      "max_output": 0,
+      "pricing": {
+        "input": 1.9,
+        "output": 8
+      },
+      "inputs": {
+        "text": true,
+        "image": true
+      }
+    },
     "minimax/minimax-m2.7": {
       "name": "MiniMax M2.7",
       "description": "M2.7 delivers outstanding performance in real-world software engineering, including end-to-end full project delivery, log analysis and bug troubleshooting, code security, machine learning, and more.",
@@ -6252,5 +6266,5 @@
       }
     }
   },
-  "_syncedAt": "2026-12-25T04:56:18.787Z"
+  "_syncedAt": "2027-01-01T05:25:09.998Z"
 }

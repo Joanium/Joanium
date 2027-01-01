@@ -104,6 +104,9 @@
     "accounts/fireworks/models/glm-5p4": {
       "name": "Glm 5p4"
     },
+    "accounts/fireworks/routers/glm-5p4-spot": {
+      "name": "Glm 5p4 Spot"
+    },
     "accounts/fireworks/models/gpt-oss-120b": {
       "name": "GPT OSS 120B",
       "description": "OpenAI's open-weight 120B model — blazing-fast inference on Fireworks, outperforms many proprietary models",
@@ -125,6 +128,9 @@
     },
     "accounts/fireworks/routers/hy4-flash-spot": {
       "name": "Hy4 FLASH Spot"
+    },
+    "accounts/fireworks/models/hy4p1-flash": {
+      "name": "Hy4p1 FLASH"
     },
     "accounts/fireworks/models/inkling": {
       "name": "Inkling"
@@ -153,6 +159,9 @@
     "accounts/fireworks/models/kimi-k3p1-pro": {
       "name": "Kimi K3p1 PRO"
     },
+    "accounts/fireworks/routers/kimi-k3p1-pro-flex": {
+      "name": "Kimi K3p1 PRO Flex"
+    },
     "accounts/fireworks/routers/kimi-k3p1-pro-spot": {
       "name": "Kimi K3p1 PRO Spot"
     },
@@ -162,11 +171,26 @@
     "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast": {
       "name": "Kimi K3p1 PRO Ultrafast"
     },
+    "accounts/fireworks/models/kimi-k3p2-flash": {
+      "name": "Kimi K3p2 FLASH"
+    },
+    "accounts/fireworks/routers/kimi-k3p2-flash-us": {
+      "name": "Kimi K3p2 FLASH Us"
+    },
+    "accounts/fireworks/routers/kimi-k3p2-flash-flex": {
+      "name": "Kimi K3p2 FLASH Flex"
+    },
+    "accounts/fireworks/routers/kimi-k3p2-flash-spot": {
+      "name": "Kimi K3p2 FLASH Spot"
+    },
     "accounts/fireworks/models/minimax-m3": {
       "name": "Minimax M3"
     },
     "accounts/fireworks/models/minimax-m3p1-flash": {
       "name": "Minimax M3p1 FLASH"
+    },
+    "accounts/fireworks/routers/minimax-m3p1-flash-spot": {
+      "name": "Minimax M3p1 FLASH Spot"
     },
     "accounts/fireworks/models/minimax-m4": {
       "name": "Minimax M4"
@@ -176,6 +200,12 @@
     },
     "accounts/fireworks/routers/muse-spark-open-spot": {
       "name": "Muse Spark Open Spot"
+    },
+    "accounts/fireworks/routers/muse-spark-open-ultrafast": {
+      "name": "Muse Spark Open Ultrafast"
+    },
+    "accounts/fireworks/models/nemotron-3p5-super-vl": {
+      "name": "Nemotron 3p5 Super VL"
     },
     "accounts/fireworks/models/nemotron-3-ultra-nvfp4": {
       "name": "Nemotron 3 ULTRA Nvfp4"
@@ -303,5 +333,5 @@
       "name": "Kimi K2p5"
     }
   },
-  "_syncedAt": "2026-12-25T04:56:06.780Z"
+  "_syncedAt": "2027-01-01T05:24:59.358Z"
 }
