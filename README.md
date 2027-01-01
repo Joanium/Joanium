@@ -159,7 +159,7 @@ Commercial use requires a separate paid license. Contact **Joel Jolly** at
 ---
 
 <p align="center">
-  <a href="https://joeljolly.vercel.app">
+  <a href="https://joeljolly.com">
     <img width="1942" height="809" alt="Footer" src="https://github.com/user-attachments/assets/8f951b1c-24f7-4e97-a921-3711f19fa4b6" />
   </a>
 </p>
