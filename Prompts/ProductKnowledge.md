@@ -17,7 +17,7 @@ work with chat, scheduled agents, channels, memory, MCP, local project tools, sk
 
 ## Author Links
 
-* Portfolio: <https://joeljolly.vercel.app>
+* Portfolio: <https://joeljolly.com>
 * Github: <https://github.com/withinjoel>
 * Gitlab: <https://gitlab.com/withinjoel>
 * Youtube: <https://www.youtube.com/@Withinjoel>
