@@ -6,6 +6,14 @@ Versions use `YYYY.MMDD.PATCH` (e.g. `2026.511.0`).
 
 ---
 
+## [2027.101.1] - 2027-01-01
+
+* Update README.md
+* Update en.js
+* Update ProductKnowledge.md
+
+---
+
 ## [2027.101.0] - 2027-01-01
 
 * Added new AI models
